@@ -397,6 +397,18 @@ def puestos(q, x0, y0, rx, ry, n):
         t, k = rng.uniform(0, 6.28), np.sqrt(rng.uniform(0, 1)); c = hexc(['#c8382c', '#2f7fb8', '#e0b040', '#4f9a58', '#f0e8d8', '#b0509a'][rng.integers(6)])
         r = rect(x0 + np.cos(t) * k * rx, y0 + np.sin(t) * k * ry, 4.6, 3.6, rng.uniform(-.2, .2)); q.poly([p + (1.6, 2) for p in r[:4]], hexc('#7d7156')); q.poly(r[:4], c); q.poly([r[0], r[1], (r[1] + r[2]) / 2, (r[0] + r[3]) / 2], c * 1.18)
 
+class Brillo:
+    """luces de antorchas, fraguas... pon() las acumula y aplica() las suma a la imagen"""
+    def __init__(s, W, H): s.W, s.H = W, H; s.g = np.zeros((H // 4 + 1, W // 4 + 1, 3), np.float32)
+    def pon(s, x, y, r, col, k):
+        t = np.zeros(s.g.shape[:2], np.uint8); cv2.circle(t, (int(x / 4), int(y / 4)), max(1, int(r / 4)), 1, -1); s.g += t[..., None] * hexc(col) * k
+    def aplica(s, im):
+        G = cv2.GaussianBlur(s.g, (0, 0), 13) + cv2.GaussianBlur(s.g, (0, 0), 4) * .5
+        for y in range(0, s.H * 2, 500):
+            X, Y = np.meshgrid((np.arange(s.W * 2) / 8).astype(np.float32), (np.arange(y, min(y + 500, s.H * 2)) / 8).astype(np.float32)); g = cv2.remap(G, X, Y, cv2.INTER_LINEAR)
+            im[y:y + 500] = np.clip(im[y:y + 500].astype(np.float32) * (1 + g / 200) + g * .4, 0, 255).astype(np.uint8)
+
+
 def guardar(full, dr):
     os.makedirs('../docs/' + dr, exist_ok=True)
     T = 2000; z = 3; im = full; niv = []

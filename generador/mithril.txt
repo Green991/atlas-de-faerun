@@ -1,0 +1,24 @@
+360 960|g|1|Valle del Guardián|Keeper's Dale|El exterior|Valle rocoso y traicionero al pie de la montaña, lleno de riscos y bordes inestables. Los escalones que bajan hasta la entrada solo se distinguen desde el ángulo justo.##En 1358 CV se libró aquí la batalla contra el ejército drow de Menzoberranzan.
+1660 1180|g|1|La Ciudad Subterránea|The Undercity|La Ciudad Subterránea|Enorme cueva en el corazón de la montaña, tallada en gradas como un coliseo. Cada escalón está ocupado por casitas de enanos y hay sitio para unos diez mil.
+1055 1235|g|2|El Laberinto|The Maze|Entrada oeste|Red de túneles retorcidos, salas laterales, trampas y callejones sin salida que frena a cualquier invasor. Cruzarlo sin guía puede costar la vida.
+2085 1690|g|2|Las minas|The mines|Las profundidades|Galerías de mithril y de hierro que crecen cada año, según avanzan los picos del clan Battlehammer.
+1190 250|m|1|Cuarto Pico|Fourthpeak|El exterior|Montaña de las Colinas Heladas que guarda Mithril Hall en su interior. Chimeneas estrechas y ocultas en la ladera ventilan las fraguas.
+3085 1300|a|2|Río Surbrin|River Surbrin|El exterior|Río ancho y frío que corre por el lado este de la montaña. Recibe las aguas de la Garganta de Garumn a través de cuevas.
+330 1800|l|3|Camino de Settlestone|Trail to Settlestone|El exterior|Lleva al sur, a un día de marcha, hasta el viejo pueblo de superficie donde el clan recibía a los comerciantes.
+600 885|r|3|Los monolitos|The monoliths|El exterior|Piedras alzadas mucho antes de que llegaran los enanos. Señalan la entrada a quien sabe mirar.
+690 980|D|1|Puerta Oeste|West gate|Entrada oeste|Entrada principal. Fue una puerta secreta que se abría con una palabra de mando. Tras la reconquista, Bruenor colocó dos grandes portones de granito.
+805 980|E|2|Salón de Entrada|Entry hall|Entrada oeste|Sala ancha y de techo alto, iluminada por antorchas mágicas que nunca se apagan. Los invitados esperan aquí a su guía.
+1660 905|S|1|Los hornos|The furnaces|La Ciudad Subterránea|Fraguas y talleres en el nivel más bajo de la cueva. Su resplandor ilumina y calienta toda la ciudad. Aquí se trabaja el mithril.
+1860 980|l|3|El puente de los mineros|The Undercity bridge|La Ciudad Subterránea|Cruza por encima de la ciudad para que los mineros no tengan que rodearla.
+1445 830|P|4|Las tabernas|The taverns|La Ciudad Subterránea|Cerveza fuerte, canciones a voces y bancos bajos. Todo lo que un enano pide después de la jornada.
+1660 495|E|1|Salón de audiencias|Audience hall|Salones del rey|Donde Bruenor Battlehammer, octavo rey de Mithril Hall, recibe a embajadores, amigos y generales.
+2075 490|T|2|Los santuarios|The shrines|Salones del rey|Tres capillas dedicadas a Moradin, el Forjador de Almas, a Clangeddin, señor de la batalla, y a Dumathoin, guardián de los secretos bajo la montaña.
+1245 495|r|3|Las tumbas|The tombs|Salones del rey|Criptas de piedra donde reposan los reyes y los héroes del clan.##Se levantan aquí un túmulo con la estatua del rey Bruenor y las tumbas de Regis y de Catti-brie.
+2240 975|E|2|Salones de Reunión|Halls of Gathering|Lado este|Estancias enormes donde se dan la bienvenida, los banquetes y las grandes noticias.
+2240 1190|l|2|Sala de Dumathoin|Hall of Dumathoin|Lado este|Tesoro del clan, con armas, armaduras, gemas y joyas de los mejores maestros. Enseñarlo a un invitado es un gran honor.
+2485 1240|l|1|Garganta de Garumn|Garumn's Gorge|Lado este|Sima natural de unos trescientos metros de caída. En 1356 CV, Bruenor se lanzó desde aquí, envuelto en llamas, sobre el dragón de las sombras Brillalma.##En 1372 CV Bruenor y el rey orco Obould firmaron aquí la paz que lleva el nombre de la garganta.
+2490 980|l|2|Puente de Garumn|Garumn's bridge|Lado este|Puente estrecho, único paso entre los salones y la puerta del este. Lo cierra un rastrillo que se maneja desde una sala lejana.
+2478 555|a|3|Cataratas de Bruenor|Bruenor Falls|Lado este|Salto de agua que cae por la pared de la garganta hasta una poza y sale después hacia el Surbrin.
+2806 980|D|2|Puerta del Surbrin|Surbrin Gate|Lado este|Puerta pequeña y sin marcas que da al río. Casi siempre se ha usado para salir y no para entrar.
+2010 1545|l|3|Veta de mithril|Mithral vein|Las profundidades|El metal plateado, ligero y más duro que el acero, que dio nombre, fama y problemas a este lugar.
+1330 1835|D|2|Puertas de la Antípoda Oscura|Underdark gates|Las profundidades|Portones pesados en el nivel más hondo. Detrás empiezan los túneles que llevan a Blingdenstone y a Menzoberranzan.##Por aquí llegó la invasión drow de 1358 CV.

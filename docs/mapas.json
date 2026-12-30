@@ -147,5 +147,42 @@
    0.85
   ],
   "lug": "biblioteca-edificante.json"
+ },
+ "mithril-hall": {
+  "n": "Mithril Hall",
+  "W": 3400,
+  "H": 2100,
+  "KM": 0.0006,
+  "dir": "mh",
+  "niv": [
+   [
+    0.25,
+    1,
+    1
+   ],
+   [
+    0.5,
+    1,
+    1
+   ],
+   [
+    1.0,
+    2,
+    2
+   ],
+   [
+    2.0,
+    4,
+    3
+   ]
+  ],
+  "umb": [
+   0,
+   0,
+   0.3,
+   0.45,
+   0.7
+  ],
+  "lug": "mithril-hall.json"
  }
 }
