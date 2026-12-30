@@ -1,0 +1,50 @@
+1300 760|g|1|Mansiones de los Patricios|Manorborn|Ciudad Alta|Oeste de la Ciudad Alta, con las residencias más grandes de las familias patricias. De noche la Guardia acompaña hasta la puerta a quien no pinta nada aquí.
+1800 590|g|2|Calles de la Ciudadela|Citadel Streets|Ciudad Alta|Norte de la Ciudad Alta, alrededor del cuartel de la Guardia. Casas más modestas y tiendas.
+2110 940|g|2|Barrio de los Templos|Temples District|Ciudad Alta|Los grandes santuarios de la ciudad, con Gond en primera fila.
+1090 1660|g|1|Barrio de la Torre del Mar|Seatower|Ciudad Baja|Esquina suroeste. Soldados del Puño Llameante, armeros, tabernas y salas de lucha.
+1270 1330|g|1|Bloomridge|Bloomridge|Ciudad Baja|El barrio más elegante de la Ciudad Baja, con terrazas y jardines en las azoteas.
+1830 1440|g|1|Las Cuestas|The Steeps|Ciudad Baja|Calles empinadas que suben del puerto a la Ciudad Alta. Tiendas para viajeros con dinero.
+2340 1400|g|1|Heapside|Heapside|Ciudad Baja|Barrio de vecinos de toda la vida, entre la muralla antigua y el este.
+2800 1290|g|1|Eastway|Eastway|Ciudad Baja|Entrada de casi todo el tráfico terrestre. Posadas, material para viajeros y carteristas.
+2760 1890|g|1|Brampton|Brampton|Ciudad Baja|El extremo oriental y el más pobre dentro de las murallas.
+1890 850|E|1|Salón Alto|The High Hall|Ciudad Alta|Palacio de los Grandes Duques, donde gobierna el Consejo de los Cuatro y se firman las leyes.
+1980 660|f|2|Ciudadela de la Guardia|Watch Citadel|Ciudad Alta|Cuartel, establos y calabozos de la Guardia, que solo protege la Ciudad Alta.
+2440 830|M|1|El Amplio|The Wide|Ciudad Alta|La mayor plaza de la ciudad y su mercado principal. Al cerrar, los de abajo tienen que marcharse.
+2400 910|l|3|El Subsótano|The Undercellar|Ciudad Alta|Laberinto clandestino bajo la plaza, con entradas secretas en media docena de sótanos.
+2140 1060|T|1|Alta Casa de las Maravillas|High House of Wonders|Ciudad Alta|Templo y taller de Gond, dios de los inventos. Sus sacerdotes construyeron las grúas del puerto y cobran por cada uso.
+2290 1000|E|2|Salón de las Maravillas|Hall of Wonders|Ciudad Alta|Museo de inventos de los gondar. La entrada cuesta cuatro piezas de plata.|gran oro
+1230 1070|t|2|Torre de Ramazith|Ramazith's Tower|Ciudad Alta|Torre de un mago al que no le gustaban las visitas. Dentro siguen algunas de sus defensas.|torre rojo
+2590 690|P|2|La Sirena Ruborizada|The Blushing Mermaid|Ciudad Alta|Posada ruidosa donde se cierran negocios que no admiten testigos. Las fuentes no coinciden en su sitio: unas la ponen en la esquina nordeste de la Ciudad Alta y otras en la Ciudad Baja.|gran rosa
+2600 800|P|4|El Esturión Derrochador|The Splurging Sturgeon|Ciudad Alta|Posada pequeña, barata y con mucho uso, al sur de la Sirena.|gran gris
+2230 690|P|3|Los Tres Barriles Viejos|Three Old Kegs|Ciudad Alta|Posada cómoda y tranquila, de las mejores de la ciudad.|gran verde
+2560 960|P|3|El Wyrm Púrpura|Purple Wyrm|Ciudad Alta|Posada y taberna de mercaderes y aventureros con suerte.|gran azul
+1580 1010|P|3|El Yelmo y la Capa|Helm and Cloak|Ciudad Alta|Salón de banquetes para quien quiere que lo vean comer.|gran cobre
+1900 1196|D|1|La Puerta de Baldur|Baldur's Gate|Las puertas|La puerta que dio nombre a la ciudad. Une el puerto con la Ciudad Alta y durante siglos se cobró peaje por cruzarla.
+2010 498|D|1|Puerta del Dragón Negro|Black Dragon Gate|Las puertas|Puerta norte, en el camino de Aguas Profundas.
+1560 540|D|3|Puerta de la Ciudadela|Citadel Gate|Las puertas|Salida de la Ciudad Alta que usa la Guardia.
+3022 1470|D|1|Puerta del Basilisco|Basilisk Gate|Las puertas|Puerta este, flanqueada de estatuas. De ella sale el Camino de la Costa hacia Amn, Tethyr y Calimshan.
+3080 1810|D|3|Puerta del Acantilado|Cliffgate|Las puertas|Puerta menor que da a las chabolas de Tumbledown.
+1890 1900|a|1|Puerto Gris|Gray Harbor|El puerto|Uno de los puertos más activos de la costa, casi siempre bajo la niebla. Cierra al anochecer, y quien llega tarde espera en el río.
+1500 2095|f|1|Torre del Mar de Balduran|Seatower of Balduran|El puerto|Cinco torres en un islote del puerto, sede del Puño Llameante. Desde ella se tiende una cadena hasta los muelles de Brampton para cerrar la bahía.
+1150 1890|S|3|Baños de las Piedras Silbantes|Hissing Stones|Ciudad Baja|Casa de baños de mercenarios, llena de vapor y de confidencias.|gran azul
+1420 1690|T|2|Casa de la Reina del Agua|Water Queen's House|Ciudad Baja|Templo de Umberlee, el más antiguo de la ciudad. Ningún capitán zarpa sin dejar algo.|domo azul
+2170 1590|S|3|La Casa de Cuentas|The Counting House|Ciudad Baja|Prestamistas y cambistas frente a los muelles.|gran oro
+2020 1570|E|3|Sede del Trono de Hierro|Iron Throne headquarters|Ciudad Baja|Casa central de la compañía comercial que está detrás de la crisis del hierro en el videojuego Baldur's Gate.|gran gris
+2352 1890|P|2|El Farol Bajo|The Low Lantern|El puerto|Taberna y casa de juego dentro de un barco amarrado en el lado este del puerto.
+2900 1590|P|1|La Canción Elfa|Elfsong Tavern|Ciudad Baja|Taberna donde de vez en cuando suena la voz de una elfa fantasma. Mientras canta, nadie habla.|gran verde
+2840 1410|P|3|La Espada y las Estrellas|Blade and Stars|Ciudad Baja|Posada tranquila y de buena cocina.|gran azul
+2720 1540|S|2|Hechicerías Varias|Sorcerous Sundries|Ciudad Baja|La tienda de magia más famosa de la ciudad, cerca de la puerta este.|domo azul
+2000 1290|S|3|Fuegos Artificiales Felogyr|Felogyr's Fireworks|Ciudad Baja|Cohetes, bengalas y algo de pólvora de humo que no figura en el escaparate.|gran rojo
+2570 1720|T|4|Santuario del Sufrimiento|Shrine of the Suffering|Ciudad Baja|Capilla sencilla de Ilmater donde comen los que no tienen nada.|cruz gris
+1140 1400|l|3|Mansión de Mandorcai|Mandorcai's Mansion|Ciudad Baja|Casa encantada de Bloomridge. Lleva años en venta.|villa rojo
+2010 330|g|2|Blackgate|Blackgate|Ciudad Exterior|Posadas y corrales a la puerta norte, para quien va a Aguas Profundas o viene de allí.
+3240 1400|g|2|Stonyeyes|Stonyeyes|Ciudad Exterior|Cuadras y mercado de ganado frente a la Puerta del Basilisco.
+3600 1360|g|3|Norchapel|Norchapel|Ciudad Exterior|Barrio de tenderos y artesanos que pagan al Gremio de ladrones para vivir tranquilos.
+3560 1660|k|2|Colina del Halcón Crepuscular|Dusthawk Hill|Ciudad Exterior|Cerro de granito que los barrios de fuera rodean por todos lados.
+3900 1520|g|2|Pequeña Calimshan|Little Calimshan|Ciudad Exterior|Barrio amurallado de familias llegadas del sur, con azoteas, especias y su propia ley. Abre a los forasteros solo unas horas al día.
+3330 2010|g|3|Tumbledown|Tumbledown|Ciudad Exterior|Chabolas entre tumbas, al sur de la Puerta del Acantilado.
+3700 1950|g|3|Twin Songs|Twin Songs|Ciudad Exterior|Barrio de peregrinos con altares de todos los dioses, incluidos los que nadie quiere nombrar.
+3570 2360|f|1|Roca del Wyrm|Wyrm's Rock|El río|Fortaleza del Puño Llameante en un islote a mitad del puente. Cobra peaje y se queda con los indeseables.
+3575 2190|l|1|Paso del Wyrm|Wyrm's Crossing|El río|Doble puente sobre el Chionthar, tan lleno de tiendas y tabernas que casi no se ve el agua.
+3560 2830|g|2|Rivington|Rivington|Ciudad Exterior|Aldea al otro lado del río, primera parada para quien viene de Candelero o de Amn.
+2700 2370|a|1|Río Chionthar|Chionthar River|El río|Gran río que baja de Elturel y muere en el Mar de las Espadas. En La gema del halfling, Drizzt y Wulfgar hicieron escala en esta ciudad mientras perseguían a Entreri.

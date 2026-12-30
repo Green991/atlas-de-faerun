@@ -3,7 +3,7 @@
 Mapa interactivo en español de Faerûn, el continente de los Reinos Olvidados, con planos de sus ciudades.
 
 - 617 lugares del continente, cada uno con su ficha
-- Planos de Aguas Profundas (122 lugares), Menzoberranzan (41), Carradoon (19), la Biblioteca Edificante (16), Mithril Hall (24), la región de Diez Ciudades (23), Bryn Shander (26), Calimport (41), Luna Plateada (43) y Luskan (48)
+- Planos de Aguas Profundas (122 lugares), Menzoberranzan (41), Carradoon (19), la Biblioteca Edificante (16), Mithril Hall (24), la región de Diez Ciudades (23), Bryn Shander (26), Calimport (41), Luna Plateada (43), Luskan (48) y Puerta de Baldur (53)
 - Buscador en español e inglés, filtros, medición de distancias y marcadores propios
 - Hechos de novelas posteriores ocultos en un desplegable
 
@@ -27,7 +27,7 @@ Los marcadores propios se guardan en el navegador de cada dispositivo.
 | `docs/mapas.json` | Lista de ciudades disponibles |
 | `docs/lugares.json` y `docs/caminos.json` | Datos del continente |
 | `docs/<ciudad>.json` | Fichas de cada ciudad |
-| `docs/m`, `docs/c`, `docs/mz`, `docs/ca`, `docs/be`, `docs/mh`, `docs/dc`, `docs/bs`, `docs/cl`, `docs/lp`, `docs/lk` | Imágenes del continente, Aguas Profundas, Menzoberranzan, Carradoon, la Biblioteca Edificante, Mithril Hall, Diez Ciudades, Bryn Shander, Calimport, Luna Plateada y Luskan |
+| `docs/m`, `docs/c`, `docs/mz`, `docs/ca`, `docs/be`, `docs/mh`, `docs/dc`, `docs/bs`, `docs/cl`, `docs/lp`, `docs/lk`, `docs/pb` | Imágenes del continente, Aguas Profundas, Menzoberranzan, Carradoon, la Biblioteca Edificante, Mithril Hall, Diez Ciudades, Bryn Shander, Calimport, Luna Plateada, Luskan y Puerta de Baldur |
 | `generador/` | Programas y textos con los que se dibuja todo |
 
 ## Generar los mapas
@@ -45,6 +45,7 @@ Se ejecuta desde `generador/`, después de `pip install -r requirements.txt`:
 - Calimport: `python3 c_calimport.py`
 - Luna Plateada: `python3 c_luna.py`
 - Luskan: `python3 c_luskan.py`
+- Puerta de Baldur: `python3 c_baldur.py`
 
 Si solo cambian las fichas, basta con `python3 build.py`, `python3 ciudad.py datos` o `python3 c_menzo.py datos`.
 
