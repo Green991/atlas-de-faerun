@@ -227,8 +227,8 @@ def circ(x, y, r):
 
 
 
-def suelo_superficie(F, hierba='#a9c06c', nieve=0., matas=True):
-    """terreno al aire libre. nieve = 0..1; matas = arbustos sueltos; col = colina. Campos posibles en F: land, ur, st, plaza, mt (monte), bo (bosque), ro (camino), fa (cultivos), park, gra, gp, lodo, cl, cl2 (acantilados)"""
+def suelo_superficie(F, hierba='#a9c06c', nieve=0., matas=True, arido=0.):
+    """terreno al aire libre. nieve = 0..1; matas = arbustos sueltos; col = colina; arido = 0..1, con fe = vega fértil. Campos posibles en F: land, ur, st, plaza, mt (monte), bo (bosque), ro (camino), fa (cultivos), park, gra, gp, lodo, cl, cl2 (acantilados)"""
     nada = {'cl': 1e3, 'cl2': 1e3, 'land': 1e3}
     def f(X, Y, g0):
         g = lambda k: g0(k) if k in F else np.full(X.shape, nada.get(k, -1e3), np.float32)
@@ -274,10 +274,12 @@ def suelo_superficie(F, hierba='#a9c06c', nieve=0., matas=True):
         rock = mix(np.broadcast_to(hexc('#998d70'), c.shape).copy(), '#7a736a', ss(.5, 1.5, r))
         c = c + (rock - c) * np.clip(ss(.22, .5, mt * (.45 + r * .4)) * .95 + esc * .85 + cos * .22, 0, 1)[..., None]
         c = mix(c, '#eef1f2', ss(1.25, 1.5, r * (.25 + .75 * core) + core * .55) * mt * .85)
+        if arido:
+            ar = arido * (1 - ss(-70, 30, g('fe') + e * 4)); c = mix(c, '#e2c994', ar); c = mix(c, '#cfae78', ar * np.clip(.5 + mid * .3 + r2 * .3, 0, 1) * .5)
         if nieve: c = mix(c, '#edf2f5', nieve * np.clip(ss(-1.5, .5, mid * .7 + lo * .5 + r2 * .25) * (.72 + .28 * ss(-.2, 1.2, mid)), 0, 1) * (1 - .45 * ss(.7, .2, r) * mt))
         c = mix(c, '#d3bf8e', ss(-6, 6, g('lodo') + e) * (1 - urb))
         c = mix(c, '#b59f74', ss(-6, 6, g('lodo') + e) * (1 - urb) * ss(.2, 1.2, r2 * .6 + mid * .5) * .6)
-        c = mix(c, '#d8c391', ss(-3, 1, g('ro')) * (1 - urb))
+        c = mix(c, '#b3905c' if arido else '#d8c391', ss(-3, 1, g('ro')) * (1 - urb))
         # ciudad: patios, calles, plazas
         pat = mix(np.broadcast_to(hexc('#c3b187'), c.shape).copy(), '#a59467', np.clip(mid * .4 + fine * .15, 0, 1))
         c = c + (pat - c) * urb[..., None]
@@ -351,6 +353,16 @@ def dibuja_casas(q, casas, PAL):
             p = np.array([x, y]) + u * hw * rng.uniform(-.6, .6) + v * hd * rng.uniform(-.3, .3); q.poly(rect(p[0], p[1], 1.5, 1.5, a)[:4], hexc('#4b3a34')); q.poly(rect(p[0] - .4, p[1] - .4, .8, .8, a)[:4], hexc('#d8c8b0'))
 
 
+def dibuja_azoteas(q, casas, PAL, TOL=('#b8433a', '#3a7f9c', '#d8a03a', '#4f8f6a', '#8a4f8c')):
+    """casas del sur: tejado plano con pretil, toldos y alguna cúpula"""
+    for x, y, hw, hd, a, b in casas:
+        col = hexc(PAL[b][rng.integers(len(PAL[b]))]) * rng.uniform(.9, 1.07); c = np.array([x, y]); u = np.array([np.cos(a), np.sin(a)]); v = np.array([-u[1], u[0]]); z = rng.random()
+        q.poly(rect(x, y, hw, hd, a)[:4], col * 1.12); q.poly(rect(x, y, hw - 1.5, hd - 1.5, a)[:4], col * .74); q.poly(rect(x + .9, y + .9, hw - 2.2, hd - 2.2, a)[:4], col * .95)
+        if z < .4: p = c + u * hw * .45 * rng.choice([-1, 1]) + v * hd * .3 * rng.choice([-1, 1]); k = min(hw, hd) * .42; q.poly(rect(*(p + 1.5), k, k * .8, a)[:4], col * .6); q.poly(rect(*p, k, k * .8, a)[:4], col * 1.16)
+        elif z < .52: p = c + u * hw * .3 * rng.choice([-1, 1]); t = hexc(TOL[rng.integers(len(TOL))]); q.poly(rect(*p, hw * .5, hd * .55, a)[:4], t); q.poly(rect(*(p + v * hd * .27), hw * .5, hd * .26, a)[:4], t * 1.2)
+        elif z < .57 and min(hw, hd) > 9: cono(q, x, y, min(hw, hd) * .6, hexc(['#e8dcc0', '#4f9fb0', '#d8b050'][rng.integers(3)]), True)
+
+
 def torres_de(muros, puertas, paso=200):
     t = []
     for w in muros:
@@ -373,6 +385,19 @@ def murallas(q, muros, puertas, sombra, col='#8a5a48'):
     for x, y, a in puertas:
         a = np.deg2rad(a); u = np.array([np.cos(a), np.sin(a)]); techo(q, x, y, 26, 12, a, hexc(col) * 1.05)
         for s in (-1, 1): cono(q, *(np.array([x, y]) + u * 27 * s), 13, hexc(col))
+
+
+def muros_barrio(q, polis, st, w=6, sombra=False):
+    """murallas interiores que se abren donde las cruza una calle (st = máscara de calles)"""
+    for p in polis:
+        p = np.array(list(p) + [p[0]], float); d = np.r_[0, np.cumsum(np.linalg.norm(np.diff(p, axis=0), axis=1))]; t = np.linspace(0, d[-1], int(d[-1] / 6)); Q = np.c_[np.interp(t, d, p[:, 0]), np.interp(t, d, p[:, 1])]
+        ok = [st[min(max(int(y), 0), st.shape[0] - 1), min(max(int(x), 0), st.shape[1] - 1)] == 0 for x, y in Q]; i = 0
+        while i < len(Q):
+            if not ok[i]: i += 1; continue
+            j = i
+            while j + 1 < len(Q) and ok[j + 1]: j += 1
+            if j - i > 2: muro(q, Q[i:j + 1:3] if (j - i) > 6 else Q[i:j + 1], w, sombra)
+            i = j + 1
 
 
 def empalizada(q, p, puertas, sombra=False):

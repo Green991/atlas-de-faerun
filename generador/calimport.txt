@@ -1,0 +1,38 @@
+600 1330|g|1|Barrio de los Grilletes|Shackles Ward|Barrios exteriores|Barrio pobre del oeste, marcado por el comercio de esclavos. Solo está limpia y próspera la parte que toca con el Barrio del Palacio.
+1190 760|g|1|Barrio de las Fes|Faiths Ward|Barrios exteriores|Cúpulas, alminares y patios de abluciones. Hay sitio para casi todos los dioses, siempre que paguen.
+1900 930|g|1|Barrio del Comercio|Trades Ward|Barrios exteriores|Ruidoso, caótico y lleno de tabernas y casas de juego. Aquí están las dos grandes arenas de la ciudad.
+2470 520|g|1|Barrio Esmeralda|Emerald Ward|Barrios exteriores|Primera muestra de lujo para quien llega por el camino del norte. Lo prefieren los comerciantes que están haciendo fortuna.
+2760 730|g|1|Barrio Khanduq|Khanduq Ward|Barrios exteriores|Mercados, almacenes y talleres. Tras una de sus fachadas más feas vivía el bajá Pook.
+3240 800|g|1|Barrio del Martillo|Hammer Ward|Barrios exteriores|Barrio trabajador del nordeste, de patios estrechos y ruido desde el amanecer.
+3650 860|g|1|Barrio de las Criptas|Crypt Ward|Barrios exteriores|Lugar de entierro de la ciudad desde hace siglos. Los vecinos lo llaman Barrio de los Muertos o de las Calaveras.
+4060 1430|g|1|Barrio de las Caravanas|Caravans Ward|Barrios exteriores|Establos, camellos, posadas y corrales. Las caravanas del interior descargan aquí.
+1210 1560|g|1|Barrio del Palacio|Palace Ward|Barrios centrales|El más rico de la ciudad. Rodea por completo el recinto del syl-bajá y tiene el suelo elevado sobre las calles antiguas.
+1820 1440|g|1|Barrio de las Joyas|Jewel Ward|Barrios centrales|Mansiones y joyeros en la superficie. En las calles que quedaron enterradas debajo se venden armas y magia prohibidas.
+2370 1450|g|1|Gran Barrio|Grand Ward|Barrios centrales|Tercero de los barrios elevados. La gente de dinero lo cruza por pasarelas, sin pisar el barro.
+2840 1430|g|1|Barrio de la Pluma|Quill Ward|Barrios centrales|Escribas, abogados, contables y eruditos.
+3210 1430|g|1|Barrio de los Magos|Wizard Ward|Barrios centrales|Torres, tiendas de componentes y vecinos a los que conviene saludar con educación.
+3640 1430|g|1|Barrio de los Artesanos|Maker's Ward|Barrios centrales|Carpinteros, canteros y albañiles. En esta ciudad siempre hay algo que levantar otra vez.
+1070 1790|g|1|Barrio de la Armada|Armada Ward|El puerto|Cuarteles, arsenales y embarcaderos de la flota del syl-bajá. Aquí no se pasea sin permiso.
+2020 1790|g|1|Barrio de los Muelles|Dock Ward|El puerto|Franja larga y estrecha junto al agua, llena de tabernas, posadas y casas de fiesta para marineros de todo Faerûn.
+3490 1790|g|1|Barrio del Gancho|Hook Ward|El puerto|Astilleros y muelles públicos del este.
+1210 1350|E|1|Palacio del syl-bajá|Syl-Pasha's palace|Barrios centrales|Está en el Recinto del Bajá, una ciudad dentro de la ciudad, con jardines, cúpulas y su propia ley. Hacia 1365 CV gobierna desde aquí Ralan el Pesarkhal.##Hacia 1479 CV mandaba en la ciudad el bajá Marod el Arhapan.
+1840 620|E|1|Arena Efreetum|Arena Efreetum|Barrios exteriores|Anfiteatro de cuatro pisos para decenas de miles de espectadores. Gladiadores, fieras y apuestas.##Quedó medio destruida en 1479 CV.
+2085 690|E|2|Arena Sabam|Arena Sabam|Barrios exteriores|Hermana de la Efreetum. Juntas reciben el nombre de Arenas de los Genios.
+2560 930|E|1|Palacio de Pook|Pook's Palace|Barrios exteriores|Por fuera, un almacén pardo y sin gracia. Por dentro, la riqueza del bajá Pook, señor de la cofradía de ladrones, con harén, fieras y una celda rodeada de jaulas. Aquí acabó preso Regis en La gema del halfling.|gran cobre
+2690 890|P|1|El Camello que Escupe|The Spitting Camel|Barrios exteriores|Posada con mala clientela y peor bebida, a un paseo del Palacio de Pook.|gran oro
+2560 1010|M|3|El Círculo de los Pícaros|Rogues' Circle|Barrios exteriores|Plazuela de mendigos, rateros y soplones. Todo lo que pasa en ella se sabe en la cofradía.
+1660 1780|P|2|La Apuesta de Cobre|The Copper Ante|El puerto|Casa de juego y taberna de dos plantas llevada por medianos. Las mesas del sótano son las peligrosas.|gran cobre
+2250 1770|P|2|La Novena Campana|The Ninth Bell|El puerto|Taberna de dos pisos muy querida por las tripulaciones.|gran azul
+2450 1750|T|2|Palacio de la Ola Rompiente|Palace of the Cresting Wave|El puerto|Templo de siete pisos dedicado a Istishia, señor de las aguas.|domo azul
+2560 1810|P|3|La Estela del Delfín Negro|The Black Dolphin's Wake|El puerto|Taberna de dos plantas, vecina del templo de Istishia.|gran gris
+2650 1740|E|3|Salón de los Camaradas|Shipmates' Hall|El puerto|Sede de cinco pisos del gremio de maestros marineros.|gran verde
+1800 1770|P|3|El Corazón del Océano|The Ocean's Heart|El puerto|Casa de fiestas repartida en dos edificios.|gran rosa
+1480 1770|E|3|Maridah|Maridah|El puerto|Sede de la liga de capitanes de puerto, estibadores y barqueros.|gran gris
+2860 1770|E|3|Shelamardah|Shelamardah|El puerto|Sede de la Leal Orden de Pescaderos. Se huele antes de verla.|gran verde
+1980 1370|l|2|Las calles altas|The byways|Barrios centrales|Pasarelas elevadas por las que se mueven los ricos de los tres barrios centrales.
+2370 1180|l|2|El Muzad|The Muzad|Barrios centrales|Ciudad enterrada bajo la ciudad. Siglos de incendios y derrumbes dejaron calles enteras en la oscuridad, y hay quien nunca sale de ellas.
+2260 2480|l|2|El Malecón|The Seawall|El puerto|Muralla marina que protege la bahía desde hace milenios.
+2250 2230|a|1|Puerto de Calimport|Calimport harbor|El puerto|Bahía natural formada por la costa que se curva hacia el sur. Drizzt y Wulfgar entraron por aquí en busca de Regis y de Artemis Entreri.
+1500 2690|a|2|Mar Resplandeciente|Shining Sea|Alrededores|Aguas cálidas que separan Calimshan de Chult, con piratas en todas las rutas.
+4400 850|a|2|Río Calim|Calim River|Alrededores|Da de beber a la ciudad y riega la única franja verde de la comarca.
+1500 180|d|1|Desierto de Calim|Calim Desert|Alrededores|Arena, viento y dos genios enfrentados desde hace milenios.
