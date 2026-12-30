@@ -427,6 +427,15 @@ def muelle(q, p0, p1, w=8, sombra=False):
     for t in np.arange(3, ln, 4.5): z = p0 + v / ln * t; q.poly(rect(z[0], z[1], .5, w - .6, an)[:4], mad * .72)
 
 
+def puente(q, a, b, w=11, sombra=False, piedra='#c9c0aa', pilas=46):
+    """puente de piedra con tajamares entre a y b"""
+    a, b = np.array(a, float), np.array(b, float); v = b - a; n = np.linalg.norm(v); an = np.arctan2(v[1], v[0]); m = (a + b) / 2; c = hexc(piedra)
+    if sombra: return q.som(rect(*m, n / 2, w, an)[:4], 15)
+    for t in np.arange(pilas * .6, n - pilas * .3, pilas): q.poly(rect(*(a + v / n * t), 6, w + 5, an)[:4], c * .62)
+    for k, t in ((w, .5), (w - 1, 1.04), (w - 3.4, .86)): q.poly(rect(*m, n / 2 + 2, k, an)[:4], c * t)
+    for t in np.arange(6, n, 9): q.poly(rect(*(a + v / n * t), .5, w - 3.6, an)[:4], c * .7)
+
+
 def barco(q, X, Y, a, k=1, sombra=False, obra=False):
     t = np.array([(-20, 0), (-19, -5), (-6, -7), (8, -6), (22, 0), (8, 6), (-6, 7), (-19, 5)]) * k; ro = np.array([[np.cos(a), np.sin(a)], [-np.sin(a), np.cos(a)]]); c = np.array([X, Y], float); p = t @ ro + c
     if sombra: return q.som(p, 10 * k)

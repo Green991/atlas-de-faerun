@@ -1,0 +1,43 @@
+2080 610|g|1|Orilla Norte|North Bank|Orilla Norte|La Fortaleza, como la llaman los vecinos. Almacenes, oficinas y patios de caravanas tras una muralla propia. Pocos viven aquí.
+2460 1530|g|1|Orilla Sur|South Bank|Orilla Sur|La verdadera ciudad, con las posadas, el mercado, los templos y casi todos los habitantes. Al norte de la Carrera de los Saqueadores están las casas decentes.
+1900 2310|g|2|Los Tugurios|The slums|Orilla Sur|Al sur de la Carrera de los Saqueadores. Callejones torcidos, casas que se apoyan unas en otras y nadie que haya visto nada.
+1140 1150|E|1|Torre Arcana de los Huéspedes|Host Tower of the Arcane|Las islas|Sede de la Hermandad Arcana, con forma de árbol de piedra gigantesco y agujas por ramas. En Ríos de plata, el mago Dendybar el Abigarrado sigue desde aquí los pasos de Drizzt.##Fue destruida en la guerra del capitán Deudermont contra el archimago Arklem Greeth. Muchos años después volvió a levantarse.
+1205 1450|t|2|Torre del Mar|Sea Tower|Las islas|Primera fortaleza de los piratas de Luskan, en el pico sur de la isla. Ahora aloja a miembros menores de la Hermandad.
+1200 1300|i|2|Isla del Alfanje|Cutlass Island|Las islas|Dos picos rocosos separados por una playa de guijarros. Pertenece a la Hermandad Arcana.
+1690 1330|i|2|Isla Guardacerca|Closeguard Island|Las islas|Isla fortificada que cierra el paso a la del Alfanje. Es la finca del capitán Kurth.
+1665 1250|f|2|Torre Kurth|Kurth Tower|Las islas|Residencia del Gran Capitán Kurth, con cuartel, campo de entrenamiento y mazmorras.
+2065 1245|i|2|Isla de la Sangre|Blood Island|Las islas|Cuartel de la guarnición, con armería, barracones y una torre de catapultas.
+1335 935|i|3|Isla del Colmillo|Fang Island|Las islas|Rocas deshabitadas que destrozan todo lo que arrastra el río.
+1125 660|i|3|Isla Brazo del Puerto|Harbor Arm Island|Las islas|Islote rocoso que protege del oleaje el puerto militar.
+2765 1120|l|2|El Puente de Arriba|Upstream Span|Los puentes|El más alejado del mar y el más usado por las caravanas. Acaba en la Puerta Norte.
+2400 1180|l|3|El Puente de Dalath|Dalath's Span|Los puentes|El puente del medio. Nadie recuerda quién fue Dalath.
+2055 1370|l|3|El Cruce del Puerto|Harbor Cross|Los puentes|Dos tramos que pasan por la Isla de la Sangre. Solo cruzan los hombres de los Barcos o quien tenga permiso de un Capitán.
+1722 1480|l|3|El Arco Oscuro|Dark Arch|Los puentes|Lleva a la isla de Kurth. Si no eres de los suyos o de la Hermandad, te preguntarán.
+1390 1292|l|3|El Puente de la Espada|Sword Bridge|Los puentes|Último paso hacia la Torre Arcana.
+2765 1000|D|2|Puerta Norte|North Gate|Orilla Norte|Puerta forrada de hierro, guardada por treinta soldados y un mago. Aquí empiezan los problemas de Drizzt y sus amigos al llegar a la ciudad.
+2392 2462|D|1|Puerta Sur|South Gate|Orilla Sur|Entrada principal, entre los Dientes Gemelos, dos torres que doblan la altura de la muralla.
+2480 700|E|1|Escudo de Mirabar|Mirabar District|Orilla Norte|Recinto amurallado de las compañías comerciales de Mirabar, con sus propios guardias y sus propias reglas.
+2130 830|t|3|La Garganta|The Throat|Orilla Norte|Torre del agua. Entrar en su recinto se paga con la vida.
+2270 860|S|2|Casa Comercial del Dragón Rojo|Red Dragon Trading Post|Orilla Norte|La compañía de caravanas más próspera de la ciudad. Siempre busca escoltas.|gran rojo
+1545 700|l|1|Puerto Velas Blancas|Whitesails Harbor|Orilla Norte|Puerto militar amurallado. Los guardias disparan a quien se acerca sin permiso.
+1420 330|l|2|La Orilla Abierta|The Open Shore|Orilla Norte|Muelles de los barcos extranjeros, fuera de la muralla y sin control de nadie.
+2050 1905|M|1|El Mercado de Luskan|Luskan Market|Orilla Sur|Puestos con permiso de los Capitanes. Buena parte del género lo ha comprado antes alguien que ya no puede reclamarlo.
+2165 1830|l|1|El Carnaval del Prisionero|Prisoners' Carnival|Orilla Sur|Tablado donde se tortura y se ejecuta en público a los condenados mientras la gente aplaude. Lo peor de Luskan, a la vista de todos.
+1790 1930|E|2|El Cercado de los Capitanes|Captains' Close|Orilla Sur|Parque amurallado al oeste del mercado, con la fortaleza de Taerl y el pabellón de Suljack, dos de los cinco Grandes Capitanes.##Suljack murió asesinado durante la guerra que siguió a la caída de la Torre Arcana.
+1945 1755|E|3|Palacio de Baram|Baram's Palace|Orilla Sur|Residencia del Gran Capitán Baram, a una manzana del Cercado.|villa rojo
+1625 2090|E|2|Diez Robles|Ten Oaks|Orilla Sur|Fortaleza del Gran Capitán Rethnor, con diez robles viejos en el patio.
+2060 2420|E|2|Corte de los Capitanes|Captains' Court|Orilla Sur|Sede del gobierno, cerca de la muralla. Aquí se reúnen los cinco cuando no hay más remedio.|gran gris
+1660 1690|r|1|Ruinas de Illusk|Ruins of Illusk|Orilla Sur|Restos de una ciudad mucho más antigua. De noche los muertos se levantan, así que nadie construye encima.
+1420 2090|l|1|Playa del Dragón|Dragon Beach|Orilla Sur|El primer puerto de la ciudad. Barcos piratas, muelles podridos y ni un solo guardia.
+1530 1950|P|1|El Alfanje|The Cutlass|Orilla Sur|Taberna de la calle de la Media Luna, la última antes de los muelles. En Ríos de plata, Drizzt, Wulfgar, Bruenor y Regis salieron de ella a golpes.|gran rojo
+1540 2200|T|2|Templo de las Velas Rojas|Temple of Red Sails|Orilla Sur|Templo de Umberlee, la cruel diosa del mar. Los marineros pagan por si acaso.|domo cobre
+1600 1845|P|4|La Caracola|The Calling Conch|Orilla Sur|Taberna junto a los muelles, con cerveza y sopa de pescado.|gran verde
+1690 2260|P|3|La Rata Frita|The Fried Rat|Orilla Sur|Casa de comidas del callejón de las Ratas. El nombre no es una broma.|gran cobre
+2250 1640|t|3|La Aguja|The Needle|Orilla Sur|Torre del agua de la Orilla Sur, en la calle del Sol Poniente. Tampoco admite visitas.
+2445 1735|P|2|Posada Siete Velas|Seven Sails Inn|Orilla Sur|La mayor posada de Luskan y una de las pocas donde se duerme. La Hermandad Arcana la vigila de cerca.|gran azul
+2560 2000|T|2|Palacio de Invierno|The Winter Palace|Orilla Sur|Templo al aire libre de Auril, la Doncella de Escarcha, con arcos blancos y el cielo por tejado.
+2300 2090|T|3|Salón de los Guerreros|Hall of Warriors|Orilla Sur|Templo de Tempus, dios de la batalla.|cruz gris
+2270 2290|P|3|Las Armas Reales|The Royal Arms|Orilla Sur|Posada cara para comerciantes ricos y embajadores.|gran oro
+2660 1360|S|3|Casa de Caballos de Baliver|Baliver's House of Horses|Orilla Sur|Establos al pie del Puente de Arriba.|gran cobre
+3250 1040|a|1|Río Mirar|River Mirar|Alrededores|Baja helado desde Mirabar y la Columna del Mundo.
+700 1650|a|1|Mar de las Espadas|Sea of Swords|Alrededores|Campo de caza de los corsarios de Luskan, que caen sobre los barcos de Aguas Profundas y de Ruathym.
