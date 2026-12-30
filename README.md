@@ -3,7 +3,7 @@
 Mapa interactivo en español de Faerûn, el continente de los Reinos Olvidados, con planos de sus ciudades.
 
 - 617 lugares del continente, cada uno con su ficha
-- Plano de Aguas Profundas (122 lugares) y de Menzoberranzan (41)
+- Planos de Aguas Profundas (122 lugares), Menzoberranzan (41), Carradoon (19) y la Biblioteca Edificante (16)
 - Buscador en español e inglés, filtros, medición de distancias y marcadores propios
 - Hechos de novelas posteriores ocultos en un desplegable
 
@@ -27,7 +27,7 @@ Los marcadores propios se guardan en el navegador de cada dispositivo.
 | `docs/mapas.json` | Lista de ciudades disponibles |
 | `docs/lugares.json` y `docs/caminos.json` | Datos del continente |
 | `docs/<ciudad>.json` | Fichas de cada ciudad |
-| `docs/m`, `docs/c`, `docs/mz` | Imágenes del continente, Aguas Profundas y Menzoberranzan |
+| `docs/m`, `docs/c`, `docs/mz`, `docs/ca`, `docs/be` | Imágenes del continente, Aguas Profundas, Menzoberranzan, Carradoon y la Biblioteca Edificante |
 | `generador/` | Programas y textos con los que se dibuja todo |
 
 ## Generar los mapas
@@ -37,13 +37,15 @@ Se ejecuta desde `generador/`, después de `pip install -r requirements.txt`:
 - Continente: `python3 tiles.py`, `python3 merge.py` y `python3 build.py`
 - Aguas Profundas: `python3 ciudad.py`
 - Menzoberranzan: `python3 c_menzo.py`
+- Carradoon: `python3 c_carradoon.py`
+- Biblioteca Edificante: `python3 c_biblioteca.py`
 
 Si solo cambian las fichas, basta con `python3 build.py`, `python3 ciudad.py datos` o `python3 c_menzo.py datos`.
 
 ## Añadir una ciudad
 
 1. Escribe sus fichas en un `.txt`, con el formato de `menzo.txt`.
-2. Crea un `c_<ciudad>.py` que use `motor.py`, con `c_menzo.py` como modelo.
+2. Crea un `c_<ciudad>.py` que use `motor.py`, con `c_carradoon.py` como modelo si está al aire libre o `c_menzo.py` si es subterránea.
 3. Al ejecutarlo se dibujan las imágenes y la ciudad se añade sola a `mapas.json`. La clave debe coincidir con el identificador del lugar en `lugares.json`.
 
 En las fichas, lo que va detrás de `##` se oculta como posible destripe.

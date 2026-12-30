@@ -226,6 +226,177 @@ def circ(x, y, r):
     a = np.linspace(0, 6.283, 14); return np.c_[x + np.cos(a) * r, y + np.sin(a) * r]
 
 
+
+def suelo_superficie(F, hierba='#a9c06c'):
+    """terreno al aire libre. Campos posibles en F: land, ur, st, plaza, mt (monte), bo (bosque), ro (camino), fa (cultivos), park, gra, gp, lodo, cl, cl2 (acantilados)"""
+    nada = {'cl': 1e3, 'cl2': 1e3, 'land': 1e3}
+    def f(X, Y, g0):
+        g = lambda k: g0(k) if k in F else np.full(X.shape, nada.get(k, -1e3), np.float32)
+        fine = samp(N['fine'], X, Y); mid = samp(N['mid'], X, Y); lo = samp(N['lo'], X, Y)
+        r2 = samp(N['r2'], X, Y); r3 = samp(N['r3'], X, Y)
+        e = mid * 4 + fine * 1.2
+        land = g('land') + (fine * 1.2 + r3 * 1.2) * (1 - ss(-20, -5, g('ur')))
+        isl = ss(-.3, .3, land)
+        urb = ss(-2, 2, g('ur'))
+        mtd = g('mt') + e * 1.5
+        mt = ss(-22, 25, mtd); core = np.clip(mtd / 150, 0, 1)
+        r = np.zeros_like(X); amp, prev = .62, 1.
+        for i in range(5):
+            n = 1 - np.abs(samp(N['r%d' % i], X * .42 + mid * 5 + fine * (1.2 if i < 4 else 0), Y * .42 + lo * 5 + samp(N['h'], X, Y) * 3)) * .95
+            n = np.clip(n, -.6, 1); n = np.where(n > 0, n * n, n * .3); r += n * amp * prev
+            prev = np.clip(.35 + n * .9, .1, 1.1); amp *= (1.25 if i == 0 else .6)
+        c1, c2 = g('cl') + e * .9 + r3 * 1.5, g('cl2') + e * .9 + r3 * 1.5
+        fuera = (1 - urb) * ss(6, 30, land)
+        baja = 1.
+        esc = np.maximum(ss(-22, -14, c1) * ss(10, 0, c1) * baja, ss(-20, -12, c2) * ss(8, 0, c2)) * fuera
+        cl = np.minimum(np.abs(c1), np.abs(c2))
+        cos = ss(16, 3, land) * (1 - urb) * ss(0, 2, land)
+        Z = (lo * 1.2 + mid * 1.1 + fine * .16) * (1 - urb * .92) + mt * (6 + 26 * r + core * (70 + 74 * r)) * (1 - urb)
+        Z += 26 * (1 - ss(3, -20, c1) * baja) + 22 * (1 - ss(3, -18, c2)) + esc * (r3 * 1.6 + r2 * 2)
+        fa = ss(-1, 2, g('fa')); ang = np.floor((X + Y * .2) / 210) * 1.3
+        Z += fa * np.sin((X * np.cos(ang) + Y * np.sin(ang)) * .75) * .5
+        bos = ss(1.25, 1.6, samp(N['mid'], X * 1.3 + 400, Y * 1.3) * .8 + lo * .3) * (1 - urb) * (land > 10) * (1 - ss(-12, 0, g('ro'))) * (1 - fa) * (cl > 24) * (1 - ss(.35, .6, mt))
+        bos = np.maximum(bos, ss(0, 4, g('bo') + e * 1.5) * (1 - urb) * (land > 6) * (1 - ss(-10, -2, g('ro'))))
+        gr = ss(-2, 2, g('gra')); pk = ss(-1, 1, g('park')); gp = ss(-1.5, .5, g('gp')) * gr
+        bos = np.maximum(bos, np.maximum(gr * (samp(N['r2'], X * 1.2, Y * 1.2) > 1.0), pk * (r2 > .15)) * (1 - gp))
+        Tn, tid = R.trees(X, Y, 9.5)
+        bos = bos * (Tn > .12)
+        Z += bos * Tn * 6
+        gy, gx = np.gradient(Z, 1 / S)
+        nz = 1 / np.sqrt(1 + (gx * .62)**2 + (gy * .62)**2)
+        sh = np.clip((gx * .62 * .55 + gy * .62 * .62 + .56) * nz / .56, 0, 1.9)
+        c = np.empty(X.shape + (3,), np.float32); c[:] = hexc(hierba)
+        c = mix(c, '#c9cd80', np.clip(lo * .25 + mid * .18 + .5, 0, 1) * .75)
+        c = mix(c, '#8aae5e', np.clip(-mid * .3, 0, 1) * .6)
+        fc = np.where(((np.floor((X + Y * .2) / 210).astype(int) % 2) == 0)[..., None], hexc('#d3b766'), hexc('#9fae58'))
+        c = c + (fc - c) * (fa * .85)[..., None]
+        rock = mix(np.broadcast_to(hexc('#998d70'), c.shape).copy(), '#7a736a', ss(.5, 1.5, r))
+        c = c + (rock - c) * np.clip(ss(.22, .5, mt * (.45 + r * .4)) * .95 + esc * .85 + cos * .22, 0, 1)[..., None]
+        c = mix(c, '#eef1f2', ss(1.25, 1.5, r * (.25 + .75 * core) + core * .55) * mt * .85)
+        c = mix(c, '#d3bf8e', ss(-6, 6, g('lodo') + e) * (1 - urb))
+        c = mix(c, '#b59f74', ss(-6, 6, g('lodo') + e) * (1 - urb) * ss(.2, 1.2, r2 * .6 + mid * .5) * .6)
+        c = mix(c, '#d8c391', ss(-3, 1, g('ro')) * (1 - urb))
+        # ciudad: patios, calles, plazas
+        pat = mix(np.broadcast_to(hexc('#c3b187'), c.shape).copy(), '#a59467', np.clip(mid * .4 + fine * .15, 0, 1))
+        c = c + (pat - c) * urb[..., None]
+        c = mix(c, '#8fb057', pk * .9)
+        f, fid = R.cells(X, Y, 5.2)
+        pav = mix(np.broadcast_to(hexc('#d6cbb0'), c.shape).copy(), '#bdb196', fid * .7)
+        pav = mix(pav, '#9a8f78', ss(.14, .02, f) * .55)
+        std = g('st')
+        c = c + (pav - c) * (ss(-1, 1, std))[..., None]
+        c = mix(c, '#8f8468', ss(1.6, .2, np.abs(std)) * urb * .55)
+        c = c + (pav * np.array([1.02, .98, .9], np.float32) - c) * (ss(-1, 1, g('plaza')) * urb * .95)[..., None]
+        c = mix(c, '#93b45f', gr); c = mix(c, '#d9c99b', gp * .95)
+        # copas
+        tc = mix(np.broadcast_to(hexc('#4f8a3f'), c.shape).copy(), '#7aa84a', tid * .6)
+        c = c + (tc - c) * bos[..., None]
+        kk = np.where(sh < 1, .32 + .68 * sh, 1 + (sh - 1) * .42)
+        c = c * kk[..., None]; c *= (1 + fine * .014)[..., None]
+        c = mix(c, '#ecdca4', ss(8, 2, land) * (1 - urb) * (1 - ss(.15, .5, mt)) * .85)
+        dep = -land
+        wc = np.empty_like(c); wc[:] = hexc('#a9dcd8')
+        wc = mix(wc, '#64b7c8', ss(0, 38, dep)); wc = mix(wc, '#3f93b4', ss(28, 130, dep)); wc = mix(wc, '#2c749d', ss(110, 420, dep + lo * 30))
+        for q, al in ((8, .55), (18, .36), (31, .2)):
+            wc = mix(wc, '#e8f7f2', ss(1.1, .2, np.abs(dep - q + fine * .5)) * al)
+        wc *= (1 + (samp(N['r4'], X * .45, Y * 1.5) + samp(N['r3'], X * .5, Y * 1.4)) * .011 + lo * .012)[..., None]
+        out = wc + (c - wc) * isl[..., None]
+        out = mix(out, '#33403c', ss(1.3, .1, np.abs(land)) * .7)
+        return out
+    return f
+
+
+COL = dict(rosa='#d98a95', oro='#e0b040', azul='#3f78b8', cobre='#b8703c', blanco='#e6e2d6', gris='#8d929a', verde='#4f9068', rojo='#b03a2c')
+
+
+def singular(q, s, fase):
+    x, y = s['x'], s['y']; t = s['e'].split()
+    col = hexc(COL[t[1]]) if len(t) > 1 else hexc('#7d8aa0')
+    if t[0] == 'domo':
+        if fase: q.som(rect(x, y, 26, 26, .1)[:4], 12); q.som(circ(x, y, 18), 26); return
+        techo(q, x, y, 26, 22, .1, hexc('#d8d0be'), .8)
+        for dx, dy in ((-22, -18), (22, -18), (-22, 18), (22, 18)): cono(q, x + dx, y + dy, 6, col)
+        cono(q, x, y, 17, col, True)
+    elif t[0] == 'cruz':
+        k = 1.35 if s['k'] == 2 else 1
+        if fase: q.som(rect(x, y, 32 * k, 11 * k, 1.5)[:4], 20); q.som(rect(x, y - 4, 22 * k, 9 * k, 0)[:4], 18); q.som(circ(x, y + 26 * k, 8), 34); return
+        techo(q, x, y - 4, 23 * k, 9 * k, 0, col); techo(q, x, y, 32 * k, 11 * k, 1.5, col)
+        cono(q, x - 9 * k, y + 27 * k, 6.5 * k, col * .9); cono(q, x + 9 * k, y + 27 * k, 6.5 * k, col * .9)
+    elif t[0] == 'torre':
+        if fase: q.som(circ(x, y, 17), 44); return
+        cono(q, x, y, 24, hexc('#c9c0ac'), False); cono(q, x, y, 15, col)
+    elif t[0] == 'gran':
+        if fase: q.som(rect(x, y, 27, 18, .25)[:4], 17); return
+        techo(q, x, y, 27, 17, .25, col); techo(q, x + 8, y + 12, 13, 9, .25 + 1.57, col * .94)
+    elif t[0] == 'villa':
+        if fase: q.som(rect(x, y, 22, 14, .1)[:4], 14); return
+        muro(q, np.array([(-30, -26), (30, -26), (30, 26), (-30, 26), (-30, -26)]) + (x, y), 4)
+        techo(q, x, y - 6, 20, 10, .1, col, .6); techo(q, x - 14, y + 6, 13, 7, 1.67, col, .0); cono(q, x + 20, y - 6, 7, col)
+
+
+def sombra_casas(q, casas, h0=6, h1=13):
+    for x, y, hw, hd, a, b in casas: q.som(rect(x, y, hw, hd, a)[:4], rng.uniform(h0, h1))
+
+
+def dibuja_casas(q, casas, PAL):
+    for x, y, hw, hd, a, b in casas:
+        col = hexc(PAL[b][rng.integers(len(PAL[b]))]) * rng.uniform(.88, 1.1); z = rng.random(); u = np.array([np.cos(a), np.sin(a)]); v = np.array([-u[1], u[0]])
+        if z < .2 and min(hw, hd) > 8:
+            techo(q, x, y, hw, hd * .62, a, col); techo(q, *(np.array([x, y]) + u * hw * .55 * (1 if rng.random() < .5 else -1)), hw * .42, hd, a, col * .96)
+        else: techo(q, x, y, hw, hd, a, col, .75 if z > .72 else 0)
+        if rng.random() < .55:
+            p = np.array([x, y]) + u * hw * rng.uniform(-.6, .6) + v * hd * rng.uniform(-.3, .3); q.poly(rect(p[0], p[1], 1.5, 1.5, a)[:4], hexc('#4b3a34')); q.poly(rect(p[0] - .4, p[1] - .4, .8, .8, a)[:4], hexc('#d8c8b0'))
+
+
+def torres_de(muros, puertas, paso=200):
+    t = []
+    for w in muros:
+        w = np.array(w, float)
+        for a, b in zip(w[:-1], w[1:]):
+            n = int(np.linalg.norm(b - a) // paso); t += [tuple(a + (b - a) * i / (n + 1)) for i in range(n + 1)]
+        t.append(tuple(w[-1]))
+    return [p for p in t if all(np.hypot(p[0] - g[0], p[1] - g[1]) > 30 for g in puertas)]
+
+
+def murallas(q, muros, puertas, sombra, col='#8a5a48'):
+    """puertas = [(x, y, angulo en grados)]"""
+    T = torres_de(muros, puertas)
+    if sombra:
+        for w in muros: muro(q, w, 9, True)
+        for x, y in T: q.som(circ(x, y, 9), 18)
+        return
+    for w in muros: muro(q, w, 9)
+    for x, y in T: cono(q, x, y, 9.5, hexc(col))
+    for x, y, a in puertas:
+        a = np.deg2rad(a); u = np.array([np.cos(a), np.sin(a)]); techo(q, x, y, 26, 12, a, hexc(col) * 1.05)
+        for s in (-1, 1): cono(q, *(np.array([x, y]) + u * 27 * s), 13, hexc(col))
+
+
+def muelle(q, p0, p1, w=8, sombra=False):
+    p0, p1 = np.array(p0, float), np.array(p1, float); v = p1 - p0; ln = np.linalg.norm(v); m = (p0 + p1) / 2; an = np.arctan2(v[1], v[0]); mad = hexc('#9a7650')
+    if sombra: return q.som(rect(*m, ln / 2, w, an)[:4], 4)
+    q.poly(rect(*m, ln / 2, w + .6, an)[:4], mad * .5); q.poly(rect(*m, ln / 2 - .8, w - .4, an)[:4], mad)
+    for t in np.arange(3, ln, 4.5): z = p0 + v / ln * t; q.poly(rect(z[0], z[1], .5, w - .6, an)[:4], mad * .72)
+
+
+def barco(q, X, Y, a, k=1, sombra=False, obra=False):
+    t = np.array([(-20, 0), (-19, -5), (-6, -7), (8, -6), (22, 0), (8, 6), (-6, 7), (-19, 5)]) * k; ro = np.array([[np.cos(a), np.sin(a)], [-np.sin(a), np.cos(a)]]); c = np.array([X, Y], float); p = t @ ro + c
+    if sombra: return q.som(p, 10 * k)
+    q.poly((p - c) * 1.07 + c, hexc('#3c2a1c')); q.poly(p, hexc('#8a5f3a'))
+    if obra:  # casco en construcción: cuadernas
+        q.poly((p - c) * .84 + c, hexc('#4a3322'))
+        for d in np.arange(-15, 18, 4): q.poly(np.array([(d, -6), (d + 1.3, -6), (d + 1.3, 6), (d, 6)]) * k @ ro + c, hexc('#c79a62'))
+        return
+    q.poly((p - c) * .74 + c, hexc('#b98a58'))
+    for dx, w in ((-9, 11), (5, 13)):
+        q.poly(np.array([(dx - 1, -w), (dx + 4, -w * .5), (dx + 5.5, 0), (dx + 4, w * .5), (dx - 1, w)]) * k @ ro + c, hexc('#f3ecda')); q.poly(np.array([(dx - 1.6, -w), (dx + .2, -w), (dx + .2, w), (dx - 1.6, w)]) * k @ ro + c, hexc('#6b4a2c'))
+
+
+def puestos(q, x0, y0, rx, ry, n):
+    for _ in range(n):
+        t, k = rng.uniform(0, 6.28), np.sqrt(rng.uniform(0, 1)); c = hexc(['#c8382c', '#2f7fb8', '#e0b040', '#4f9a58', '#f0e8d8', '#b0509a'][rng.integers(6)])
+        r = rect(x0 + np.cos(t) * k * rx, y0 + np.sin(t) * k * ry, 4.6, 3.6, rng.uniform(-.2, .2)); q.poly([p + (1.6, 2) for p in r[:4]], hexc('#7d7156')); q.poly(r[:4], c); q.poly([r[0], r[1], (r[1] + r[2]) / 2, (r[0] + r[3]) / 2], c * 1.18)
+
 def guardar(full, dr):
     os.makedirs('../docs/' + dr, exist_ok=True)
     T = 2000; z = 3; im = full; niv = []
@@ -257,7 +428,7 @@ def registrar(clave, pre, sites, streets, meta):
     out = []; seen = set()
     for s in sites:
         i = pre + '-' + slug(s['n']); assert i not in seen, i; seen.add(i)
-        out.append(dict(id=i, x=round(s['x']), y=round(s['y']), t=s['t'], k=s['k'], n=s['n'], o=s['o'], r=s['r'], d=s['d']))
+        out.append(dict(id=i, x=round(s['x']), y=round(s['y']), t=s['t'], k=s['k'], n=s['n'], o=s['o'], r=s['r'], d=s['d'].split('##')[0], **({'s': s['d'].split('##')[1]} if '##' in s['d'] else {})))
     for c, es, en, p, d in streets:
         if not es: continue
         i = pre + '-' + slug(es); assert i not in seen, i; seen.add(i)

@@ -73,5 +73,79 @@
   ],
   "noche": true,
   "lug": "menzoberranzan.json"
+ },
+ "carradoon": {
+  "n": "Carradoon",
+  "W": 2600,
+  "H": 2000,
+  "KM": 0.001,
+  "dir": "ca",
+  "niv": [
+   [
+    0.25,
+    1,
+    1
+   ],
+   [
+    0.5,
+    1,
+    1
+   ],
+   [
+    1.0,
+    2,
+    1
+   ],
+   [
+    2.0,
+    3,
+    2
+   ]
+  ],
+  "umb": [
+   0,
+   0,
+   0.3,
+   0.45,
+   0.7
+  ],
+  "lug": "carradoon.json"
+ },
+ "biblioteca-edificante": {
+  "n": "Biblioteca Edificante",
+  "W": 1800,
+  "H": 1500,
+  "KM": 0.0004,
+  "dir": "be",
+  "niv": [
+   [
+    0.25,
+    1,
+    1
+   ],
+   [
+    0.5,
+    1,
+    1
+   ],
+   [
+    1.0,
+    1,
+    1
+   ],
+   [
+    2.0,
+    2,
+    2
+   ]
+  ],
+  "umb": [
+   0,
+   0,
+   0.4,
+   0.6,
+   0.85
+  ],
+  "lug": "biblioteca-edificante.json"
  }
 }

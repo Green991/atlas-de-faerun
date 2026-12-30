@@ -1,0 +1,18 @@
+1270 1290|g|1|Ciudad amurallada|Walled city|Carradoon|Casas de varios pisos apretadas tras la muralla. Viven aquí pescadores, artesanos y comerciantes que abastecen a las granjas y a la Biblioteca Edificante.##En 1385 CV la atacaron muertos vivientes y criaturas de las sombras, en la campaña del Rey Fantasma contra Espíritu Elevado.
+1335 375|g|1|La Isla|The island|Carradoon|Barrio de mercaderes ricos y gobernantes, separado del resto por el agua y por un puente vigilado.
+800 1005|g|3|Los Astilleros|Shipyards|Carradoon|El oficio que da fama al pueblo. Aquí se construyen casi todos los barcos del lago.
+1840 420|a|1|Lago Impresk|Impresk Lake|Alrededores|Lago de montaña, claro y frío, donde se refleja la nieve de las cumbres. Muchas mañanas lo cubre una niebla espesa.
+2300 1330|a|3|Río Shalane|Shalane River|Alrededores|Desagua el lago hacia el sur, camino del lago Shalane y del corazón de Erlkazar.
+1303 690|l|2|El Puente Largo|The long bridge|La Isla|Une la ciudad con la isla. Es el paseo preferido de los vecinos y un paso obligado para quien quiera tratar con los poderosos.
+1275 1140|M|1|El Mercado|The market|Ciudad amurallada|Plaza con puestos de pescado, verdura y lana. Los hermanos Rebolludo bajan a menudo a comprar para la cocina de la Biblioteca.
+1405 905|P|1|La Bragueta del Dragón|The Dragon's Codpiece|Ciudad amurallada|Posada acogedora de la calle Vista del Lago, regentada por Fredegar Harriman. Cadderly se aloja en ella en Máscaras de la noche, y no precisamente para descansar.|gran verde
+1010 1240|P|3|El Enano Dormilón|The Snoozing Dwarf Inn|Ciudad amurallada|Posada sencilla y barata, buena para dormir y mala para guardar secretos.|gran rojo
+1715 930|P|3|El Armario de la Polilla|The Moth Closet|Ciudad amurallada|Club privado al final de la calle Vista del Lago. Hay que ser socio, o conocer a uno.|gran azul
+1610 1290|t|2|Torre de Belisarius|Belisarius' tower|Ciudad amurallada|Hogar del mago Belisarius, viejo conocido de Cadderly y experto en libros raros. Llegar hasta él exige superar trampas e ilusiones.|torre azul
+1200 1195|S|4|La bodega del Mercado|Market winery|Ciudad amurallada|Vende vinos de los valles vecinos. Buena parte acaba en la bodega de la Biblioteca.
+1100 850|l|4|Los muelles|The docks|Ciudad amurallada|Embarcaderos de pescadores, siempre llenos de redes tendidas al sol.
+683 1090|D|3|Puerta de la Montaña|West gate|Ciudad amurallada|Salida hacia el camino que sube a la Biblioteca Edificante.
+1260 1600|D|3|Puerta del Sur|South gate|Ciudad amurallada|Da a las granjas y a la calzada que cruza Erlkazar.
+1796 1130|D|4|Puerta del Río|East gate|Ciudad amurallada|Lleva al vado y a los prados del Shalane.
+230 330|m|2|Montañas Copo de Nieve|Snowflake Mountains|Alrededores|Primeras cumbres de la cordillera. Detrás de ellas quedan la Biblioteca y, más lejos, el bosque de Shilmista.
+420 830|l|3|Camino de la Biblioteca|Trail to the Edificant Library|Alrededores|Sendero que trepa por la ladera hasta la Biblioteca Edificante.

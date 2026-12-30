@@ -1,0 +1,16 @@
+900 640|E|1|Biblioteca Edificante|Edificant Library|La Biblioteca|Mole de piedra cubierta de hiedra, de unos ciento veinte metros de lado y más de sesenta de altura, dedicada a Deneir y a Oghma. Funciona como un pueblo entero, con dormitorios, comedor, establos y talleres. Está abierta a todo el que no quiera usar el saber para hacer daño.##En 1362 CV la atacó Kierkan Rufo, convertido en vampiro por la Maldición del Caos. Cadderly derribó el edificio y construyó en su lugar la catedral Espíritu Elevado.
+900 760|l|2|Salas de lectura|The library proper|La Biblioteca|Ocupan la planta baja y guardan una cantidad incalculable de libros, pergaminos y objetos antiguos. El silencio es sagrado, salvo cuando pasa Pikel.
+775 540|l|3|Cocina de los Rebolludo|The kitchen|La Biblioteca|Reino de Iván, el enano de barba amarilla, y de su hermano Pikel, el de barba verde que quiere ser druida. ¡Uh, oh!
+1025 545|S|3|Laboratorio de Belago|Belago's alchemy shop|La Biblioteca|Taller del alquimista Vicero Belago, donde Cadderly consigue el aceite de impacto de sus dardos. Las explosiones son habituales.
+1010 660|l|2|Cuarto de Cadderly|Cadderly's room|La Biblioteca|Habitación llena de mapas, inventos y pergaminos. La ventana da al árbol de Percival, y el alféizar siempre tiene nueces.
+800 650|l|3|Sala de entrenamiento de Danica|Danica's training room|La Biblioteca|Aquí practica Danica Maupoissant los ejercicios del gran maestro Penpahg D'Ahn, piedra incluida.
+960 545|l|4|Despacho del decano|Dean Thobicus' office|La Biblioteca|Desde aquí dirige la orden de Deneir el decano Thobicus, no siempre de acuerdo con Cadderly.
+850 740|l|4|Cuarto de la maestra Pertelope|Pertelope's room|La Biblioteca|Habitación de la sabia Pertelope, la maestra que mejor entiende lo que le ocurre a Cadderly.
+775 720|l|2|Bodega y catacumbas|Wine cellar and catacombs|La Biblioteca|Bajo la bodega se extiende una red de túneles y criptas olvidados desde hace siglos. En ellos empieza la Maldición del Caos.
+1105 690|b|3|El árbol de Percival|Percival's tree|Los jardines|Hogar de Percival, la ardilla blanca, el único vecino al que Cadderly nunca niega nada.
+900 905|l|3|Los jardines|The gardens|Los jardines|Parterres, bancos de piedra y estatuas donde se pasea, se pinta y se discute de todo.
+610 720|E|3|Los establos|The stables|Los jardines|Cuadras para las monturas de los visitantes y los carros que suben de Carradoon.
+640 430|r|3|El mausoleo|The mausoleum|Los jardines|Panteón excavado en la ladera, detrás del edificio, donde descansan los maestros de la orden.
+1360 1290|l|3|Camino a Carradoon|Trail to Carradoon|La montaña|Sendero de montaña que baja hasta el lago Impresk y las puertas de Carradoon.
+350 250|m|1|Montañas Copo de Nieve|Snowflake Mountains|La montaña|Cumbres nevadas y bosques espesos. En ellas viven orogs, gigantes y algún dragón viejo.
+1420 480|b|3|Los pinares|The pinewoods|La montaña|Bosque de pinos y robles que rodea la Biblioteca.

@@ -41,8 +41,8 @@ C4 766 780|b|3|Bosque de Espinas|Thornwood|Lago del Vapor|Bosque cerrado por zar
 C4 790 250|d|2|Llanuras Brillantes|Shining Plains|Llanuras Brillantes|Praderas calurosas en las que el aire tiembla. Aquí rigen los centauros y los wemics junto a unas pocas ciudades humanas.
 C4 906 345|c|2|Ormath|Ormath|Llanuras Brillantes|Ciudad de jinetes en el centro de la llanura, siempre enfrentada a Lheshayl.
 C4 766 392|p|3|Lheshayl|Lheshayl|Llanuras Brillantes|Población de las llanuras, gobernada por tribus de jinetes.
-C4 563 411|p|2|Carradoon|Carradoon|Lago Impresk|Pueblo a orillas del lago Impresk, vecino de la Biblioteca Edificante y escenario del Quinteto del clérigo, de R. A. Salvatore.
-C4 492 316|l|2|Espíritu Elevado|Spirit Soaring|Lago Impresk|Catedral que Cadderly Bonaduce levantó con su propia magia sobre las ruinas de la Biblioteca Edificante, en las Montañas Copo de Nieve.
+C4 563 411|p|2|Carradoon|Carradoon|Lago Impresk|Pueblo amurallado de constructores de barcos en la orilla sur del lago Impresk, con una isla para ricos unida por un largo puente. Es el escenario de La pentalogía del clérigo, de R. A. Salvatore, y el lugar donde nació Cadderly.
+C4 492 316|l|2|Biblioteca Edificante|Edificant Library|Lago Impresk|Templo y biblioteca de Deneir y Oghma en las Montañas Copo de Nieve. En ella se criaron Cadderly y Danica, entre sabios, sacerdotes y los enanos Iván y Pikel.##La Maldición del Caos y el vampiro Kierkan Rufo acabaron con ella en 1362 CV. En su lugar, Cadderly levantó con su propia magia la catedral Espíritu Elevado (Spirit Soaring).
 C4 565 370|a|4|Lago Impresk|Impresk Lake|Lago Impresk|Lago de aguas quietas al pie de las Montañas Copo de Nieve.
 C4 491 220|m|2|Montañas Copo de Nieve|Snowflake Mountains|Lago Impresk|Montañas boscosas y nevadas donde transcurren las aventuras de Cadderly, Danica e Iván y Pikel Rebolludo.
 C4 443 192|b|3|Shilmista|Shilmista Forest|Lago Impresk|El Bosque de las Sombras, hogar de un pequeño reino de elfos al oeste de las montañas.
