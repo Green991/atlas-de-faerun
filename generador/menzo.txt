@@ -1,0 +1,37 @@
+# X Y en el dibujo de trabajo | tipo | imp | nombre | original | zona | ficha | edificio
+365 205|g|1|Muro Oeste|West Wall|Menzoberranzan|Barrio excavado en la pared occidental de la caverna, donde tienen su hogar algunas casas nobles menores. Aquí se crio Drizzt.
+430 505|g|1|Narbondellyn|Narbondellyn|Menzoberranzan|Barrio elegante de avenidas anchas junto a la columna de Narbondel. Viven aquí nobles y mercaderes que aspiran a subir a la meseta.
+655 408|g|1|Duthcloim|Duthcloim|Menzoberranzan|Barrio de artesanos, comerciantes y drow ricos sin título, en torno al Bazar.
+745 520|g|1|Eastmyr|Eastmyr|Menzoberranzan|Barrio humilde del este, donde se amontonan soldados, obreros y familias sin protección de una casa noble.
+893 455|g|1|Braeryn|The Braeryn (Stenchstreets)|Menzoberranzan|Las Calles Hediondas, el arrabal más mísero de la ciudad. Es refugio de esclavos huidos, enfermos y drow caídos en desgracia. Los nobles bajan a veces a cazar por diversión.
+560 668|g|1|Qu'ellarz'orl|Qu'ellarz'orl|Menzoberranzan|Meseta separada de la ciudad por un bosque de hongos gigantes. Solo las casas más poderosas pueden levantar aquí su fortaleza.
+717 222|g|1|Tier Breche|Tier Breche|Menzoberranzan|Caverna elevada que ocupa la Academia. Todos los nobles drow estudian aquí en una de sus tres escuelas y aprenden, sobre todo, a odiar a los elfos de la superficie.
+1000 715|g|2|Donigarten|Donigarten|Menzoberranzan|La despensa de la ciudad: lago, musgo, granjas de hongos y rebaños de rothes, todo trabajado por esclavos.
+403 392|l|1|Narbondel|Narbondel|Narbondellyn|Columna de piedra que une el suelo con el techo de la caverna y sirve de reloj. El archimago de la ciudad la calienta cada día con su magia, y el resplandor sube hasta que se apaga en la Muerte Negra, la medianoche drow.
+719 184|T|1|Arach-Tinilith|Arach-Tinilith|Tier Breche|Escuela de las sacerdotisas de Lolth, con forma de araña gigantesca. Quien sale de ella manda sobre los demás.|arana
+677 186|E|1|Sorcere|Sorcere|Tier Breche|Escuela de magos, una torre de muchas agujas. Para un varón noble es la vía más segura de ganar algo de respeto.|sorcere
+761 198|E|1|Melee-Magthere|Melee-Magthere|Tier Breche|Escuela de guerreros, con forma de pirámide. Drizzt fue el mejor de su promoción.|piramide
+583 348|M|1|El Bazar|The Bazaar|Duthcloim|Mercado donde se vende de todo: venenos, esclavos, armas o información. Se tolera a mercaderes de otras razas mientras resulten útiles. Los puestos cambian de sitio a menudo por ley.
+205 292|V|1|Casa Do'Urden|House Do'Urden|Muro Oeste|Daermon N'a'shezbaernon en su nombre antiguo. Hogar de la matrona Malicia, de Zaknafein y de Drizzt, excavado en la pared occidental y sin puertas a ras de suelo: hay que levitar hasta el balcón.|casa
+742 718|V|1|Casa Baenre|House Baenre|Qu'ellarz'orl|La Primera Casa desde hace milenios. Su recinto reúne veinte estalagmitas y treinta estalactitas huecas, rodeadas por una valla mágica con forma de telaraña. La matrona Baenre es la voz más escuchada por Lolth.|baenre
+323 632|V|2|Casa DeVir|House DeVir|Qu'ellarz'orl|Cuarta Casa hasta la noche en que nació Drizzt, cuando los Do'Urden la aniquilaron. En Menzoberranzan atacar a otra casa solo es delito si quedan testigos.|casa
+552 604|V|2|Casa Hun'ett|House Hun'ett|Qu'ellarz'orl|Rival encarnizada de los Do'Urden. De ella procedían los magos Masoj, primer dueño de Guenhwyvar, y Alton, el Sin Rostro.|casa
+453 540|V|3|Casa Barrison Del'Armgo|House Barrison Del'Armgo|Narbondellyn|Casa ambiciosa, conocida por el número y la corpulencia de sus guerreros.|casa
+265 540|V|3|Casa Faen Tlabbar|House Faen Tlabbar|Narbondellyn|Casa antigua de fama refinada y costumbres peligrosas, de las más influyentes de la ciudad.|casa
+403 612|V|3|Casa Mizzrym|House Mizzrym|Qu'ellarz'orl|Casa de negociadores y mentirosos consumados, enriquecida con el comercio fuera de la ciudad.|casa
+732 422|V|3|Casa Oblodra|House Oblodra|Duthcloim|Casa inquietante. A sus miembros se les atribuyen poderes de la mente que no dependen de Lolth ni de los magos, y nadie se siente cómodo con ellos.|casa
+500 478|V|4|Casa Fey-Branche|House Fey-Branche|Narbondellyn|Casa noble menor asentada en el barrio de Narbondellyn.|casa
+803 430|l|2|La Sima de la Garra|The Clawrift|Duthcloim|Grieta profundísima abierta en mitad de la ciudad. En sus paredes hay cuevas, y no todas están vacías.
+455 322|l|3|La Falla de la Niebla|The Mistrift|Muro Oeste|Barranco siempre cubierto de vapor que separa el Muro Oeste de los barrios bajos.
+275 252|l|4|La Falla del Oeste|The Westrift|Muro Oeste|Barranco estrecho del extremo occidental, cruzado por puentes de telaraña.
+478 560|b|2|Bosque de hongos|The mushroom forest|Qu'ellarz'orl|Setas gigantes de colores fosforescentes que marcan la frontera de la meseta noble. Los plebeyos no deben cruzarla.
+1060 625|a|2|Lago Donigarten|Lake Donigarten|Donigarten|Lago oscuro y frío, reserva de agua y pesca de la ciudad.
+1043 604|i|3|Isla de los Rothes|Isle of Rothe|Donigarten|Isla donde pastan los rothes, el ganado de la Suboscuridad. Los pastores suelen ser esclavos orcos o goblins.
+905 612|d|4|Granjas de hongos|Fungi Farms|Donigarten|Bancales de setas comestibles abonados con todo lo que la ciudad desecha.
+716 262|l|4|Escalinata de la Academia|Tier Breche stairs|Tier Breche|Gran escalera que sube a la Academia, vigilada por dos arañas de jade que cobran vida ante los intrusos.
+98 214|D|3|Vías del Oeste|Westways|Túneles|Túneles que llevan hacia el oeste. A unos setenta kilómetros por ese lado queda Blingdenstone, la ciudad de los gnomos de las profundidades.
+880 300|D|3|Vías Maestras|Masterways|Túneles|Principal salida hacia la Suboscuridad, por donde parten las patrullas y las caravanas.
+1070 441|D|3|Vías Errantes|Wanderways|Túneles|Laberinto de túneles del nordeste, útil para quien prefiere que no lo sigan.
+1130 740|D|3|Vías del Este|Eastways|Túneles|Pasadizos que salen de Donigarten hacia el este.
+862 790|D|4|Vías Índigo|Indigoways|Túneles|Galerías estrechas bajo la meseta, teñidas por hongos azulados.
+500 80|l|3|El Dominio Oscuro|Dark Dominion|Túneles|Anillo de túneles que rodea la ciudad y que patrullan sus soldados. Más allá empieza la Suboscuridad salvaje.

@@ -1,0 +1,123 @@
+# ---------------- TIERRAS CENTRALES OCCIDENTALES
+B3 648 275|c|1|Puerta de Baldur|Baldur's Gate|Costa de la Espada|Metrópoli mercantil sobre el río Chionthar, gobernada por cuatro duques y vigilada por el Puño Llameante. La Ciudad Alta es de los patricios y la Baja, de todos los demás. La fundó el héroe Balduran y es escenario de la famosa serie de videojuegos.
+B3 601 276|p|4|Barba de Ulgoth|Ulgoth's Beard|Costa de la Espada|Aldea de pescadores en la orilla norte de la desembocadura del Chionthar, punto de partida hacia la Torre de Durlag en el videojuego.
+B3 543 71|p|4|Costarrugiente|Roaringshore|Costa de la Espada|Puerto pequeño y tumultuoso en la costa al norte de Puerta de Baldur.
+B3 670 398|p|3|Posada del Brazo Amigo|Friendly Arm Inn|Costa de la Espada|Fortaleza de un antiguo sacerdote de Bhaal convertida en posada por el gnomo Bentley Alzaespejo. Dentro de sus muros está prohibida toda violencia.
+B3 583 496|f|1|Candelero|Candlekeep|Costa de la Espada|Biblioteca fortificada sobre un acantilado, la mayor colección de libros y profecías de Faerûn. Aquí predijo Alaundo la llegada de los hijos de Bhaal. Para entrar hay que donar un libro que no tengan. También se ha traducido como Alcázar de la Candela.
+B3 628 525|p|3|Beregost|Beregost|Costa de la Espada|Pueblo de paso en el Camino de la Costa, fundado alrededor de una escuela de magia que se destruyó a sí misma. Un gran templo de Lathander domina las afueras.
+B3 779 670|p|3|Nashkel|Nashkel|Amn|Pueblo minero en la frontera norte de Amn. Sus minas de hierro son el primer gran misterio de Baldur's Gate.
+B3 597 376|b|3|Bosque de la Capa|Cloakwood|Costa de la Espada|Bosque tupido al sur del Chionthar, donde pululan arañas, wyverns y hadas de mal genio.
+B3 885 380|b|2|Bosque de los Dientes Afilados|Wood of Sharp Teeth|Costa de la Espada|Bosque enorme y peligroso al este de Puerta de Baldur, llamado también Bosque de los Hombres Lobo. Sus claros esconden dinosaurios, licántropos y ruinas.
+B3 870 519|t|3|Torre de Durlag|Durlag's Tower|Costa de la Espada|Torre del enano Durlag Matatrols, que la llenó de trampas tras perder a su clan a manos de unos dobles. Sus niveles inferiores son legendarios por lo mortíferos.
+B3 895 509|p|4|Gullykin|Gullykin|Costa de la Espada|Aldea mediana de madrigueras, vecina de la Torre de Durlag.
+B3 961 215|c|2|Elturel|Elturel|Elturgard|Ciudad santa sobre un acantilado del Chionthar, capital de Elturgard. Durante décadas la iluminó un segundo sol, el Compañero, hasta que ese prodigio la arrastró entera a Avernus.
+B3 1012 316|g|3|Elturgard|Elturgard|Tierras Centrales Occidentales|Teocracia de paladines y sacerdotes gobernada desde Elturel. Incluye Berdusk, Scornubel, Soubar y Triel.
+B3 1139 250|c|2|Scornubel|Scornubel|Elturgard|La Ciudad de las Caravanas, cruce fluvial y terrestre sin murallas donde se compra y se vende de todo. Los tratos dudosos se cierran de noche.
+B3 1071 190|p|4|Triel|Triel|Elturgard|Aldea empalizada en la Vía del Comercio, entre Scornubel y Soubar.
+B3 966 38|p|4|Soubar|Soubar|Elturgard|Aldea y abadía aisladas en la Vía del Comercio, refugio de viajeros a mitad de los llanos.
+B3 898 114|d|2|Campos de los Muertos|Fields of the Dead|Tierras Centrales Occidentales|Praderas onduladas donde se han librado incontables batallas. Los arados sacan a la luz huesos, espadas y, a veces, a sus dueños.
+B3 880 12|r|4|Puente de Boareskyr|Boareskyr Bridge|Tierras Centrales Occidentales|Puente de piedra sobre el Agua Sinuosa, lugar de acampada de caravanas.##Aquí Cyric mató a Bhaal durante la Era de los Trastornos, y las aguas río abajo quedaron negras y envenenadas.
+C3 60 403|c|2|Berdusk|Berdusk|Elturgard|La Joya del Valle, ciudad sobre el Chionthar. Su Salón del Crepúsculo fue durante años el cuartel de los Arpistas en el oeste.
+C3 242 471|c|2|Iriaebor|Iriaebor|Tierras Centrales Occidentales|La Ciudad de las Mil Agujas, encajada en una cresta estrecha: como no puede crecer a lo ancho, sus comerciantes compiten en levantar torres cada vez más altas.
+C3 308 485|p|4|Easting|Easting|Tierras Centrales Occidentales|Pueblo ganadero junto al Chionthar, en el camino de Iriaebor a Cormyr.
+C3 124 469|p|4|Puerta de Fendarl|Fendarl's Gate|Tierras Centrales Occidentales|Aldea pequeña junto al Chionthar, entre Berdusk e Iriaebor.
+C3 212 372|p|4|Asbravn|Asbravn|Tierras Centrales Occidentales|Pueblo agrícola del Valle del Crepúsculo, protegido por los Jinetes de Capa Roja.
+C3 217 277|p|4|Hluthvar|Hluthvar|Tierras Centrales Occidentales|Pueblo amurallado y desconfiado, siempre pendiente de sus vecinos zhentarim de Fuerte Oscuro.
+C3 252 186|f|2|Fuerte Oscuro|Darkhold|Tierras Centrales Occidentales|Castillo de piedra negra construido, según se dice, por gigantes. Es la gran base de los zhentarim en el oeste.
+C3 72 91|p|4|Hardbuckler|Hardbuckler|Tierras Centrales Occidentales|Pueblo gnomo en gran parte subterráneo. Los viajeros pagan por guardar objetos valiosos en sus almacenes.
+C3 157 132|p|4|Orilla de la Colina|Hill's Edge|Tierras Centrales Occidentales|Pueblo sin ley cerca de los Picos del Ocaso, donde los zhentarim compran lealtades.
+C3 120 237|b|3|Bosque de Reaching|Reaching Woods|Tierras Centrales Occidentales|Bosque de sátiros, centauros y druidas entre los ríos Reaching y Chionthar.
+C3 309 150|m|2|Montañas del Ocaso|Sunset Mountains|Tierras Centrales Occidentales|Macizo que separa las Tierras Centrales de Cormyr. En sus pasos operan bandidos, trasgos y zhentarim.
+C3 272 256|m|4|Colinas Lejanas|Far Hills|Tierras Centrales Occidentales|Colinas ventosas alrededor de Fuerte Oscuro.
+C3 338 52|l|3|Pozo de los Dragones|Well of Dragons|Tierras Centrales Occidentales|Volcán extinguido que sirve de cementerio a los dragones. El Culto del Dragón eligió este lugar para intentar liberar a Tiamat.
+C3 32 533|p|3|Greenest|Greenest|Tierras Centrales Occidentales|Pueblo próspero de la llanura. El asalto de un dragón azul y del Culto del Dragón abre la aventura El tesoro de la Reina Dragón.
+C3 67 621|d|2|Campos Verdes|Greenfields|Tierras Centrales Occidentales|Llanura de hierba alta al norte de Amn, salpicada de granjas y de rebaños.
+C3 478 726|d|2|Llanura de los Gigantes|The Giant's Plain|Tierras Centrales Occidentales|Estepa inmensa y casi vacía entre los Montes de los Trols y los Montes de la Carrera del Gigante.
+C3 456 426|c|3|Proskur|Proskur|Tierras Centrales Occidentales|Ciudad comercial en el camino de Cormyr. Tras años bajo control cormyreano, se la conoce por la fama de sus ladrones.
+C3 575 509|c|2|Elversult|Elversult|Costa del Dragón|Ciudad entre estanques y colinas boscosas, limpia de contrabandistas gracias a la aventurera Yanseldara. La iglesia de Amaunator renació aquí.
+C3 655 690|m|2|Montes de la Carrera del Gigante|Giant's Run Mountains|Tierras Centrales Occidentales|Cordillera aislada que, según la leyenda, se formó cuando un titán tropezó en su huida.
+C3 240 648|m|3|Montes de los Trols|Troll Mountains|Amn|Montañas de la frontera oriental de Amn. Su nombre no engaña a nadie.
+C2 281 501|c|1|Evereska|Evereska|Tierras Centrales Occidentales|Último Hogar, ciudad élfica secreta en el valle de las Colinas Shaeradim, protegida por un mythal.##Los phaerimm la sitiaron cuando regresó la ciudad de Sombra.
+C2 255 398|m|4|Colinas Grisapa|Greycloak Hills|Tierras Centrales Occidentales|Colinas brumosas colonizadas por elfos de Evereska vestidos de gris, que excavan antiguas tumbas netherinas.
+C2 216 330|d|4|Páramo Solitario|Lonely Moor|Tierras Centrales Occidentales|Páramo vacío y ventoso junto a Anauroch, tierra de paso de gnolls y zhentarim.
+C2 113 224|p|4|Parnast|Parnast|Frontera Salvaje|Aldea en la Ruta Negra, última parada antes del desierto. Los zhentarim la controlan con discreción.
+C2 87 647|p|4|Yarthrain|Yarthrain|Tierras Centrales Occidentales|Aldea de cazadores perdida en la llanura, al sur del Marjal de Chelimber.
+C2 142 675|l|4|Colina de las Almas Perdidas|Hill of Lost Souls|Tierras Centrales Occidentales|Antiguo volcán aislado en la llanura, al sur del Marjal de Chelimber, rodeado de supersticiones.
+# ---------------- ANAUROCH
+C2 555 365|d|1|Anauroch|Anauroch|Anauroch|El Gran Desierto, surgido sobre los restos del imperio de Netheril cuando los phaerimm absorbieron la vida de la tierra. Hay dunas ardientes al sur, roca viva en el centro y hielo al norte. Lo recorren los nómadas bedine.
+C1 625 270|d|2|El Hielo Alto|The High Ice|Anauroch|Casquete glaciar que cubre el norte de Anauroch, el pedazo de invierno más extraño del mundo: un glaciar junto a un desierto.
+C1 293 630|d|3|Mar Congelado|Frozen Sea|Anauroch|Llanura de sal y arena, antiguo lecho del Mar Estrecho que bañaba las ciudades de Netheril.
+C1 927 400|a|4|Lashloc|Lashloc (The Lake of Ice)|Anauroch|Lago helado en medio del Hielo Alto.
+C2 669 135|d|3|Llanura de las Piedras Erguidas|Plain of Standing Stones|Anauroch|Extensión pedregosa sembrada de columnas de roca, donde la tierra vuelve poco a poco a ser verde.
+C2 690 464|r|2|Enclave de Sombra|Shade|Anauroch|Lugar del desierto ligado a Thultanthar, la ciudad voladora netherina que huyó al Plano de las Sombras.##La ciudad volvió en 1372 CV y fue derribada sobre Myth Drannor en 1487 CV.
+C2 608 597|c|3|Orofin|Orofin|Anauroch|Ciudad netherina reconstruida por los shadovar cerca del verde valle del Saiyaddar.
+C2 418 550|d|3|La Espada|The Sword|Anauroch|Región de dunas del sur de Anauroch, territorio principal de las tribus bedine.
+C2 416 772|r|4|Lundeth|Lundeth|Anauroch|Ruinas netherinas medio enterradas en el borde sur del desierto.
+C2 520 695|r|4|Rasilith|Rasilith|Anauroch|Ciudad sepultada por la arena, de la que solo asoman algunas torres.
+C2 423 641|l|4|Oasis del Ojo del León|Lion's Eye Oasis|Anauroch|Oasis vital para las caravanas y las tribus del sur del desierto.
+C2 710 520|m|3|Agujas de la Cimitarra|Scimitar Spires|Anauroch|Espinazo rocoso y afilado en mitad del desierto.
+C2 840 670|m|2|Montañas de la Boca del Desierto|Desertsmouth Mountains|Los Valles|Cordillera que frena el avance de Anauroch hacia los Valles. Es rica en ruinas del reino de Tethyamar y en trasgos.
+C2 943 469|r|3|Minas de Tethyamar|Mines of Tethyamar|Los Valles|Reino enano perdido a manos de demonios y orcos. Sus herederos todavía sueñan con recuperarlo.
+C2 1035 467|t|4|Torre Llameante|Flaming Tower|Los Valles|Torre de un gigante de fuego que después usaron los zhentarim.
+# ---------------- CORMYR
+C3 830 315|g|1|Cormyr|Cormyr|Cormyr|El Reino del Bosque, monarquía de la casa Obarskyr con más de catorce siglos de historia. Lo defienden los Dragones Púrpura y los Magos de Guerra. El rey Azoun IV fue su soberano más célebre.
+C3 638 354|c|1|Suzail|Suzail|Cormyr|Capital de Cormyr y sede del palacio real, en la orilla norte del Lago de los Dragones. Es un puerto elegante, ordenado y lleno de conspiraciones cortesanas.
+C3 729 204|c|2|Arabel|Arabel|Cormyr|Gran ciudad fortificada del norte del reino, cruce de caminos y tierra de mercenarios. Se ha rebelado tantas veces que la corona nunca la pierde de vista.
+C3 699 362|c|2|Marsember|Marsember|Cormyr|Ciudad de canales, nieblas y contrabandistas construida sobre islotes. Los cormyreanos dicen que se huele antes de verla.
+C3 762 336|c|3|Wheloon|Wheloon|Cormyr|Ciudad de tejados verdes a orillas del Wyvernflow. La corona llegó a convertirla en prisión para los seguidores de Shar.
+C3 562 181|f|2|Cuerno Alto|High Horn|Cormyr|La mayor fortaleza militar del reino, que guarda el paso de los Cuernos de Tormenta. Aquí se forman los Dragones Púrpura.
+C3 765 156|f|3|Risco del Castillo|Castle Crag|Cormyr|Fortaleza que vigila el paso hacia las Tierras de Piedra y las incursiones trasgas.
+C3 665 215|p|3|Estrella Vespertina|Eveningstar|Cormyr|Pueblo tranquilo con un templo a Lathander, base de los aventureros que exploran las Salas Encantadas.
+C3 655 189|r|4|Salas Encantadas|Haunted Halls|Cormyr|Antigua fortaleza excavada en un desfiladero, refugio de bandidos y destino clásico de aventureros novatos.
+C3 642 260|p|4|Dhedluk|Dhedluk|Cormyr|Aldea de leñadores en mitad del Bosque del Rey.
+C3 628 288|p|4|Waymoot|Waymoot|Cormyr|Pueblo fortificado en un claro del Bosque del Rey, famoso por sus caballos.
+C3 704 289|p|4|Immersea|Immersea|Cormyr|Pueblo a orillas del Wyvernwater, solar de la familia Wyvernspur.
+C3 676 314|p|4|Hilp|Hilp|Cormyr|Aldea agrícola en la encrucijada entre Suzail, Arabel y Wheloon.
+C3 905 281|p|4|Thunderstone|Thunderstone|Cormyr|Pueblo de cazadores y pescadores al pie de los Picos del Trueno.
+C3 483 208|p|4|Pico del Águila|Eagle Peak|Cormyr|Aldea de montaña en la ladera occidental de los Cuernos de Tormenta.
+C3 660 268|b|3|Bosque del Rey|King's Forest|Cormyr|Bosque cuidado como un parque, coto real de los Obarskyr. Los furtivos arriesgan mucho.
+C3 902 178|b|3|Bosque de Hullack|Hullack Forest|Cormyr|Bosque oscuro y poco explorado del este del reino, con valles perdidos y seres muy antiguos.
+C3 737 361|b|4|Bosque del Ermitaño|Hermit's Wood|Cormyr|Bosquecillo entre Marsember y Wheloon.
+C3 787 262|a|3|Wyvernwater|Wyvernwater|Cormyr|Gran lago interior de Cormyr, muy rico en pesca.
+C3 698 422|a|1|Lago de los Dragones|Dragonmere (Lake of Dragons)|Cormyr|Extremo occidental del Mar de las Estrellas Caídas, llamado así por los dragones que lo sobrevolaban. Es la salida al mar de Cormyr.
+C3 602 173|m|2|Cuernos de Tormenta|Storm Horns|Cormyr|Montañas que protegen Cormyr por el norte y el oeste, azotadas por tormentas y tribus trasgas.
+C3 955 145|m|2|Picos del Trueno|Thunder Peaks|Cormyr|Cordillera entre Cormyr y los Valles. Sus tormentas eléctricas no son siempre naturales: allí anida el dragón Aurgloroasa.
+C3 545 111|n|4|Marjales de Farsea|Farsea Marshes|Cormyr|Ciénagas que cubren una civilización olvidada, cuyos restos enferman a quien los toca.
+C3 415 237|n|4|Marjal de Tun|Marsh of Tun|Cormyr|Pantano que oculta las ruinas del reino de Tunland, ideal para bandidos.
+C3 910 312|n|3|Gran Pantano|Vast Swamp|Cormyr|Ciénaga de la frontera con Sembia, hogar de hombres lagarto, dragones negros y contempladores.
+C3 919 45|p|3|Tilverton|Tilverton|Cormyr|Ciudad fronteriza entre Cormyr y los Valles, paso obligado de caravanas.##Fue borrada en una sola noche durante la guerra contra Sombra. Queda un cráter oscuro en el que nadie quiere acampar.
+C3 575 63|d|4|Tierras de Piedra|Stonelands|Cormyr|Yermo rocoso al norte de Cormyr, dominio de trasgos y de los zhentarim.
+# ---------------- COSTA DEL DRAGON
+C3 915 478|c|2|Puerta Oeste|Westgate|Costa del Dragón|Ciudad portuaria rica y corrupta, donde los príncipes mercaderes gobiernan de día y las Máscaras Nocturnas, un gremio de ladrones y vampiros, de noche.
+C3 756 481|c|3|Teziir|Teziir|Costa del Dragón|Puerto relativamente nuevo, levantado por mercaderes que querían competir con Puerta Oeste.
+C3 607 467|r|4|Ilipur|Ilipur|Costa del Dragón|Antiguo puerto venido a menos en la orilla sur del Lago de los Dragones.
+C3 642 487|r|4|Pros|Pros|Costa del Dragón|Pequeño puerto en ruinas, vecino de Ilipur.
+C3 440 492|d|3|Estepas del Relámpago|Lightning Steppes|Costa del Dragón|Llanura abierta al oeste del Lago de los Dragones, castigada por las tormentas.
+# ---------------- LOS VALLES
+C3 1110 20|g|1|Los Valles|The Dalelands|Los Valles|Comunidades libres de granjeros alrededor del bosque de Cormanthor, unidas por un pacto con los elfos. El calendario de Faerûn, el Cómputo de los Valles, empieza con ese acuerdo.
+C2 1070 618|p|1|Valle de las Sombras|Shadowdale|Los Valles|El valle más famoso de los Reinos: en una granja vive Elminster, y en su posada, La Calavera Vieja, se cruzan reyes y ladrones. Ha rechazado una y otra vez a los ejércitos de Fuerte Zhentil.
+C2 1027 502|p|3|Cascada de la Daga|Dagger Falls|Los Valles|Capital del Valle de la Daga, pueblo duro y frío que ha sufrido varias ocupaciones zhentarim.
+C2 999 555|g|4|Valle de la Daga|Daggerdale|Los Valles|El valle más septentrional, montañoso y pobre, tierra del aventurero Randal Morn.
+C2 925 705|l|4|Paso de las Sombras|Shadow Gap|Los Valles|Paso de montaña que une Cormyr con el Valle de las Sombras.
+C2 1160 521|p|4|Voonlar|Voonlar|Los Valles|Pueblo al norte del Valle de las Sombras, habitualmente en manos de simpatizantes de los zhentarim.
+D2 92 698|p|3|Ashabenford|Ashabenford|Los Valles|Capital del Valle de la Niebla, a orillas del Ashaba y en pleno camino hacia Hillsfar.
+C2 1139 700|g|4|Valle de la Niebla|Mistledale|Los Valles|Valle ancho y fértil en un claro natural de Cormanthor, defendido por los Jinetes de Mistledale.
+D2 196 672|l|4|La Piedra Erguida|Standing Stone|Los Valles|Monolito gris que elfos y humanos levantaron para sellar el Pacto de los Valles. Con él comienza el año 1 CV.
+D2 201 742|p|3|Essembra|Essembra|Los Valles|Capital del Valle de la Batalla, dividida en su día entre los seguidores de lord Ilmeth y los forasteros.
+D2 184 794|g|4|Valle de la Batalla|Battledale|Los Valles|Colinas suaves que han visto pasar a todos los ejércitos de la región.
+D3 278 57|p|4|Hap|Hap|Los Valles|Aldea del Valle de la Batalla, junto a la colina de Haptooth, con pasadizos drow en su interior.
+D3 254 111|p|4|Vado de Wright|Wright's Ferry|Los Valles|Paso del río Ashaba en el Valle de la Pluma.
+D3 295 105|p|3|Cascadas de la Pluma|Feather Falls|Los Valles|Centro del Valle de la Pluma, tierra de pastores junto al Ashaba.
+D3 407 124|p|4|Scardale|Scardale|Los Valles|Puerto del Valle de la Cicatriz, arrasado por guerras y peste tras las conquistas de Lashan.
+D2 438 784|p|3|Harrowdale|Harrowdale|Los Valles|Pueblo portuario del Valle de la Grada, el más antiguo y sosegado de los Valles.
+C3 1088 130|p|4|Colina del Amanecer Lunar|Moonrise Hill|Los Valles|Aldea del Valle Profundo, rodeada de bosque.
+C3 1118 176|p|3|Highmoon|Highmoon|Los Valles|Capital del Valle Profundo, refugio de semielfos en el paso hacia Cormyr y Sembia.
+C3 1019 247|p|4|Highcastle|Highcastle|Los Valles|Fortaleza y pueblo del Valle Alto, en los pastos de los Picos del Trueno.
+C3 1165 265|p|4|Puente de Arch|Archenbridge|Los Valles|Capital del Valle del Arco, pueblo mercantil gobernado por las enigmáticas Espadas.
+D2 271 640|b|1|Cormanthor|Cormanthor|Cormanthor|La gran foresta élfica que cubre el centro de los Valles, último jirón del bosque que ocupaba medio continente. Los elfos lo han abandonado y vuelto a reclamar varias veces.
+D2 193 629|r|1|Myth Drannor|Myth Drannor|Cormanthor|La Ciudad del Canto, donde elfos, humanos y enanos vivieron juntos bajo un mythal. Cayó en 714 CV ante un ejército de demonios.##Fue recuperada en 1375 CV y volvió a ser destruida cuando Sombra se estrelló sobre ella.
+D2 371 568|p|4|Árbol de los Elfos|Elventree|Cormanthor|Comunidad de elfos, semielfos y humanos en el norte del bosque, cercana a los Arpistas.
+C2 960 655|b|4|Bosque Arañacecho|Spiderhaunt Wood|Los Valles|Bosque plagado de arañas gigantes al oeste del Valle de las Sombras.
+C2 1078 322|b|3|Bosque Fronterizo|Border Forest|Los Valles|Bosque que separa el desierto de las tierras de la Luna. Lo habitan criaturas feéricas hostiles a los zhentarim.
+C3 1096 74|r|4|Semberholme|Semberholme|Cormanthor|Antiguo refugio élfico junto al lago Sember, con cavernas de piedra caliza y un encanto protector.
+C3 1084 101|a|4|Lago Sember|Lake Sember|Cormanthor|Lago sagrado para los elfos, en cuyas orillas estuvo Semberholme.

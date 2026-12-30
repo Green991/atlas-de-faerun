@@ -1,0 +1,98 @@
+# X Y | tipo | imp | nombre | original | barrio | ficha | edificio
+# ------------ BARRIOS
+960 1850|g|1|Distrito del Mar|Sea Ward|Aguas Profundas|El barrio más rico de la ciudad, en lo alto de la meseta y de cara al océano. Aquí están las villas de la nobleza y muchos de los grandes templos. Sus calles son anchas, limpias y muy vigiladas.
+2250 1650|g|1|Distrito Norte|North Ward|Aguas Profundas|Barrio tranquilo de nobles discretos, comerciantes acomodados y buenas posadas. Es menos ostentoso que el Distrito del Mar, y por eso mucha gente lo prefiere.
+1800 3480|g|1|Distrito del Castillo|Castle Ward|Aguas Profundas|Corazón político de la ciudad. Reúne el palacio, el castillo, el Mercado y la torre del Bastón Negro, además de sedes de gremios y tabernas para gente con dinero.
+2400 4560|g|1|Distrito del Comercio|Trades Ward|Aguas Profundas|Aquí no se duerme: tiendas, talleres y casas gremiales abren de día y de noche. Es el barrio de los artesanos y de los negocios honrados, o casi.
+1950 5150|g|1|Distrito del Puerto|Dock Ward|Aguas Profundas|El barrio más viejo, ruidoso y peligroso. Marineros, contrabandistas y rateros se cruzan entre almacenes, astilleros y tabernas donde es fácil acabar en el agua.
+2830 5560|g|1|Distrito Sur|Southern Ward|Aguas Profundas|El barrio de las caravanas, lleno de cuadras, carretas y familias trabajadoras. Es humilde y polvoriento, pero de los más acogedores.
+1950 640|g|1|Distrito de los Campos|Field Ward|Aguas Profundas|Barrio crecido sin orden entre las dos murallas del norte. La ciudad no lo reconoce del todo, así que la guardia apenas entra y sus vecinos se protegen solos.
+2680 3560|g|1|Ciudad de los Muertos|City of the Dead|Aguas Profundas|Cementerio amurallado que de día funciona como parque. Por la noche se cierran sus puertas, y con razón. Algunos mausoleos contienen portales a otros planos donde descansan los difuntos.
+2920 620|g|3|Los campos del norte|Amendsfarm|Extramuros|Granjas y huertas a las puertas de la ciudad. Abastecen al Mercado cada mañana.
+# ------------ NATURALEZA Y PUERTO
+960 3900|m|1|Monte de Aguas Profundas|Mount Waterdeep|Distrito del Castillo|La montaña que protege la ciudad del mar. En su cima vuela la caballería de grifos, y bajo sus raíces se extiende Bajomontaña.
+1560 5880|a|1|Gran Puerto|Great Harbor|Puerto|El puerto natural profundo que da nombre a la ciudad. Lo vigilan tritones y elfos marinos, que mantienen la paz bajo el agua.
+840 5330|a|3|Puerto Naval|Naval Harbor|Puerto|Fondeadero de la armada, cerrado con cadenas entre torres.
+1500 6680|i|2|Isla de Aguas Profundas|Deepwater Isle|Puerto|Isla fortificada que cierra el puerto por el sur. Sus murallas y su guarnición detienen a cualquier flota.
+430 5830|i|2|Isla de Stormhaven|Stormhaven Island|Puerto|Islote artificial con una fortaleza que controla la entrada occidental del puerto.
+500 960|d|3|Marismas de Barro|Mud Flats|Extramuros|Playa fangosa bajo el Distrito del Mar. Con la marea baja se ven recolectores de moluscos y algún que otro cadáver.
+200 3200|a|2|Mar de las Espadas|Sea of Swords|Extramuros|El mar abierto al oeste de la ciudad, siempre lleno de velas.
+3190 2700|l|3|Bajo el Acantilado|Undercliff|Extramuros|Tierras de cultivo y casas al pie del acantilado oriental. Oficialmente son parte de la ciudad, aunque queden fuera de sus murallas.
+2053 4545|l|2|Bajomontaña|Undermountain|Distrito del Castillo|La mazmorra más grande y famosa de Faerûn, obra del mago loco Halaster Capanegra. Su entrada más conocida es el pozo del Portal Bostezante. En uno de sus niveles se esconde Puerto Calavera, un mercado subterráneo sin ley.
+# ------------ GOBIERNO Y DEFENSA
+1784 4245|f|1|Castillo de Aguas Profundas|Castle Waterdeep|Distrito del Castillo|Fortaleza de muros gruesos en la falda de la montaña. Alberga a la guardia, el arsenal y los calabozos, y serviría de último refugio si cayera la ciudad.
+1150 3915|E|1|Palacio de Aguas Profundas|Palace of Waterdeep|Distrito del Castillo|Residencia de la Señora Pública, Laeral Mano de Plata, y sede del gobierno. También se le llama Palacio de Piergeiron, por el paladín que lo ocupó antes. Aquí se reúnen los Señores enmascarados.
+1265 3980|t|2|Torre de Ahghairon|Ahghairon's Tower|Distrito del Castillo|Torre del mago que fundó el gobierno de los Señores. Está rodeada de campos de fuerza y nadie ha logrado entrar. En una de sus barreras aún flota el esqueleto de quien lo intentó.
+989 2842|t|1|Torre del Bastón Negro|Blackstaff Tower|Distrito del Castillo|Hogar del archimago de la ciudad, que lleva el título de Bastón Negro. Khelben Arunsun fue el más célebre y Vajra Safahr lo ostenta ahora. No tiene puertas visibles.
+935 4021|t|3|Nido de la Cima|Peaktop Aerie|Monte de Aguas Profundas|Establos de la caballería de grifos, que patrulla el cielo de la ciudad.
+531 5180|f|4|Torre del Puerto Naval|Harbor Fort|Puerto|Fuerte en la punta rocosa que guarda el acceso al Puerto Naval.
+2350 6590|f|3|Fuerte de la Isla|Deepwater Isle Fort|Puerto|Cuartel principal de la isla. Desde aquí se maneja la cadena que cierra el puerto.
+# ------------ PUERTAS
+828 193|D|3|Puerta del Trol|Troll Gate|Distrito de los Campos|Puerta del noroeste. Recuerda las guerras contra los trols que asediaron la ciudad en sus primeros siglos.
+2156 559|D|2|Puerta Norte|North Gate|Distrito de los Campos|Salida del Camino Alto hacia Nuncainvierno y del Camino Largo hacia el interior.
+432 1757|D|3|Puerta Oeste|West Gate|Distrito del Mar|Única puerta que da a la playa. La usan pescadores, bañistas y devotos de Umberlee.
+2949 4401|D|2|Puerta del Río|River Gate|Distrito del Comercio|Puerta oriental, por la que llegan los productos del valle del Dessarin.
+3041 5994|D|2|Puerta Sur|South Gate|Distrito Sur|La más transitada, final de la Vía del Comercio que viene de Puerta de Baldur. A todas horas hay cola de carretas.
+# ------------ PLAZAS Y LUGARES
+1690 2680|M|1|El Mercado|The Market|Distrito del Castillo|La plaza más grande de la ciudad. De sol a sol se llena de puestos donde se compra fruta, espadas, loros o pociones de dudoso origen.
+624 2230|E|2|Campo del Triunfo|Field of Triumph|Distrito del Mar|Estadio al aire libre donde se celebran juegos, desfiles, carreras y duelos mágicos. En él caben miles de personas.
+2332 4283|M|4|Plaza de la Virgen|Virgin's Square|Distrito del Comercio|Plaza donde se contratan guardaespaldas y mercenarios. La leyenda habla de sacrificios antiguos en este mismo lugar.
+1425 820|M|4|Jardín de los Héroes|Heroes' Garden|Distrito del Mar|Parque con estatuas de aventureros célebres y lugar de paseo de la nobleza.
+2918 4710|M|4|Patio de las Caravanas|Caravan Court|Distrito Sur|Plaza donde se forman y se deshacen las caravanas que cruzan la Puerta del Río.
+# ------------ ESTATUAS ANDANTES
+1576 2402|W|2|El Atrapadioses|The God Catcher|Distrito del Castillo|La más famosa de las Estatuas Andantes, colosos de piedra que defienden la ciudad. Es un hombre arrodillado que alza un brazo, con una esfera flotando sobre la mano. La gente vive en las casas construidas sobre su cuerpo.
+987 4106|W|4|El Grifo|The Griffon|Monte de Aguas Profundas|Estatua Andante con forma de grifo, de pie en la ladera de la montaña, cerca del nido de la caballería alada.
+586 2451|W|3|El Sahuagin Humillado|The Sahuagin Humbled|Distrito del Mar|Fue la única Estatua Andante visible durante años. Tenía forma humana y la transformaron para recordar la derrota de los sahuagin que asaltaron el puerto.
+1850 2954|W|3|El Gran Borracho|The Great Drunkard|Distrito del Castillo|Estatua derrumbada y sentada junto al Mercado. Tiene una taberna en el regazo, de ahí el nombre.
+950 3086|W|4|La Dama Soñadora|The Lady Dreaming|Distrito del Castillo|Coloso con forma de dama noble, tumbada como si durmiera en su jardín.
+2349 4694|W|3|El Caballero Honorable|The Honorable Knight|Distrito del Comercio|Guerrero de armadura completa, con escudo y espada larga, inmóvil entre las casas.
+1774 3795|W|3|El Hombre Halcón|The Hawk Man|Distrito del Castillo|Figura alada con cabeza de halcón. Algunos vecinos han abierto viviendas en su interior.
+2626 2176|W|3|La Doncella de la Espada|The Swordmaiden|Distrito Norte|Gemela del Caballero Honorable, aunque con figura de mujer y el yelmo abierto.
+# ------------ TEMPLOS
+1176 1126|T|3|Templo de la Belleza|Temple of Beauty|Distrito del Mar|Casa de Sune, diosa del amor. Presume de baños, jardines y espejos, y de aceptar a cualquiera que quiera verse mejor.|domo rosa
+922 1344|T|3|Torre de la Suerte|Tower of Luck|Distrito del Mar|Templo de Tymora, muy querido por los aventureros, que dejan una moneda antes de bajar a Bajomontaña. Nota sobre su ubicación: el plano de la ciudad y las guías lo describen en el Distrito del Mar, aunque la tabla de templos de la guía de Volo lo coloca en el del Castillo. Aquí se sigue la versión más repetida.|domo oro
+1150 1394|T|2|Casa de la Maravilla|House of Wonder|Distrito del Mar|El templo más espléndido de Mystra, diosa de la magia. Acoge también a los fieles de Azuth.|domo azul
+696 1600|T|3|Casa de las Manos Inspiradas|House of Inspired Hands|Distrito del Mar|Templo y taller de Gond. Está lleno de artilugios que se mueven, humean y a veces explotan.|cruz cobre
+766 1842|T|3|Casa de la Luna|House of the Moon|Distrito del Mar|Templo de Selûne con la torre más alta de la ciudad, desde la que se saluda a cada luna llena.|torre blanco
+610 2080|T|2|Casa de los Héroes|House of Heroes|Distrito del Mar|Templo de Tempus, señor de las batallas, y el edificio religioso más grande de la ciudad.|cruz gris
+1958 1728|T|4|Casa de las Manos Sagradas|Holyhands House|Distrito Norte|Santuario abierto a todos los dioses. Alquila habitaciones, así que también sirve de posada.|cruz blanco
+812 2372|T|2|Agujas de la Mañana|Spires of the Morning|Distrito del Castillo|Gran templo de Lathander, señor del amanecer, con torres rosadas y doradas. Los fieles se reúnen al salir el sol.|cruz rosa
+1060 2740|T|3|Fuente del Conocimiento|Font of Knowledge|Distrito del Castillo|Templo de Oghma y mayor biblioteca pública de la ciudad.|cruz verde
+1184 2734|T|3|Salones de la Justicia|Halls of Justice|Distrito del Castillo|Templo de Tyr, sede de la Orden de los Caballeros de Samular.|cruz blanco
+1756 3534|T|4|Templo del Seldarine|Temple of the Seldarine|Distrito del Castillo|Lugar de culto de todas las deidades élficas, con patio arbolado.|domo verde
+2540 4283|T|3|El Plinto|The Plinth|Distrito del Comercio|Monumento abierto a cualquier fe. Lo usan los devotos de dioses que no tienen templo propio en la ciudad.|torre gris
+2621 5330|T|4|Salón de Helm|Helm's Hall|Distrito Sur|Templo de Helm, el dios guardián, que da cobijo a caravaneros y huérfanos.|cruz gris
+2342 2888|T|4|Hospicio de San Laupsenn|Hospice of St. Laupsenn|Distrito Norte|Hospital de los sacerdotes de Ilmater, donde se atiende gratis a los pobres.|cruz blanco
+2212 2916|T|4|Monasterio del Sol|Monastery of the Sun|Distrito Norte|Casa de los monjes de la Orden del Alma Solar.|domo oro
+2647 5237|T|4|Templo del Buen Ánimo|Temple of Good Cheer|Distrito Sur|Santuario de Lliira, diosa de la alegría, en el segundo piso de una casa destartalada.
+3077 6640|T|3|Aguja de la Reina|The Queenspire|Extramuros|Templo de Umberlee, la Reina Zorra del mar, en la playa del sureste. Los marineros pagan para que no se fije en ellos.|torre azul
+# ------------ TABERNAS Y POSADAS
+2053 4472|P|1|El Portal Bostezante|The Yawning Portal|Distrito del Castillo|La taberna más famosa de Faerûn. En mitad de la sala hay un pozo que baja a Bajomontaña, y su dueño, Durnan, cobra una moneda de oro por bajar y otra por subir. El edificio se levantó en 1306 CV sobre la torre de Halaster.|gran rojo
+2420 1508|P|2|Mansión Cráneo de Trol|Trollskull Manor|Distrito Norte|Taberna abandonada en un callejón tranquilo, con fama de encantada. Los protagonistas de Waterdeep: El golpe de los dragones pueden acabar siendo sus dueños.|gran verde
+1907 3948|P|3|La Piedra Élfica|The Elfstone Tavern|Distrito del Castillo|Taberna en penumbra para elfos, con música suave y luces danzantes. Los enanos y los semiorcos no son bien recibidos.
+2192 3404|P|3|La Daga Goteante|Inn of the Dripping Dagger|Distrito del Comercio|Posada de piedra y madera, predilecta de los mercenarios, con comida abundante y un minotauro en la puerta.
+2358 5468|P|3|El Dragón Ensartado|The Skewered Dragon|Distrito del Puerto|Tugurio ruinoso con las ventanas rotas y un ancla clavada en el tejado. Quien entra suele estar buscando a alguien.
+2254 4306|P|4|Las Entrañas de la Tierra|The Bowels of the Earth|Distrito del Comercio|Antro barato donde se contratan mercenarios y aventureros sin hacer preguntas.
+2113 4869|P|4|Posada de la Estrella Negra|The Blackstar Inn|Distrito del Puerto|Posada cara y altiva, con barrotes, guardias y habitaciones a prueba de ruidos.
+2484 5037|P|4|La Garganta Sedienta|The Thirsty Throat|Distrito Sur|Cobertizo de tablas que se sostiene de milagro. La clientela bebe callada hasta dormirse.
+2127 5686|P|4|A Toda Vela|Full Sails|Distrito del Puerto|Taberna y sede del gremio de veleros y cordeleros.
+1992 2030|P|3|La Sirena Gentil|The Gentle Mermaid|Distrito Norte|Casa de juego lujosa que ocupa una manzana entera. Se dice que tiene las mayores salas de apuestas de la ciudad.|gran azul
+2158 4144|P|4|El Cuerno Dorado|Golden Horn Gambling House|Distrito del Comercio|Casa de apuestas y espectáculos abierta hasta el amanecer.
+2333 5177|P|4|Las Tres Perlas|Three Pearls Nightclub|Distrito del Puerto|Local nocturno de cómicos, ilusionistas, bardos y animales amaestrados.
+1340 3004|P|4|La Sirena Sonriente|The Smiling Siren|Distrito del Castillo|Teatro y sala de fiestas junto al Mercado, casa de varias compañías de actores.
+2778 5636|P|4|La Danzarina de Jade|The Jade Dancer|Distrito Sur|Sala de fiestas de moda entre los jóvenes, con buenos músicos.
+682 1849|P|4|Casa de las Sedas Púrpura|The House of Purple Silks|Distrito del Mar|Local elegante y discreto del Distrito del Mar, con alojamiento y cocina muy alabados.
+1766 4154|P|4|Casa de Madre Tathlorn|Mother Tathlorn's House of Pleasure|Distrito del Castillo|Casa de baños y masajes de cinco plantas, la más conocida de la ciudad.
+# ------------ TIENDAS Y GREMIOS
+2412 5429|S|2|Tienda del Viejo Xoblob|The Old Xoblob Shop|Distrito del Puerto|Tienda de curiosidades traídas de Bajomontaña, con un contemplador disecado en el escaparate. La atiende un gnomo de las profundidades.
+1800 4103|S|4|Casa de los Mapas|The Map House|Distrito del Castillo|Gremio de agrimensores y cartógrafos. El mejor sitio para comprar un mapa fiable, o para vender uno.
+1957 3460|S|3|Torre de la Orden|Tower of the Order|Distrito del Castillo|Sede de la Vigilante Orden de Magos y Protectores, el gremio de magos. Todo lanzador de conjuros debe registrarse aquí.|torre azul
+2259 3792|S|4|Ciudadela de la Flecha|Citadel of the Arrow|Distrito del Comercio|Casa gremial de fabricantes de arcos y flechas.
+2422 4031|S|4|Casa de la Canción|The House of Song|Distrito del Comercio|Gremio de músicos, constructores de instrumentos y coristas.
+2626 4103|S|4|El Zoarstar|The Zoarstar|Distrito del Comercio|Gremio de escribas y escribanos. Quien necesite un contrato, una carta o una copia, que llame aquí.
+1860 5425|S|4|Casa de los Carpinteros de Ribera|Shipwrights' House|Distrito del Puerto|Gremio de maestros constructores de barcos, a un paso de los astilleros.
+1369 2660|E|3|El Cinosura|The Cynosure|Distrito del Castillo|Antiguo templo que la ciudad convirtió en salón público. Se alquila para bailes, bodas y reuniones importantes.|domo azul
+# ------------ VILLAS
+771 4704|V|3|Mansión de Mirt|Mirt's Mansion|Monte de Aguas Profundas|Casa fortificada de Mirt el Prestamista, aventurero retirado, amigo de Durnan y uno de los Señores más conocidos.|villa
+2669 1636|V|4|Villa Gralhund|Gralhund Villa|Distrito Norte|Residencia amurallada de la familia noble Gralhund, comerciantes de armas y mercenarios.|villa
+1139 1657|V|4|Villa Cassalanter|Cassalanter Villa|Distrito del Mar|Residencia de los Cassalanter, banqueros nobles y muy generosos en público. En privado guardan secretos.|villa

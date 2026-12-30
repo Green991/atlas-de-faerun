@@ -1,0 +1,242 @@
+# ---------------- MAR DE LAS ESTRELLAS CAIDAS
+D3 845 500|a|1|Mar de las Estrellas Caídas|Sea of Fallen Stars|Mar de las Estrellas Caídas|El gran mar interior de Faerûn, corazón del comercio del continente. Según el mito, lo formaron los fragmentos que cayeron del cielo cuando nació la luna. Bajo sus aguas existe Serôs, un mundo de elfos marinos, tritones y sahuagin.
+D3 569 530|i|2|Islas Piratas|Pirate Isles|Mar de las Estrellas Caídas|Laberinto de islotes y arrecifes desde donde decenas de tripulaciones asaltan las rutas del mar interior.
+D3 449 519|c|3|Fuerte de Immurk|Immurk's Hold|Mar de las Estrellas Caídas|Puerto pirata de la Isla del Dragón, bautizado en honor del primer gran pirata del mar interior.
+D3 330 510|i|3|Isla de Prespur|Isle of Prespur|Mar de las Estrellas Caídas|Isla repartida entre Cormyr y Sembia, base naval contra los piratas.
+D3 635 700|i|4|Islas Whamite|Whamite Isles|Mar de las Estrellas Caídas|Islas malditas, cuyos habitantes se convirtieron en muertos vivientes.
+D3 860 449|i|4|Wayrock|The Wayrock|Mar de las Estrellas Caídas|Peñón solitario sobre el que se alza un viejo templo.
+D3 482 302|i|4|Roca Solitaria|Lone Rock|Mar de las Estrellas Caídas|Escollo que señala la entrada del Tramo del Dragón.
+D3 915 662|i|4|Mil Espadas|Thousand Swords|Mar de las Estrellas Caídas|Islotes afilados frente al cabo de Altumbel, cementerio de barcos.
+D4 732 122|c|3|Sapra|Sapra|Mar de las Estrellas Caídas|Pueblo de la isla de Ilighôn, sede del Enclave Esmeralda, los druidas que vigilan el Tramo de Vilhon.
+D4 777 170|i|4|Ixinos|Ixinos|Mar de las Estrellas Caídas|Pequeña isla frente a la entrada del Tramo de Vilhon.
+# ---------------- TURMISH Y VILHON
+D4 317 184|g|1|Turmish|Turmish|Tramo de Vilhon|Nación mercantil y democrática de la orilla norte del Tramo de Vilhon. Se gobierna por una asamblea de representantes elegidos, algo insólito en Faerûn, y sus granjas alimentan a media región.
+D4 519 86|c|2|Alaghôn|Alaghôn|Tramo de Vilhon|Capital de Turmish, ciudad de piedra y mosaicos junto al mar. Su mercado reúne mercancías de todo el mar interior.
+D4 464 116|c|4|Nonthal|Nonthal|Tramo de Vilhon|Ciudad turmita del interior, al suroeste de Alaghôn.
+D4 299 262|c|4|Xorhun|Xorhun|Tramo de Vilhon|Ciudad de Turmish en el camino de Alaghôn a Hlondeth.
+D4 178 393|c|2|Hlondeth|Hlondeth|Tramo de Vilhon|La Ciudad de las Serpientes, construida en mármol verde y gobernada por la casa Extaminos, de sangre yuan-ti.
+D4 591 293|c|4|Torl|Torl|Tramo de Vilhon|Puerto en el extremo de la península de los Montes Aphrun.
+D4 80 167|m|2|Montañas Orsraun|Orsraun Mountains|Tramo de Vilhon|Cumbres de las más altas del continente, morada de dragones rojos y de enanos.
+D4 481 254|m|3|Montes Aphrun|Aphrun Mountains|Tramo de Vilhon|Cordillera costera al sur de Turmish.
+C3 1030 692|b|2|Gulthmere|Gulthmere|Tramo de Vilhon|Bosque extenso en la orilla sur del mar interior, protegido por el Enclave Esmeralda.
+D3 107 692|p|4|Cedarspoke|Cedarspoke|Tramo de Vilhon|Comunidad del bosque de Gulthmere en la que conviven elfos, humanos y semielfos.
+C3 844 730|c|2|Nathlekh|Nathlekh|Costa del Dragón|Ciudad de emigrantes shou llegados de Kara-Tur, con tejados curvos y mercados de seda. Antes se llamaba Nathlan.
+C3 955 627|a|4|Lago del Brazo Largo|Lake of the Long Arm|Costa del Dragón|Lago estrecho junto a Nathlekh.
+C3 1093 626|r|4|Starmantle|Starmantle|Tramo de Vilhon|Antiguo puerto de paso entre Puerta Oeste y Gulthmere.
+D4 560 337|a|2|Tramo de Vilhon|Vilhon Reach|Tramo de Vilhon|Largo golfo de aguas templadas, frontera entre Turmish y Chondath. Sus ciudades han sufrido guerras, plagas y la Plaga de los Conjuros.
+D4 576 484|g|2|Chondath|Chondath|Tramo de Vilhon|Restos de un antiguo imperio mercantil, repartidos en ciudades Estado que se vigilan entre sí.
+D4 239 510|c|2|Arrabar|Arrabar|Tramo de Vilhon|Capital de Chondath, ciudad de mercenarios y de casas comerciales intrigantes.
+D4 705 292|r|4|Hlath|Hlath|Tramo de Vilhon|Antiguo puerto de Chondath, hoy arruinado.
+D4 219 602|g|3|Sespech|Sespech|Tramo de Vilhon|Baronía que se independizó de Chondath, entre los ríos Arran y Flujo de Naga.
+D4 199 669|c|3|Ormpetarr|Ormpetarr|Tramo de Vilhon|Antigua capital de Sespech, junto al Agua de Naga. En sus cercanías sobrevivió uno de los últimos focos de la Plaga de los Conjuros.
+D4 127 479|c|4|Nimpeth|Nimpeth|Tramo de Vilhon|Ciudad de vinos y de nobles en la orilla sur del golfo.
+D4 194 490|c|4|Mimph|Mimph|Tramo de Vilhon|Puerto de Sespech frente a Arrabar.
+D4 493 721|c|4|Elbulder|Elbulder|Tramo de Vilhon|Ciudad maderera de Chondath en la linde del bosque.
+D4 187 740|a|3|Agua de Naga|Nagawater|Tramo de Vilhon|Lago alargado, lleno de nagas, que comunica con el Lago del Vapor a través de su río.
+D4 560 600|b|1|Bosque de Chondal|Chondalwood|Tramo de Vilhon|Selva templada enorme y agresiva: cuando se la tala, se defiende. La pueblan sátiros, medianos salvajes y druidas.
+D4 799 309|b|4|Nunwood|Nunwood|Tramo de Vilhon|Bosque triangular entre Chondath y los Picos de Akana.
+C4 1108 611|b|3|Bosque de Invierno|Winterwood|Tramo de Vilhon|Bosque frío y antiguo al oeste de Sespech.
+C4 766 780|b|3|Bosque de Espinas|Thornwood|Lago del Vapor|Bosque cerrado por zarzas, al norte del Lago del Vapor.
+# ---------------- LLANURAS BRILLANTES Y ERLKAZAR
+C4 790 250|d|2|Llanuras Brillantes|Shining Plains|Llanuras Brillantes|Praderas calurosas en las que el aire tiembla. Aquí rigen los centauros y los wemics junto a unas pocas ciudades humanas.
+C4 906 345|c|2|Ormath|Ormath|Llanuras Brillantes|Ciudad de jinetes en el centro de la llanura, siempre enfrentada a Lheshayl.
+C4 766 392|p|3|Lheshayl|Lheshayl|Llanuras Brillantes|Población de las llanuras, gobernada por tribus de jinetes.
+C4 563 411|p|2|Carradoon|Carradoon|Lago Impresk|Pueblo a orillas del lago Impresk, vecino de la Biblioteca Edificante y escenario del Quinteto del clérigo, de R. A. Salvatore.
+C4 492 316|l|2|Espíritu Elevado|Spirit Soaring|Lago Impresk|Catedral que Cadderly Bonaduce levantó con su propia magia sobre las ruinas de la Biblioteca Edificante, en las Montañas Copo de Nieve.
+C4 565 370|a|4|Lago Impresk|Impresk Lake|Lago Impresk|Lago de aguas quietas al pie de las Montañas Copo de Nieve.
+C4 491 220|m|2|Montañas Copo de Nieve|Snowflake Mountains|Lago Impresk|Montañas boscosas y nevadas donde transcurren las aventuras de Cadderly, Danica e Iván y Pikel Rebolludo.
+C4 443 192|b|3|Shilmista|Shilmista Forest|Lago Impresk|El Bosque de las Sombras, hogar de un pequeño reino de elfos al oeste de las montañas.
+C4 570 603|g|2|Erlkazar|Erlkazar|Erlkazar|Reino montañoso que se separó de Tethyr, tierra de barones y de vampiros ocultos.
+C4 671 546|c|3|Llorbauth|Llorbauth|Erlkazar|Capital de Erlkazar, a orillas del lago Shalane.
+C4 750 587|c|4|Duhlnarim|Duhlnarim|Erlkazar|Ciudad de Erlkazar junto al lago.
+C4 488 594|m|3|Picos Kuldin|Kuldin Peaks|Erlkazar|Montañas de la frontera occidental de Erlkazar.
+C4 822 594|a|3|Deepwash|Deepwash|Erlkazar|Lago profundo entre Erlkazar y las montañas del Vilhon.
+# ---------------- CHESSENTA, UNTHER, MULHORAND
+E4 202 585|g|1|Chessenta|Chessenta|Chessenta|Conjunto de ciudades Estado orgullosas y belicosas que se unen y se pelean según el héroe del momento. Tchazzar, su libertador, era en realidad un dragón rojo.
+E4 278 373|c|3|Mordulkin|Mordulkin|Chessenta|Ciudad de magos, rival eterna de Luthcheq, la ciudad que los odia.
+E4 188 475|c|2|Luthcheq|Luthcheq|Chessenta|La Ciudad de la Locura, donde la magia arcana está perseguida y los magos viven marcados.
+D4 1101 289|c|2|Cimbar|Cimbar|Chessenta|La más culta de las ciudades chessentas, con teatros, universidades y una gran flota.
+D4 1158 372|c|3|Soorenar|Soorenar|Chessenta|Ciudad mercantil y rival de Cimbar.
+D4 972 219|c|3|Airspur|Airspur|Chessenta|Puerto fundado sobre acantilados. Fue capital de los genasi de Akanûl mientras duró la Plaga de los Conjuros.
+D4 1073 503|c|2|Akanax|Akanax|Chessenta|Ciudad guerrera en la que todo ciudadano se entrena para la guerra desde niño.
+D4 1035 488|a|3|Akanamere|Akanamere|Chessenta|Lago rico en pesca, rodeado por los Reinos de la Hoja.
+D4 902 349|m|3|Picos de Akana|Akanapeaks|Chessenta|Montañas del oeste de Chessenta, territorio de tribus de jinetes de hipogrifos.
+E4 114 458|c|4|Ciudad de los Hombres Cocodrilo|City of the Werecrocodiles|Chessenta|Ciudad en ruinas junto al Pantano de la Víbora, en manos de hombres cocodrilo.
+E4 340 510|m|3|Jinetes del Cielo|Riders to the Sky Mountains|Chessenta|Sierra alargada en la frontera con Unther. Dragones y gigantes se disputan sus picos.
+E4 411 325|d|3|Threskel|Threskel|Chessenta|Tierra peligrosa del noreste, dominada durante siglos por el dragón vampírico Alasklerbanbastos, el Gran Señor de los Huesos.
+E4 619 368|c|3|Mourktar|Mourktar|Unther|Ciudad costera independiente, famosa por su templo de Bane.
+E4 586 443|c|3|Messemprar|Messemprar|Unther|Gran puerto del norte de Unther, refugio de rebeldes cuando cayó el dios rey Gilgeam.
+E4 417 591|a|3|Methmere|Methmere|Unther|Lago al pie de los Jinetes del Cielo.
+E4 305 735|b|3|Methwood|Methwood|Unther|Bosque del oeste de Unther, morada de dragones verdes.
+E5 487 249|g|1|Unther|Unther|Unther|Imperio antiquísimo gobernado durante dos mil años por el dios rey Gilgeam. Desapareció con la Plaga de los Conjuros y ha vuelto a Toril, enfrentado a los dracónidos de Tymanther.
+E4 607 763|c|2|Unthalass|Unthalass|Unther|Capital de Unther, ciudad de zigurats y canales cuya fundación se pierde en la prehistoria de Faerûn.
+E4 468 821|c|2|Djerad Thymar|Djerad Thymar|Unther|Ciudad pirámide de los dracónidos de Tymanther, que llegaron a Faerûn desde el mundo de Abeir.
+E4 752 342|a|2|Mar de Alamber|Alamber Sea|Mar de las Estrellas Caídas|Extremo oriental del mar interior, cuna de las civilizaciones de Unther y Mulhorand.
+E4 657 485|c|4|Aleaxtis|Aleaxtis|Mar de las Estrellas Caídas|Reino submarino de sahuagin y malenti en el fondo del Mar de Alamber.
+E4 626 533|i|4|Nave de los Dioses|Ship of the Gods|Mar de las Estrellas Caídas|Isla volcánica, refugio de piratas y contrabandistas.
+E4 758 247|i|4|El Alaor|The Alaor|Thay|Isla con los astilleros de la flota de Thay.
+E4 976 622|g|1|Mulhorand|Mulhorand|Mulhorand|Reino de faraones, pirámides y dioses encarnados. Sus habitantes descienden de esclavos traídos de otro mundo que se rebelaron con ayuda de sus divinidades.
+E4 771 606|c|2|Skuld|Skuld|Mulhorand|La Ciudad de las Sombras, capital de Mulhorand. Presume de ser la ciudad habitada más antigua de Faerûn.
+E4 807 792|c|3|Gheldaneth|Gheldaneth|Mulhorand|Ciudad portuaria del delta, conocida por su academia de magos.
+E4 703 712|c|3|Neldorild|Neldorild|Mulhorand|Ciudad de descanso de la nobleza mulhorandi.
+E4 892 266|c|3|Sultim|Sultim|Mulhorand|Puerto del norte, el más expuesto a los ataques de Thay.
+E4 790 537|c|4|Skyclave|Skyclave|Mulhorand|Ciudad de la costa oriental, entre Skuld y los Acantilados de los Caballos Saltarines.
+E4 1113 472|p|4|Maerlar|Maerlar|Mulhorand|Cruce de caravanas en el interior de Mulhorand.
+E4 951 382|l|4|Rauthgor|Rauthgor (Rainbow Falls)|Mulhorand|Las Cascadas del Arcoíris, donde el Rauthenflow se precipita hacia el mar.
+E5 1074 209|l|3|Tierra de los Muertos|Land of the Dead|Mulhorand|Valle de tumbas de los faraones de Mulhorand, con incontables guardianes.
+E5 1016 175|d|4|El Gran Valle de Mulhorand|The Great Vale|Mulhorand|Cuenca fértil del Río de las Lanzas.
+E5 1165 150|m|3|Montañas Espada de Dragón|Dragonsword Mountains|Mulhorand|Montañas de la frontera oriental de Mulhorand.
+E5 885 445|a|3|Azulduth|Azulduth (Lake of Salt)|Mulhorand|El Lago de la Sal, llanura blanca y cegadora que apenas conserva agua.
+E4 1190 270|b|4|Ganathwood|Ganathwood|Mulhorand|Bosque del este, en los confines del reino.
+# ---------------- AMN
+B3 952 834|g|1|Amn|Amn|Amn|El Reino de los Mercaderes, el país más rico de la costa, gobernado por el Consejo de los Seis. La magia arcana sin licencia está mal vista y peor pagada. Es el escenario de Baldur's Gate II.
+B3 674 791|c|1|Athkatla|Athkatla|Amn|La Ciudad de la Moneda, capital de Amn. En su Paseo de Waukin se vende cualquier cosa, los Ladrones de las Sombras controlan los tejados y los Magos Encapuchados persiguen a quien lance un conjuro sin permiso.
+B3 789 775|c|3|Crimmor|Crimmor|Amn|La Ciudad de las Caravanas de Amn, punto de partida de casi todas las rutas hacia el norte.
+B3 790 802|c|3|Purskul|Purskul|Amn|Gran almacén de grano del país, con una numerosa población de semiorcos.
+B3 1026 871|c|2|Esmeltaran|Esmeltaran|Amn|Ciudad de recreo de los ricos, a orillas del lago Esmel. Los ogros la tomaron durante la guerra de los monstruos.
+B3 1124 773|c|3|Keczulla|Keczulla|Amn|Ciudad minera que se arruinó al agotarse sus gemas y resurgió con el hierro.
+C3 194 785|c|3|Eshpurta|Eshpurta|Amn|Ciudad militar del este, con el mayor cuartel del ejército amniano.
+C4 299 327|c|2|Riatavin|Riatavin|Tethyr|Ciudad comercial que cambió Amn por Tethyr para librarse de los impuestos.
+C4 132 327|p|3|Trailstone|Trailstone|Tethyr|Pueblo en la Vía Tethyr, al borde del gran bosque.
+B4 678 257|c|2|Murann|Murann|Amn|Puerto del sur, ocupado por los ogros magos Sothillis durante años y vuelto a reconstruir.
+B4 806 261|p|2|Trademeet|Trademeet|Amn|Pueblo de ferias donde se cruzan los caminos de Amn y Tethyr. Los jugadores de Baldur's Gate II lo recuerdan por sus genios y sus druidas furiosos.
+B4 788 152|p|4|Imnescar|Imnescar|Amn|Pueblo en el paso de los Dientes Pequeños, vecino de la Fortaleza de'Arnise.
+B4 965 282|p|4|Brost|Brost|Amn|Aldea de leñadores en la linde norte del Bosque de Tethyr.
+B3 706 715|m|2|Picos de las Nubes|Cloud Peaks|Amn|Montañas que cierran Amn por el norte. Las atraviesa el paso que vigilan los Colmillos, dos picos gemelos.
+B4 811 172|m|3|Dientes Pequeños|Small Teeth|Amn|Sierra baja que cruza Amn de este a oeste, muy apreciada por los bandidos.
+B4 1068 140|a|3|Lago Esmel|Lake Esmel|Amn|Lago de aguas termales y sulfurosas en su orilla norte, frías y profundas al sur.
+B4 1162 257|m|4|Colinas de Tejarn|Tejarn Hills|Amn|Colinas áridas del sureste, tierra de ogros.
+B3 1100 722|b|4|Bosque de las Serpientes|Snakewood|Amn|Franja boscosa donde no conviene mirar solo hacia arriba.
+# ---------------- TETHYR Y VELEN
+B4 938 656|g|1|Tethyr|Tethyr|Tethyr|Reino que superó una larguísima guerra civil gracias a la reina Zaranda Estrella Rhinda. Es tierra de nobles, elfos recelosos y campos ricos.
+B4 1126 662|c|2|Darromar|Darromar|Tethyr|Capital de Tethyr, ciudad amurallada junto al río Ith.
+B4 729 526|c|2|Zazesspur|Zazesspur|Tethyr|Mayor puerto del reino, bullicioso y lleno de gremios. Fue durante años el corazón de la anarquía de Tethyr.
+B4 772 717|c|3|Myratma|Myratma|Tethyr|Ciudad del sur, rodeada de viñedos y plantaciones.
+B4 734 470|c|3|Puerto Kir|Port Kir|Tethyr|Puerto fortificado que comunica el bosque con el mar.
+C4 336 712|c|2|Saradush|Saradush|Tethyr|Ciudad fronteriza asediada por gigantes de fuego en Throne of Bhaal, el desenlace de la saga de los hijos de Bhaal.
+B4 752 419|p|4|Mosstone|Mosstone|Tethyr|Aldea en el Camino del Comercio, bajo la mirada de los druidas del bosque.
+B4 819 614|r|4|Castillo Tethyr|Castle Tethyr|Tethyr|Ruinas de la fortaleza real, incendiada la noche en que cayó la antigua dinastía.
+B4 965 400|b|1|Bosque de Tethyr|Forest of Tethyr (Wealdath)|Tethyr|El Wealdath, bosque inmenso de elfos salvajes y claros sagrados. Pocos caminos entran en él y casi ninguno sale.
+B4 1051 479|c|2|Suldanessellar|Suldanessellar|Tethyr|Ciudad élfica oculta en las copas de los árboles, gobernada por la reina Ellesime. Allí intentó Jon Irenicus robar el poder del Árbol de la Vida.
+B4 921 376|r|4|Myth Rhynn|Myth Rhynn|Tethyr|Necrópolis élfica cuyo mythal se corrompió. Ni los elfos entran.
+B4 940 532|m|3|Montañas Starspire|Starspire Mountains|Tethyr|Cordillera del centro de Tethyr, con minas y monasterios abandonados.
+B4 725 640|m|4|Colinas Púrpura|Purple Hills|Tethyr|Colinas de viñedos que producen uno de los vinos más caros del sur.
+B4 500 325|g|3|Ducado de Velen|Duchy of Velen|Tethyr|Península brumosa y famosa por sus fantasmas.
+B4 388 232|c|3|Velen|Velen|Tethyr|Puerto fortificado al final de la península, siempre en guardia contra los piratas.
+B3 157 797|i|2|Las Nelanther|The Nelanther (Pirate Isles)|Mar de las Espadas|Centenares de islas infestadas de piratas, náufragos, minotauros y hombres lagarto. Ningún seguro cubre esta ruta.
+B4 512 434|i|4|Los Colmillos|The Tusks|Mar de las Espadas|Par de islotes frente a la bahía de Dracofuego.
+B4 357 575|i|4|Thordentor|Thordentor|Mar de las Espadas|Isla de las aguas del suroeste de Velen, frente a la costa de Tethyr.
+# ---------------- CALIMSHAN
+B5 795 197|g|1|Calimshan|Calimshan|Calimshan|Heredero de un imperio de genios, tierra de pachás, bazares, esclavitud y lujo. Los efreeti y los djinn volvieron a gobernarlo durante el último siglo, hasta que una rebelión de esclavos los expulsó.
+B5 850 271|c|1|Calimport|Calimport|Calimshan|La mayor ciudad de la costa y una de las más antiguas del continente. En sus barrios amurallados crecieron Artemis Entreri y el mediano Regis.
+B5 722 70|c|2|Memnon|Memnon|Calimshan|Puerto del desierto, fundado por un efreet del que toma su nombre.##Es la ciudad natal de Artemis Entreri.
+B5 580 237|p|4|Teshburl|Teshburl|Calimshan|Puerto en la punta occidental del desierto.
+B5 958 176|c|4|Keltar|Keltar|Calimshan|Ciudad junto al río Calim, en la ruta del interior.
+B5 997 332|p|4|Manshaka|Manshaka|Calimshan|Puerto famoso por sus arenas y por sus mercados de esclavos.
+B5 1056 332|p|4|Schamedar|Schamedar|Calimshan|Puerto venido a menos entre Manshaka y Volothamp.
+C5 136 400|c|3|Volothamp|Volothamp|Calimshan|Ciudad costera donde descansan los ricos de Calimport.
+C5 297 414|c|3|Almraiven|Almraiven|Calimshan|Ciudad con una prestigiosa escuela de magia, al este de Volothamp.
+C5 505 390|c|4|Yeshpek|Yeshpek|Calimshan|Ciudad oriental a orillas del Lago del Vapor.
+C5 568 435|c|4|Tulmon|Tulmon|Lago del Vapor|Pequeña ciudad costera del Lago del Vapor.
+C5 623 515|c|3|Suldolphor|Suldolphor|Calimshan|Ciudad del estrecho que une el Lago del Vapor con el Mar Resplandeciente.
+B5 843 130|d|2|Desierto de Calim|Calim Desert|Calimshan|Desierto nacido del combate eterno entre dos genios, Calim y Memnon, encerrados aún en sus arenas y en su viento.
+C5 193 90|b|2|Bosque de Mir|Forest of Mir|Calimshan|Bosque oscuro sobre un antiguo reino de elfos y drow. La Suboscuridad está aquí muy cerca de la superficie.
+C5 239 109|c|3|Myth Dyraalis|Myth Dyraalis|Calimshan|Ciudad élfica protegida por un mythal que la hizo invisible al mundo durante siglos.
+B5 1060 113|m|3|Montañas Marchantes|Marching Mountains|Calimshan|Montañas de la frontera entre Tethyr y Calimshan, llenas de ruinas del culto a Ilmater y de ogros.
+C5 440 330|m|3|Montañas Alimir|Alimir Mountains|Calimshan|Península montañosa y salvaje entre el mar y el Lago del Vapor.
+B5 1144 118|r|4|Nykkar, Ciudad del Dolor|Nykkar (City of Sorrow)|Calimshan|Necrópolis de las Montañas Marchantes.
+# ---------------- LAGO DEL VAPOR Y FRONTERAS
+C5 771 335|a|1|Lago del Vapor|Lake of Steam|Lago del Vapor|Golfo de aguas calientes y humeantes a causa de los volcanes submarinos. Sus ciudades Estado viven del vidrio, los tintes y las intrigas.
+C5 545 219|c|3|Mintar|Mintar|Lago del Vapor|Ciudad que los seguidores de Bane conquistaron y convirtieron en cuartel.
+C5 720 225|c|4|Saelmur|Saelmur|Lago del Vapor|Puerto de la orilla norte, dedicado a sus rutas comerciales.
+C5 930 216|c|3|Ankhapur|Ankhapur|Lago del Vapor|Ciudad de reyes breves: los herederos suelen acortarse la vida unos a otros.
+D5 433 323|c|2|Innarlith|Innarlith|Lago del Vapor|Rica ciudad del extremo oriental del lago, conocida por el canal que quisieron abrir para unir los dos mares.
+C5 1144 423|c|3|Derlusk|Derlusk|Reinos Fronterizos|Ciudad de libreros, bardos y trotamundos, la más culta de las Fronteras.
+C5 934 551|g|1|Reinos Fronterizos|Border Kingdoms|Reinos Fronterizos|Mosaico de feudos diminutos fundados por aventureros. Las coronas cambian de cabeza tan a menudo que nadie dibuja sus mapas con tinta.
+C5 731 613|c|4|Myrinjar|Myrinjar|Reinos Fronterizos|Ciudad costera de las Fronteras, vecina del Jundarwood.
+C5 696 650|c|3|Yallasch|Yallasch|Reinos Fronterizos|Puerto de las Fronteras que mira al Mar Resplandeciente.
+C5 847 588|p|4|Irl|Irl|Reinos Fronterizos|Población del interior, en las rutas de los pequeños reinos.
+C5 905 657|p|4|Blackbarn|Blackbarn|Reinos Fronterizos|Pueblo a orillas del río Scelptar.
+C5 994 555|p|4|Oeble|Oeble|Reinos Fronterizos|Ciudad sin ley sobre el río Scelptar, donde los ladrones se mueven por túneles.
+C5 776 645|b|4|Jundarwood|Jundarwood|Reinos Fronterizos|Bosque costero entre Myrinjar y Yallasch.
+C5 1080 495|b|4|Bosque de Qurth|Qurth Forest|Reinos Fronterizos|Bosque siniestro al sur de Derlusk, poblado por enredaderas que atacan a los viajeros.
+C5 706 494|b|4|Tierra de Neth|The Nethland|Reinos Fronterizos|Bosque y ruinas junto al estrecho, en el extremo occidental de las Fronteras.
+B5 761 675|a|1|Mar Resplandeciente|The Shining Sea|Mar Resplandeciente|Mar cálido entre Calimshan y Chult, vía de las especias, las joyas y los animales exóticos.
+# ---------------- EL SHAAR
+D5 123 750|d|1|El Shaar|The Shaar|El Shaar|Sabana inmensa de hierba amarilla, tierra de nómadas a caballo, centauros, wemics, gnolls y lóridos. Cruzarla lleva semanas.
+E5 334 779|d|2|Shaar Oriental|Eastern Shaar|El Shaar|Mitad oriental de la gran llanura, más seca y solitaria que la occidental.
+D5 1145 437|c|2|Hardcastle|Hardcastle|El Shaar|Ciudad fortificada en el borde norte de la llanura.
+D5 405 645|p|3|Shaarmid|Shaarmid|El Shaar|El gran punto de encuentro de los nómadas, donde se celebran ferias de caballos bajo tregua.
+D5 791 702|p|3|Peleveran|Peleveran|El Shaar|Población junto a la gran falla, donde el río Shaar desaparece en la Suboscuridad.
+D6 216 570|p|4|Kormul|Kormul|El Shaar|Parada de caravanas en el oeste del Shaar.
+D6 616 579|p|4|Sebben|Sebben|El Shaar|Pueblo en el camino de Shaarmid a la Gran Grieta.
+D6 393 676|p|3|Rethmar|Rethmar|El Shaar|Ciudad amurallada en el camino hacia Halruaa y Dambrath.
+C6 920 560|c|3|Ormpur|Ormpur|El Shaar|Puerto por el que sale al mar lo que produce la llanura.
+C6 915 649|c|3|Sheirtalar|Sheirtalar|Lapaliiya|Ciudad costera de Lapaliiya, confederación de puertos al oeste del Shaar.
+C6 976 681|c|4|Sheirlantar|Sheirlantar|Lapaliiya|Ciudad de Lapaliiya en la entrada del Valle Brumoso.
+C6 747 726|c|4|Lushpool|Lushpool|Lapaliiya|Ciudad costera de Lapaliiya, rodeada de huertas.
+C6 648 786|c|3|Ithmong|Ithmong|Lapaliiya|Capital de Lapaliiya, entre el mar y las selvas.
+C6 1000 830|b|3|Valle Brumoso|Misty Vale|El Shaar|Selva cubierta por la niebla, reino de elfos salvajes que no admiten visitas.
+C6 285 565|i|2|Tharsult|Tharsult|Mar Resplandeciente|Isla mercantil de piratas, espías y armadores, neutral por conveniencia.
+D6 1000 450|d|1|La Gran Grieta|Great Rift|La Gran Grieta|Cañón colosal en mitad de la llanura, patria de los enanos dorados. En sus paredes excavaron el Reino Profundo.
+D6 1142 753|c|2|Corazón de Tierra|Eartheart|La Gran Grieta|Capital de los enanos dorados, ciudad fortaleza al borde del precipicio.
+D6 1017 627|c|3|Khôltar|Khôltar|La Gran Grieta|La Ciudad de Hierro, cubierta de humo, donde las forjas de los enanos trabajan para los humanos.
+E6 141 692|c|3|Hogar Inferior|Underhome|La Gran Grieta|Gran ciudad enana excavada en la pared oriental de la grieta.
+E6 66 610|a|4|Lago de la Grieta|The Riftlake|La Gran Grieta|Lago en el fondo del cañón, fuente de vida de los enanos dorados.
+D6 306 470|a|4|Lago Lhespen|Lake Lhespen|El Shaar|Lago del Shaar occidental, junto a una ciénaga y varias ruinas.
+E6 640 200|l|3|Colinas del Consejo|Council Hills|El Shaar|Colinas sagradas donde las tribus del Shaar zanjan sus disputas. Entre ellas aparece la ciudad fantasma de Shandaular, llena de portales.
+E5 814 474|p|4|Azun|Azun|El Shaar|Parada de caravanas junto al Lago de la Sal.
+E6 871 465|b|4|Bosque de Shara|Sharawood (Drakewood)|El Shaar|Bosque aislado en la llanura oriental, al que también llaman Bosque de los Dracos.
+D6 1110 855|b|3|Bosque de Amtar|Forest of Amtar|El Shaar|Bosque al sur de la Gran Grieta, de donde llegan rumores de drow.
+D6 675 850|l|3|Hacia Halruaa|To Halruaa|Sur lejano|Más al sur, tras un anillo de montañas, se encuentra Halruaa, el país de los magos y de las naves voladoras, heredero de Netheril.
+E6 612 850|l|3|Hacia Luiren|To Luiren|Sur lejano|Al sur, junto al Gran Mar, estuvo Luiren, la patria de los medianos, tragada por las aguas durante la Plaga de los Conjuros.
+# ---------------- CHULT E ISLAS DEL SUR
+B6 48 682|g|1|Chult|Chult|Chult|Península selvática de dinosaurios, yuan-ti, trasgos batiri y muertos vivientes. El dios Ubtao la abandonó, y en su corazón se escondía la Tumba de la Aniquilación.
+B6 104 479|c|1|Puerto Nyanzaru|Port Nyanzaru|Chult|Única gran ciudad de Chult, gobernada por siete príncipes mercaderes. Es famosa por sus carreras de dinosaurios.
+B6 155 402|f|4|Fuerte Beluarian|Fort Beluarian|Chult|Base del Puño Llameante en Chult, donde se venden las licencias de exploración.
+B6 180 613|r|2|Mezro|Mezro|Chult|Ciudad santa de Ubtao, protegida por paladines inmortales. Fingió su destrucción durante la Plaga de los Conjuros para ponerse a salvo.
+B6 211 577|r|4|Puerto Castigliar|Port Castigliar|Chult|Restos de un campamento de exploradores en la desembocadura del Olung.
+B6 109 615|l|4|Dedo de Fuego|Firefinger|Chult|Columna de roca que servía de faro, tomada por los pterafolk.
+B6 126 797|r|4|Nangalore|Nangalore|Chult|Jardines colgantes en ruinas, donde sigue viviendo una reina olvidada.
+B6 100 686|p|4|Dungrunglung|Dungrunglung|Chult|Poblado de grung, unos pequeños hombres rana venenosos, en mitad de la selva.
+A6 940 664|r|3|Orolunga|Orolunga|Chult|Zigurat en la jungla en el que una naga guardiana responde a los que resuelven sus pruebas.
+A6 1028 674|r|4|Mbala|Mbala|Chult|Ciudad abandonada sobre una meseta, con una anciana que cuenta su historia a quien suba.
+A6 1133 778|l|4|Corazón de Ubtao|Heart of Ubtao|Chult|Roca con forma de corazón que flota sobre la selva.
+A6 1085 725|n|3|Cuenca de Aldani|Aldani Basin|Chult|Pantano de los aldani, los hombres langosta de Chult.
+A6 829 791|p|4|Fondeadero de Jahaka|Jahaka Anchorage|Chult|Cueva marina que sirve de base a varias tripulaciones piratas.
+A6 960 600|m|3|Montañas del Acantilado Brumoso|Mistcliff Mountains|Chult|Muralla de montañas sobre la costa occidental de Chult, casi siempre oculta por las nubes.
+B6 150 865|a|4|Lago Luo|Lake Luo|Chult|Lago del interior de la península, en la cabecera del río Olung.
+A5 821 470|i|1|Lantan|Lantan|Mar sin Huellas|Isla de inventores y devotos de Gond, el Hacedor de Maravillas. De aquí salieron la pólvora de humo y los autómatas. Reapareció tras la Plaga de los Conjuros, más reservada que nunca.
+A5 830 537|c|2|Sambar|Sambar|Mar sin Huellas|Capital de Lantan, puerto donde los extranjeros pueden comerciar con las máquinas de Gond.
+A6 787 473|i|4|Madre de las Brumas|Mother of Mists|Mar sin Huellas|Isla volcánica envuelta en vapor, al noroeste de Chult.
+A6 205 700|l|3|Hacia Nimbral|To Nimbral|Mar sin Huellas|Al suroeste está Nimbral, la isla de los caballeros voladores y de los señores ilusionistas.
+A6 388 798|i|4|Las Aletas de la Ballena|The Whale's Flukes|Mar sin Huellas|Islotes solitarios en la ruta hacia Nimbral.
+B6 418 697|i|4|El Guerrero del Alba|The Dawn Warrior|Mar Resplandeciente|Islote frente a la costa oriental de Chult, con una silueta que recuerda a un guerrero.
+# ---------------- RIOS Y AGUAS MENORES
+B1 462 790|a|4|Río Dessarin|Dessarin River|Valle del Dessarin|La gran arteria del Norte. Baja desde la Columna del Mundo y desemboca en la costa, cerca de Aguas Profundas.
+B1 540 380|a|4|Río Surbrin|River Surbrin|Marca Argéntea|Río frío y rápido que nace cerca de Mithril Hall y alimenta al Dessarin.
+B1 890 440|a|4|Río Rauvin|River Rauvin|Marca Argéntea|Cruza la Marca Argéntea y une Sundabar, Everlund y Luna Plateada.
+B2 720 432|a|3|Río Delimbiyr|Delimbiyr River|Frontera Salvaje|El Río Resplandeciente, que rodea el Bosque Alto y llega al mar junto a Vado de la Daga.
+B2 690 330|a|4|Río Unicornio|Unicorn Run|Frontera Salvaje|Río sagrado que nace en los Montes Estelares. Los elfos creen que en él brotó la vida y que remontarlo está prohibido.
+B1 150 268|a|4|Río Mirar|River Mirar|Costa de la Espada Norte|Baja de Mirabar a Luskan.
+B3 760 235|a|3|Río Chionthar|Chionthar River|Tierras Centrales Occidentales|Principal vía fluvial de las Tierras Centrales. Pasa por Iriaebor, Berdusk, Scornubel y Elturel antes de llegar a Puerta de Baldur.
+B3 700 38|a|4|Agua Sinuosa|Winding Water|Tierras Centrales Occidentales|Río de curso caprichoso que pasa bajo el Puente de Boareskyr. Sus aguas quedaron corrompidas por la muerte de Bhaal.
+D2 80 770|a|4|Río Ashaba|Ashaba River|Los Valles|Atraviesa los Valles desde las montañas hasta el Tramo del Dragón.
+C2 1110 488|a|4|Río Tesh|Tesh River|Los Valles|Baja por el Valle de Tesh hasta Fuerte Zhentil.
+B4 920 565|a|4|Río Sulduskoon|Sulduskoon River|Tethyr|El río más largo de Tethyr, que desemboca en Zazesspur.
+B4 1000 700|a|4|Río Ith|Ith River|Tethyr|Riega los campos del sur de Tethyr y pasa por Darromar.
+B5 915 220|a|4|Río Calim|Calim River|Calimshan|Río que da vida a Calimport en el borde del desierto.
+C2 795 215|a|4|Río de Gemas|River of Gems|Anauroch|Corriente de deshielo que baja del Hielo Alto y se pierde en el desierto.
+D6 700 385|a|4|Río Shaar|Shaar River|El Shaar|Uno de los pocos ríos de la gran llanura.
+C6 1080 785|a|4|Río Talar|Talar River|El Shaar|Desemboca en el Mar Resplandeciente junto a las ciudades de Lapaliiya.
+C5 910 620|a|4|Río Scelptar|Scelptar River|Reinos Fronterizos|Cruza los Reinos Fronterizos hasta el Mar Resplandeciente.
+E5 610 260|a|4|Río Angul|Angul River|Unther|Frontera tradicional entre Unther y Mulhorand.
+E4 890 660|a|4|Río de las Sombras|River of Shadows|Mulhorand|El río de Skuld.
+E3 690 690|a|4|Río Lapendrar|River Lapendrar|Thay|Desciende desde las mesetas de Thay hacia el Tramo de los Magos.
+E3 400 592|a|4|Río Umber|Umber River|Aglarond|Marca la frontera entre Aglarond y Thay.
+B6 160 700|a|4|Río Olung|River Olung|Chult|Vía de entrada a la selva desde Puerto Castigliar, junto a Mezro.
+A6 1083 640|a|4|Río Soshenstar|River Soshenstar|Chult|Une Puerto Nyanzaru con la Cuenca de Aldani.
+D4 375 705|a|4|Río Arran|Arran River|Tramo de Vilhon|Separa Chondath de Sespech.
+E4 95 560|a|4|Río de la Víbora|Adder River|Chessenta|Corre entre pantanos hasta la Bahía de Chessenta.
+E4 150 385|a|3|Bahía de Chessenta|Bay of Chessenta|Mar de las Estrellas Caídas|Bahía redonda y resguardada, corazón comercial de las ciudades Estado chessentas.
+B6 66 391|a|4|Bahía de Chult|Bay of Chult|Chult|Entrada a Puerto Nyanzaru, vigilada por una tortuga dragón que cobra peaje a los barcos.

@@ -1,0 +1,35 @@
+Camino Alto|La gran avenida que cruza la ciudad de norte a sur, desde la Puerta Norte hasta la Puerta Sur. Por ella pasan desfiles, caravanas y casi todas las noticias.
+Vía del Dragón|Avenida que separa el Distrito del Puerto del Distrito Sur y acaba uniéndose al Camino Alto.
+Vía de Aguas Profundas|Avenida solemne que lleva del Camino Alto al palacio, pasando bajo el castillo.
+Calle de las Sedas|Avenida del Distrito del Castillo, la más próxima a la montaña. Baja del Mercado al palacio.
+Calle de la Plata|Avenida comercial del Distrito del Castillo, entre la de las Sedas y la Vía del Guerrero.
+Vía del Guerrero|Avenida recta entre el Mercado y el castillo.
+Calle de la Espada|Avenida del Distrito del Castillo, paralela a la Vía del Guerrero.
+Calle de las Campanas|Avenida del Distrito del Castillo, a un paso del Camino Alto.
+Vía del Mercader|Bordea el Mercado por el norte y sigue hacia la costa entre templos y casas señoriales.
+Calle del Escudo|Avenida que este mapa usa como límite entre el Distrito del Mar y el Distrito Norte.
+Calle del Cobre|Avenida del Distrito Norte, paralela al Camino Alto.
+Calle del Delfín Cantarín|La avenida más larga del Distrito del Mar, que baja serpenteando desde la muralla del norte.
+Calle Julthoon|Calle que separa los barrios altos del Distrito del Castillo.
+Calle Suldown|Sale del Mercado hacia el nordeste y cruza en diagonal el Distrito Norte.
+Calle de la Serpiente Dorada|Une el Mercado con la muralla oriental, cerca de la Ciudad de los Muertos.
+Calle Delzorin|Cruza de oeste a este el Distrito del Mar y el Distrito Norte.
+Calle Sulmor|Calle del Distrito Norte, entre casas de comerciantes acomodados.
+Calle Hassantyr|Calle residencial del Distrito Norte, cercana a la Doncella de la Espada.
+Calle Vondil|Calle de mansiones entre el Distrito del Mar y el Distrito Norte.
+Calle de las Calaveras|Corre junto a la muralla interior, al norte de la ciudad.
+Calle de las Miradas|Calle elegante del Distrito del Mar, junto al Jardín de los Héroes.
+Calle Saerdoun|Calle tranquila del Distrito Norte.
+Calle Tarnath|Calle del Distrito Norte, próxima al Mercado.
+Calle del Diamante|Lleva desde la Puerta Oeste al interior del Distrito del Mar.
+Calle de las Espadas|Pasa junto a la torre del Bastón Negro y rodea la falda de la montaña hasta el palacio.
+Calle Selduth|Cruza el Distrito del Castillo y llega hasta la Ciudad de los Muertos.
+Calle Bazar|Corre al sur del Mercado, siempre llena de porteadores.
+Calle del Río|Une la Puerta del Río con el centro del Distrito del Comercio.
+Calle del Caracol|Calle estrecha y animada entre el Distrito del Comercio y el Distrito del Puerto.
+Calle de Belnimbra|Sube desde los muelles hacia el Portal Bostezante.
+Calle del Muelle|Recorre todo el frente del puerto, entre grúas, redes y tabernas.
+Calle del Pescado|Aquí se descarga y se vende la captura del día. Se encuentra por el olor.
+Calle de la Red|Callejea entre almacenes y tugurios, cerca del Dragón Ensartado.
+Calle de los Barcos|Calle de astilleros y casas de marineros.
+Calle de los Herreros|En ella suenan los martillos desde el amanecer.

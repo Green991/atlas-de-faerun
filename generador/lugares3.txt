@@ -1,0 +1,131 @@
+# ---------------- MAR DE LA LUNA
+D2 385 498|a|1|Mar de la Luna|Moonsea|Mar de la Luna|Lago profundo y frío rodeado de ciudades despiadadas, ricas en metales y pobres en escrúpulos. Fue frontera entre los elfos de Cormanthor y los nómadas del norte.
+D2 185 450|c|1|Fuerte Zhentil|Zhentil Keep|Mar de la Luna|Ciudad amurallada fundada por comerciantes y convertida en la capital de la Red Negra de Manshoon y Fzoul Chembryl. En muchas novelas se la llama Zhentil Keep.##Ha sido destruida dos veces, la última por los shadovar, y vuelta a ocupar.
+D2 308 540|c|2|Hillsfar|Hillsfar|Mar de la Luna|Ciudad comercial independiente, célebre por su arena de gladiadores y por la ley que expulsó a todos los que no fueran humanos.
+D2 573 532|c|2|Mulmaster|Mulmaster|Mar de la Luna|La Ciudad del Peligro, puerto encajonado entre montañas y gobernado por el Alto Filo. Sus Capas deciden quién puede practicar la magia.
+D2 390 444|c|2|Melvaunt|Melvaunt|Mar de la Luna|Ciudad de fundiciones, humo y esclavos, donde un puñado de familias nobles se disputa el poder.
+D2 482 469|c|3|Thentia|Thentia|Mar de la Luna|Ciudad libre y algo más amable que sus vecinas, conocida por los magos excéntricos que se retiran en ella.
+D2 566 382|c|3|Hulburg|Hulburg|Mar de la Luna|Antigua ciudad en ruinas que renació como puerto comercial en el extremo norte del mar.
+D2 312 425|p|2|Phlan|Phlan|Mar de la Luna|Ciudad portuaria mil veces destruida y reconstruida. Su reconquista es la trama de Pool of Radiance, uno de los clásicos del rol por ordenador.
+D2 129 497|p|3|Yulash|Yûlash|Mar de la Luna|Ciudad en ruinas sobre una meseta, disputada durante generaciones entre Hillsfar y Fuerte Zhentil. Aquí estuvo preso el dios Moander.
+D2 74 452|p|4|Teshwave|Teshwave|Mar de la Luna|Aldea junto al río Tesh, arrasada en las guerras zhentarim.
+D2 469 563|p|4|Elmwood|Elmwood|Mar de la Luna|Pueblo pacífico en la orilla sur, de los pocos en los que un extraño puede dormir tranquilo.
+D2 501 333|p|4|Glister|Glister|Mar de la Luna|Puesto comercial en el corazón de Thar, donde se trata con los bárbaros y con los ogros.
+D2 104 378|f|3|Ciudadela del Cuervo|Citadel of the Raven|Mar de la Luna|Cadena de fortalezas unidas por murallas, la mayor obra militar del norte. Acabó en manos de los zhentarim.
+D2 403 346|d|2|Thar|Thar|Mar de la Luna|Páramo gris donde estuvo el gran reino de los ogros. Tribus de ogros y orcos esperan todavía a un nuevo rey.
+D2 226 212|d|3|La Cabalgata|The Ride|Mar de la Luna|Estepa del norte, tierra de jinetes bárbaros que no reconocen a ningún señor.
+D2 150 385|m|3|Montañas Espina de Dragón|Dragonspine Mountains|Mar de la Luna|Cordillera al norte de Fuerte Zhentil, rica en mineral y en dragones.
+D2 520 610|a|4|Río Lis|River Lis|Mar de la Luna|Corto y caudaloso, une el Mar de la Luna con el Mar de las Estrellas Caídas y es su única salida navegable.
+D2 520 578|f|4|Fuerte Dalton|Fort Dalton|Mar de la Luna|Restos de un puesto fortificado en la boca del río Lis.
+D2 575 665|n|4|Bosque Inundado|Flooded Forest|La Vasta|Bosque ahogado por las aguas, guarida de seres de pantano y de un antiguo dragón negro.
+# ---------------- FRIAS TIERRAS
+D2 625 185|g|2|Vaasa|Vaasa|Tierras Frías|Yermo helado y pobre al norte de las Montañas Galena. Zhengyi, el Rey Brujo, levantó aquí en un día el Castillo Peligroso y sus ejércitos.
+D2 792 152|c|3|Palischuk|Palischuk|Tierras Frías|Ciudad en ruinas ocupada por semiorcos que decidieron vivir en paz.
+D2 723 125|f|3|Castillo Peligroso|Castle Perilous|Tierras Frías|Fortaleza del Rey Brujo Zhengyi, destruida al morir él. Sus ruinas siguen atrayendo a los aventureros.
+D2 645 225|c|4|Ciudad de Telos|Telos City|Tierras Frías|Ciudad del centro de Vaasa. Lleva el nombre de Telos, el ser sepultado al que servían los Caballeros Brujos.
+D2 804 301|f|3|Paso de la Piedra de Sangre|Bloodstone|Tierras Frías|Valle fronterizo entre Vaasa y Damara, donde se libraron las guerras de la Piedra de Sangre contra Zhengyi.
+D2 789 230|f|4|Ciudadela de los Asesinos|Citadel of Assassins|Tierras Frías|Fortaleza oculta en las montañas, sede de una hermandad de asesinos dirigida por el Abuelo de los Asesinos.
+D2 1010 355|g|1|Damara|Damara|Tierras Frías|Reino del nordeste, famoso por sus piedras de sangre. Lo liberó Gareth Dragonsbane, un paladín que acabó siendo rey.
+D2 951 467|c|2|Heliogábalo|Heliogabalus|Tierras Frías|Mayor ciudad y antigua capital de Damara, junto al lago Mogador. Es un gran centro de comercio de gemas.
+D2 913 328|c|3|Goliad|Goliad|Tierras Frías|Ciudad del norte de Damara, paso obligado hacia el Gran Glaciar.
+D2 831 485|c|4|Valls|Valls|Tierras Frías|Población al pie de las Montañas Galena, en el oeste de Damara.
+D2 947 597|c|4|Ravensburg|Ravensburg|Tierras Frías|Ciudad del sur de Damara, en el camino hacia Impiltur.
+D2 945 537|c|4|Praka|Praka|Tierras Frías|Ciudad damarana al sur de Heliogábalo, junto a Fin del Camino.
+D2 965 535|c|4|Fin del Camino|Trail's End|Tierras Frías|Ciudad damarana en la que terminan las rutas de caravanas del sur.
+D2 754 306|c|4|Darmshall|Darmshall|Tierras Frías|Ciudad en las Montañas Galena, en la vertiente de Vaasa.
+D2 806 657|l|3|Monasterio de la Rosa Amarilla|Monastery of the Yellow Rose|Tierras Frías|Monasterio de monjes de Ilmater entre los glaciares de las Montañas Rompetierra, con una de las grandes bibliotecas del este.
+D2 740 675|m|2|Montañas Rompetierra|Earthspur Mountains|Tierras Frías|Macizo altísimo y helado entre Damara y la Vasta, coronado por el Glaciar del Gusano Blanco.
+D2 780 362|m|2|Montañas Galena|Galena Mountains|Tierras Frías|Montañas ricas en gemas que forman una barrera en torno a Vaasa.
+D1 1135 660|d|1|Gran Glaciar|Great Glacier|Tierras Frías|Océano de hielo que cubre el nordeste del continente, donde sobreviven los pueblos ulutiun, los renos y los remorhaz.
+D1 1140 445|m|3|Novularond|Novularond (Peaks-in-the-Ice)|Tierras Frías|Los Picos en el Hielo: cumbres que asoman sobre el glaciar y esconden un valle templado por el calor de la tierra.
+D1 695 818|a|4|Mar de las Lágrimas Heladas|Sea of Frozen Tears|Tierras Frías|Lago glaciar al norte de Vaasa.
+E1 733 259|g|2|Sossal|Sossal|Tierras Frías|Reino aislado al otro lado del Gran Glaciar, habitado por druidas y magos del frío de piel muy pálida.
+E1 920 540|m|3|Montañas Icerim|Icerim Mountains|Tierras Frías|Muro de montañas que separa el glaciar de las estepas orientales.
+E1 442 180|m|4|Montañas Armridge|Armridge Mountains|Tierras Frías|Montañas de la frontera occidental de Sossal.
+# ---------------- SEMBIA Y LA VASTA
+D3 170 268|g|1|Sembia|Sembia|Sembia|País de mercaderes donde todo tiene precio y la riqueza da nobleza. Fue vasallo de Sombra durante un siglo y ha recuperado su independencia como conjunto de ciudades Estado.
+D3 236 205|c|2|Ordulin|Ordulin|Sembia|Capital histórica de Sembia y sede de su consejo de mercaderes.##La destruyó en 1374 CV un estallido de magia de sombras. Sobre ella quedó una tormenta oscura permanente.
+D3 194 356|c|2|Selgaunt|Selgaunt|Sembia|Gran puerto de Sembia, ciudad lujosa de dinastías mercantiles como los Uskevren.##Se convirtió en capital tras la caída de Ordulin.
+D3 109 397|c|2|Saerloon|Saerloon|Sembia|Segundo puerto de Sembia, de arquitectura cargada de gárgolas y de gremios poco recomendables.
+D3 330 224|c|3|Yhaunn|Yhaunn|Sembia|Puerto encajado en una antigua cantera, con las casas ricas arriba y los muelles abajo.
+C3 1007 440|c|3|Urmlaspyr|Urmlaspyr|Sembia|Ciudad portuaria del oeste, la primera en rebelarse contra el dominio de Sombra.
+C3 936 366|c|3|Daerlun|Daerlun|Sembia|Ciudad fronteriza culta y hospitalaria, más cercana en costumbres a Cormyr que al resto de Sembia.
+D3 72 351|p|4|Mulhessen|Mulhessen|Sembia|Pueblo en el cruce de los caminos de Selgaunt y Saerloon.
+D3 465 223|a|2|Tramo del Dragón|Dragon Reach|Mar de las Estrellas Caídas|Brazo de mar que sube hasta el río Lis y conecta los Valles, Sembia y la Vasta.
+D3 600 78|g|2|La Vasta|The Vast|La Vasta|Tierra de granjas y ciudades libres en la orilla oriental del Tramo del Dragón. Antes fue el reino orco de Vastar y después el reino enano de Roldilar.
+D3 558 167|c|2|Peñasco del Cuervo|Raven's Bluff|La Vasta|La Ciudad Viviente, gran puerto de aventureros y desfiles, escenario de campaña de miles de jugadores.
+D3 562 292|c|2|Procampur|Procampur|La Vasta|Ciudad riquísima, dividida en distritos amurallados que se distinguen por el color de sus tejados.
+D3 519 128|c|3|Tantras|Tantras|La Vasta|Puerto de la orilla oriental del Tramo del Dragón, con un gran templo de Torm.##Torm y Bane se dieron muerte aquí durante la Era de los Trastornos, y la magia no funcionó durante años.
+D3 526 58|c|3|Calaunt|Calaunt|La Vasta|Ciudad sucia de curtidurías y tiranos, a la que nadie va por gusto.
+D3 678 313|c|3|Tsurlagol|Tsurlagol|La Vasta|Puerto destruido y reconstruido tantas veces que se asienta sobre una colina de sus propias ruinas.
+D2 613 623|p|4|Ojo de Maskyr|Maskyr's Eye|La Vasta|Aldea fundada por el mago Maskyr, al sur de Mulmaster.
+D2 697 779|p|4|King's Reach|King's Reach|La Vasta|Pueblo al pie de los montes, en la ruta hacia Mulmaster.
+D3 658 245|p|4|Sevenecho|Sevenecho|La Vasta|Aldea en el camino de Procampur, al borde del bosque.
+# ---------------- IMPILTUR
+D3 1015 80|g|2|Impiltur|Impiltur|Impiltur|Antiguo reino de paladines que combatió a las hordas demoníacas de Narfell. Hoy es una mancomunidad acosada por cultos infernales.
+D3 846 296|c|2|Lyrabar|Lyrabar|Impiltur|Capital y mayor puerto de Impiltur, ciudad de murallas y templos.
+D3 950 291|c|3|Hlammach|Hlammach|Impiltur|Puerto de Impiltur, a mitad de la costa entre Lyrabar y Dilpur.
+D3 1067 280|c|3|Dilpur|Dilpur|Impiltur|Tercer puerto del reino, en la costa oriental.
+D3 1098 212|c|3|Sarshel|Sarshel|Impiltur|Ciudad comercial en la entrada del Tramo Oriental.
+D3 1000 157|f|4|Ciudadela de los Conjuradores|Citadel of Conjurers|Impiltur|Ruina en las Montañas de Tierrafirme, donde se invocaron demonios en tiempos antiguos.
+D3 870 135|m|3|Montañas de Tierrafirme|Earthfast Mountains|Impiltur|Montañas del noroeste de Impiltur, hogar de los enanos que les dan nombre.
+D3 805 262|b|3|Bosque Gris|Gray Forest|Impiltur|Bosque del oeste de Impiltur con fama de estar encantado por espíritus élficos.
+D2 1068 797|a|4|Aguas de Bluefang|Bluefang Water|Impiltur|Lago del nordeste de Impiltur.
+E3 90 262|a|3|Tramo Oriental|Easting Reach|Mar de las Estrellas Caídas|Brazo norte del mar, frontera entre Impiltur y las tierras de Thesk y el Gran Valle.
+# ---------------- ESTE FRIO
+E2 292 481|g|2|Narfell|Narfell|Este Inaccesible|Llanura fría de jinetes nar. Hace milenios fue un imperio de demonólatras cuya guerra contra Raumathar asoló el este.
+E2 617 506|c|3|Bildoobaris|Bildoobaris|Este Inaccesible|Ciudad de tiendas donde las tribus nar celebran cada verano su gran feria.
+E2 349 389|p|3|Peltarch|Peltarch|Este Inaccesible|Única ciudad estable de Narfell, puerto sobre el lago Icelace.
+E2 83 398|c|4|Cutrock|Cutrock|Este Inaccesible|Población al pie de las montañas de la Aguja del Gigante.
+E2 372 214|a|3|Lago Icelace|Icelace Lake|Este Inaccesible|Lago alimentado por el deshielo del Gran Glaciar, siempre cubierto de placas de hielo.
+E2 189 639|b|3|Dunwood|Dunwood|Gran Valle|Bosque norteño del Gran Valle, conocido por albergar las ruinas demoníacas de Dun-Tharos.
+E2 227 663|r|4|Dun-Tharos|Dun Tharos|Gran Valle|Ruinas de la capital del imperio nar, sede después del Señor de la Podredumbre.
+E2 330 742|g|2|Gran Valle|Great Dale|Gran Valle|Corredor ventoso y poco poblado entre dos grandes bosques, tierra de druidas y de caravanas.
+E2 466 757|c|3|Yeshelmaar|Yeshelmaar|Gran Valle|Centro de los druidas del Círculo de Leth, en el bosque de Lethyr.
+E2 74 794|p|4|Uthmere|Uthmere|Gran Valle|Puerto del Gran Valle en el Tramo Oriental, casi su única ciudad.
+E3 336 99|b|2|Bosque de Lethyr|Forest of Lethyr|Gran Valle|Uno de los bosques más antiguos de Faerûn, protegido por druidas que no toleran leñadores.
+E2 855 775|g|1|Rashemen|Rashemen|Este Inaccesible|Tierra dura de berserkers y de Brujas enmascaradas que gobiernan en secreto. Está llena de espíritus a los que hay que respetar. Es la patria de Minsc y de Dynaheir.
+E2 778 639|c|2|Immilmar|Immilmar|Este Inaccesible|Capital de Rashemen, sede del Señor de Hierro, el caudillo elegido por las Brujas.
+E3 825 163|c|3|Mulsantir|Mulsantir|Este Inaccesible|Mayor ciudad comercial de Rashemen, junto al lago del mismo nombre. Es escenario principal de La máscara del traidor.
+E2 945 795|c|4|Shevel|Shevel|Este Inaccesible|Ciudad rashemita al norte de las montañas, próxima al Camino Dorado.
+E2 743 634|a|2|Lago Ashane|Ashane (The Lake of Tears)|Este Inaccesible|El Lago de las Lágrimas, frontera entre Rashemen y Ashanath. Lo surcan barcos de las Brujas sin tripulación.
+E2 814 704|b|3|Bosque de Ashen|Ashenwood|Este Inaccesible|Bosque de espíritus poderosos en el que los rashemitas solo entran con respeto y con ofrendas.
+E2 922 722|b|3|Bosque Urling|Urlingwood|Este Inaccesible|Bosque prohibido donde se reúnen las Brujas de Rashemen. Un hombre que entre en él no vuelve.
+E2 662 762|d|3|Ashanath|Ashanath|Este Inaccesible|Llanura casi despoblada entre Rashemen y Thesk, atravesada por el Camino Dorado.
+E2 676 607|r|4|Shandaular|Shandaular|Este Inaccesible|Ruinas de una ciudad antigua, víctima de las guerras entre los viejos imperios del este.
+# ---------------- THESK, THAY, AGLAROND
+E3 255 340|g|2|Thesk|Thesk|Thesk|País de comerciantes en el extremo occidental del Camino Dorado, la ruta que lleva a Kara-Tur. Resistió la invasión de la Horda tuigana.
+E3 135 297|c|2|Telflamm|Telflamm|Thesk|Puerto principal del Camino Dorado, gobernado de hecho por los Maestros de las Sombras, un gremio de ladrones.
+E3 423 280|c|3|Phsant|Phsant|Thesk|Ciudad de caravanas donde se compran mercancías de Kara-Tur.
+E3 544 244|c|3|Tammar|Tammar|Thesk|Última gran ciudad de Thesk en el camino hacia Rashemen.
+E3 230 440|m|4|Montañas Fauces de Dragón|Dragonjaw Mountains|Thesk|Montañas que se asoman al mar en el cabo Dragón Colmillo.
+E3 765 445|g|1|Thay|Thay|Thay|Nación de los Magos Rojos, construida en tres mesetas escalonadas. La gobiernan los zulkires, uno por cada escuela de magia, que se traicionan entre sí. Vive de la esclavitud y del comercio de objetos mágicos.##Szass Tam, el liche zulkir de la Nigromancia, acabó convirtiéndola en un reino de muertos vivientes bajo su único mando.
+E3 901 551|c|2|Eltabbar|Eltabbar|Thay|Capital de Thay junto al lago Thaylambar, bajo cuyas calles estuvo encadenado el señor demoníaco Eltab.
+E3 748 853|c|2|Bezantur|Bezantur|Thay|Mayor puerto de Thay, ciudad de templos, esclavos y especias en la costa sur.
+E3 866 716|c|2|Tyraturos|Tyraturos|Thay|Nudo de caminos y mercado de esclavos en el corazón de la meseta.
+E3 1010 747|c|3|Pyarados|Pyarados|Thay|Ciudad fronteriza al pie de las Montañas del Amanecer, base de quienes buscan tesoros en ellas.
+E3 737 689|c|3|Amruthar|Amruthar|Thay|Ciudad que conservó un gobierno propio pagando tributo a los Magos Rojos.
+E3 680 922|c|4|Thasselen|Thasselen|Thay|Puerto thayano de la costa sur, al oeste de Bezantur.
+E3 596 548|p|4|Nethentir|Nethentir|Thay|Población junto al lago Umber, en la frontera occidental de Thay.
+E3 960 443|r|3|Delhumide|Delhumide|Thay|Ruinas de la capital mulhorandi de la región, destruida en la rebelión que dio origen a Thay. Está plagada de demonios.
+E3 780 532|f|3|La Ciudadela|The Citadel|Thay|Fortaleza antiquísima en lo alto del Thaymonte, refugio predilecto de Szass Tam.
+E3 751 507|m|3|Thaymonte|Thaymount|Thay|Montañas volcánicas en la meseta más alta, corazón del poder de Szass Tam.
+E3 935 520|a|3|Lago Thaylambar|Lake Thaylambar|Thay|Lago inmenso de tortugas dragón, junto a la capital.
+E3 1140 330|m|2|Montañas del Amanecer|Sunrise Mountains|Thay|Barrera que separa Thay y Rashemen de las Tierras Sin Fin y de la lejana Kara-Tur.
+E3 705 268|n|4|Surmarsh|Surmarsh|Thay|Pantano al norte de Thay, habitado por hombres lagarto.
+E3 180 624|g|1|Aglarond|Aglarond|Aglarond|Reino de humanos y semielfos en una península boscosa, enemigo tradicional de Thay. Lo gobernó la Simbul, la reina bruja, una de las Siete Hermanas.
+E3 117 575|c|2|Velprintalar|Velprintalar|Aglarond|Capital de Aglarond, ciudad blanca y alargada entre el mar y la colina del palacio.
+E3 187 554|c|3|Furthinghome|Furthinghome|Aglarond|Segunda ciudad del reino, puerto rodeado de jardines.
+D3 921 574|c|3|Spandeliyon|Spandeliyon|Aglarond|Puerto de piratas en la punta del cabo de Altumbel.
+E3 180 695|b|2|Yuirwood|Yuirwood|Aglarond|Bosque de los semielfos de Aglarond, sembrado de círculos de menhires que abren pasos a otros mundos.
+E3 297 716|l|4|El Claro del Sol|The Sunglade|Aglarond|Doble círculo de piedras en el Yuirwood, lugar de gran poder para los antiguos elfos.
+E3 387 663|f|4|Glarondar|Glarondar|Aglarond|Fortaleza que vigila la frontera con Thay junto a Emmech y Muro de Guardia.
+E3 403 648|f|4|Muro de Guardia|Watchwall|Aglarond|Muralla mágica, levantada según la leyenda por gárgolas, que defiende Aglarond del este.
+E3 473 640|n|4|Marismas del Umber|Umber Marshes|Aglarond|Pantanos que protegen Aglarond mejor que cualquier ejército.
+E3 188 512|a|4|Mar de Dlurg|Sea of Dlurg|Mar de las Estrellas Caídas|Bahía entre Aglarond y Thesk.
+E3 65 753|c|4|Nethra|Nethra|Costa de los Magos|Una de las ciudades libres al sur del Yuirwood.
+E3 194 806|c|4|Laothkund|Laothkund|Costa de los Magos|Ciudad libre en la costa meridional de la península de Aglarond.
+E3 390 842|c|4|Taskaunt|Taskaunt|Costa de los Magos|Puerto independiente de la costa norte del Tramo de los Magos.
+E3 465 857|c|3|Escalant|Escalant|Costa de los Magos|La mayor ciudad libre de esta costa, codiciada por Thay y habituada a sobrevivir a sus ocupaciones.
+E3 101 816|c|4|Teth|Teth|Costa de los Magos|Pequeña ciudad libre frente a Chessenta.
+E4 88 168|a|2|Tramo de los Magos|Wizards' Reach|Mar de las Estrellas Caídas|Brazo de mar entre Aglarond, Thay y Chessenta, muy transitado por barcos con hechiceros a bordo.

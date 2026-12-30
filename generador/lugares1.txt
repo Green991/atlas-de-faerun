@@ -1,0 +1,151 @@
+# hoja x y | tipo | importancia | nombre | original | region | ficha
+# ---------------- EL NORTE HELADO
+A1 990 110|d|2|Valle del Viento Helado|Icewind Dale|Norte Helado|Tundra al norte de la Columna del Mundo, el rincón habitado más septentrional de la Costa de la Espada. Bárbaros reghed, renos, yetis y diez pueblos de pescadores sobreviven a un invierno casi perpetuo. Es la tierra donde Drizzt Do'Urden encontró su primer hogar en la superficie.
+A1 1066 135|d|2|Diez Ciudades|Ten Towns|Valle del Viento Helado|Confederación de diez poblaciones alrededor de tres lagos y del Túmulo de Kelvin. Viven de la trucha de cabeza de nudillo, cuyo hueso se talla como si fuera marfil. Sus habitantes son fugitivos, buscavidas y gente que no quiere que la encuentren.
+A1 1039 135|p|2|Bryn Shander|Bryn Shander|Valle del Viento Helado|La mayor de las Diez Ciudades y su mercado principal. Se alza sobre una colina, rodeada por una muralla, y es la primera parada de las caravanas que llegan del sur.
+A1 1030 118|p|4|Targos|Targos|Valle del Viento Helado|Segunda de las Diez Ciudades en tamaño, a orillas del Maer Dualdon. Posee la mayor flota pesquera del lago y mantiene una vieja rivalidad con Bryn Shander.
+A1 1075 128|p|4|Refugio del Este|Easthaven|Valle del Viento Helado|Pueblo pesquero junto al lago Dinneshere, unido a Bryn Shander por la única calzada en condiciones de la región. En su entorno arranca la historia del videojuego Icewind Dale.
+A1 1060 98|k|3|Túmulo de Kelvin|Kelvin's Cairn|Valle del Viento Helado|Montaña solitaria que domina la tundra. En el valle que se abre a sus pies el clan Battlehammer cavó sus minas durante el exilio de Mithril Hall.
+A1 873 97|a|2|Mar del Hielo Movedizo|Sea of Moving Ice|Norte Helado|Laberinto de témpanos a la deriva que se cierra casi por completo en invierno. Lo recorren dragones blancos, gigantes de escarcha y algún ballenero temerario.
+A1 961 155|p|3|Maestrahierro|Ironmaster|Norte Helado|Ciudad de enanos escudo en un valle junto al río Shaengarne. Extraen y forjan un hierro magnífico, y no permiten la entrada a nadie que no sea enano.
+A1 1009 183|p|4|Hundelstone|Hundelstone|Norte Helado|Pequeña comunidad minera al pie de la Columna del Mundo, conocida por ser el hogar de gnomos inventores. Es la última parada antes del paso hacia el Valle del Viento Helado.
+A1 921 243|p|4|Auckney|Auckney|Norte Helado|Feudo diminuto y aislado en la costa, gobernado desde un castillo sobre las rocas.##Wulfgar vivió aquí uno de los episodios más amargos de su vida.
+A1 964 262|p|4|Costafuego|Fireshear|Norte Helado|Campamento minero abierto en un cráter que dejó al descubierto vetas de cobre y plata. Solo trabaja a pleno rendimiento en los meses en que el mar permite sacar el mineral.
+A1 789 220|p|4|Aurilssbarg|Aurilssbarg|Norte Helado|Principal poblado de la isla del Pico de Hielo, habitado por norteños que cazan ballenas y focas y temen a Auril, la Doncella de Escarcha.
+A1 808 201|i|3|Pico de Hielo|Ice Peak|Mar sin Huellas|Isla montañosa y gélida frente al Mar del Hielo Movedizo. Sus aldeas viven de la caza marina y comercian con pieles y aceite.
+A1 819 127|l|4|Svardborg|Svardborg|Norte Helado|Fortaleza de los gigantes de escarcha construida sobre un iceberg. Desde ella el jarl Storvald pretendía cubrir el mundo de hielo.
+B1 200 15|d|3|Glaciar Reghed|Reghed Glacier|Norte Helado|Muralla de hielo que cierra por el este el Valle del Viento Helado. Da nombre a las tribus bárbaras que siguen a los renos por la tundra.
+B1 210 105|m|1|Columna del Mundo|Spine of the World|Norte Helado|Cordillera descomunal que marca el límite norte del mundo civilizado. En ella viven orcos, gigantes, dragones blancos y clanes enanos casi olvidados. Muy pocos han visto lo que hay al otro lado.
+# ---------------- COSTA DE LA ESPADA NORTE
+B1 36 314|c|1|Luskan|Luskan|Costa de la Espada Norte|La Ciudad de las Velas, en la desembocadura del Mirar. La gobiernan cinco Grandes Capitanes, señores piratas que reparten el poder y el botín, a la sombra de la Torre Arcana de los Huéspedes.##La Torre Arcana fue destruida y mucho después volvió a levantarse. Desde entonces la banda drow Bregan D'aerthe mueve los hilos de la ciudad.
+B1 252 215|c|2|Mirabar|Mirabar|Costa de la Espada Norte|Ciudad minera de enanos y humanos cuyo verdadero corazón está bajo tierra. Es la capital del metal del Norte y miembro de la Alianza de los Señores. La gobierna un marchión junto al Consejo de Piedras Centelleantes.
+B1 68 318|p|4|Vado de Blackford|Blackford Crossing|Costa de la Espada Norte|Aldea al este de Luskan, donde la calzada de Mirabar cruza el río. Es parada habitual de las caravanas de mineral.
+B1 92 510|c|1|Nuncainvierno|Neverwinter|Costa de la Espada Norte|La Joya del Norte. Debe su nombre a las aguas templadas de su río, que nunca se hielan. En las novelas también aparece como Noyvern o Neverwinter.##Quedó arrasada en 1451 CV por la erupción del monte Hotenow y renació bajo el Señor Protector Dagult Neverember.
+B1 62 454|p|3|Puerto Llast|Port Llast|Costa de la Espada Norte|Antiguo puerto y cantera entre Luskan y Nuncainvierno. Estuvo a punto de desaparecer por los ataques de los sahuagin y otros seres marinos, y hoy intenta repoblarse.
+B1 112 524|p|3|Bastión de Helm|Helm's Hold|Costa de la Espada Norte|Población amurallada en torno a una gran catedral de Helm, el dios guardián. Tras la Plaga de los Conjuros acogió un sanatorio para quienes llevaban su cicatriz.
+B1 88 541|i|4|Isla del Naufragio de la Tormenta|Stormwreck Isle|Costa de la Espada Norte|Islote frente a Nuncainvierno donde murieron varios dragones. Acoge el claustro del Reposo del Dragón, dedicado a Bahamut.
+B1 205 477|b|2|Bosque de Nuncainvierno|Neverwinter Wood|Costa de la Espada Norte|Bosque antiguo y siempre templado al este de la ciudad. Oculta ruinas netherinas y élficas, y los lugareños prefieren no adentrarse en él.
+B1 126 420|k|3|Monte Hotenow|Mount Hotenow|Costa de la Espada Norte|Volcán del Bosque de Nuncainvierno, origen del calor que templa el río de la ciudad.##En su interior dormía el primordial Maegera. Su despertar en 1451 CV sepultó buena parte de Nuncainvierno.
+B1 139 403|r|2|Gauntlgrym|Gauntlgrym|Costa de la Espada Norte|Ciudad subterránea de los antiguos enanos de Delzoun, perdida desde hace siglos y buscada por generaciones de aventureros.##Su forja se alimenta de un primordial del fuego. Bruenor Battlehammer la encontró y acabó reconquistándola para los suyos.
+B1 153 507|r|4|Thundertree|Thundertree|Costa de la Espada Norte|Aldea en la linde del Bosque de Nuncainvierno.##La destruyó la erupción del monte Hotenow. Entre sus casas vacías rondan zombis de ceniza, plantas hostiles y un joven dragón verde.
+B1 208 660|p|2|Phandalin|Phandalin|Costa de la Espada Norte|Pueblo de colonos levantado sobre las ruinas de otro más antiguo, al pie de las Montañas de la Espada. Es famoso entre los jugadores porque aquí empieza La mina perdida de Phandelver.
+B1 159 698|p|3|Leilon|Leilon|Costa de la Espada Norte|Pueblo a medio reconstruir junto al Camino Alto, con la vieja torre de un mago en el centro. Vigila el borde del Lodazal de los Hombres Muertos.
+B1 178 742|n|2|Lodazal de los Hombres Muertos|Mere of Dead Men|Costa de la Espada Norte|Marisma salada que se tragó campos, castillos y ejércitos enteros. Abundan los muertos vivientes, los hombres lagarto y los tesoros hundidos.
+B1 194 818|f|4|Thornhold|Thornhold|Costa de la Espada Norte|Fortaleza costera al sur del Lodazal, solar de la familia Caradoon y durante un tiempo baluarte de los Caballeros de Samular.
+B1 268 650|m|3|Montañas de la Espada|Sword Mountains|Costa de la Espada Norte|Cordillera abrupta que recorre la costa entre Nuncainvierno y Aguas Profundas. En ella se esconden orcos, dragones y la Cueva de la Ola Resonante.
+B1 279 625|k|4|Pico Aguja de Hielo|Icespire Peak|Costa de la Espada Norte|Cumbre más alta de las Montañas de la Espada septentrionales. En una fortaleza abandonada de su ladera se instaló el dragón blanco Cryovain.
+B1 332 690|b|4|Bosque de Kryptgarden|Kryptgarden Forest|Costa de la Espada Norte|Bosque oscuro y mal afamado, dominio de la anciana dragona verde Claugiyliamatar, a la que todos llaman Vieja Roerrostros.
+B1 299 543|r|4|Conyberry|Conyberry|Costa de la Espada Norte|Aldea saqueada por los bárbaros en el Sendero de Triboar. En las cercanías vive el espíritu de Agatha, una banshee elfa que a veces responde preguntas.
+B1 398 569|p|2|Triboar|Triboar|Valle del Dessarin|Cruce del Camino Largo y la Vía del Páramo Eterno. Es tierra de tratantes de caballos y de guías, y buena parte de las caravanas del Norte se organiza aquí.
+B1 480 564|c|2|Yartar|Yartar|Valle del Dessarin|Ciudad fortificada junto al río Dessarin, rival comercial de Triboar. La gobierna una barona del agua y sus muelles son territorio de la cofradía de la Mano de Yartar.
+B1 332 432|p|3|Longsaddle|Longsaddle|Valle del Dessarin|Pueblo ganadero junto a la Mansión de Hiedra, residencia de los Harpell, una familia de magos tan bondadosos como peligrosamente excéntricos.
+B1 388 663|p|3|Puente del Oeste|Westbridge|Valle del Dessarin|Aldea en el Camino Largo, conocida por su posada El Hogar del Arpa. Es buen lugar para oír noticias del valle.
+B1 378 770|p|2|Alerce Rojo|Red Larch|Valle del Dessarin|Parada de caravanas en el Camino Largo, con canteras y pozos muy apreciados por los viajeros. Bajo sus calles aparece la primera pista de los cultos de Los príncipes del apocalipsis.
+B1 480 717|p|4|Beliard|Beliard|Valle del Dessarin|Pueblo de ganaderos en el Camino del Dessarin, junto a una gran charca. Su mercado de reses atrae a compradores de toda la comarca.
+B1 460 703|l|4|Puente de Piedra|The Stone Bridge|Valle del Dessarin|Arco colosal de los antiguos enanos sobre el Dessarin, de una milla de largo. Los enanos lo consideran sagrado: cuentan que allí se apareció Moradin.
+B1 428 747|m|4|Colinas Sumber|Sumber Hills|Valle del Dessarin|Colinas pedregosas donde un antiguo reino enano, Besilmer, dejó sus ruinas. Los cultos del Mal Elemental ocuparon sus torres.
+B1 489 628|m|4|Colinas del Dessarin|Dessarin Hills|Valle del Dessarin|Lomas de pastos altos entre el río y el Bosque Alto, frecuentadas por bandidos y por tribus uthgardt.
+B1 500 640|d|2|Valle del Dessarin|Dessarin Valley|Frontera Salvaje|Gran cuenca agrícola y ganadera que alimenta a Aguas Profundas. Sus caminos unen la costa con la Marca Argéntea.
+B1 281 806|p|4|Kheldell|Kheldell|Costa de la Espada Norte|Aldea de leñadores junto al Bosque del Oeste. Vende madera a los astilleros de Aguas Profundas.
+B1 387 257|b|3|Bosque Acechante|Lurkwood|Frontera Salvaje|Bosque sombrío entre Mirabar y los Páramos Eternos, evitado por los viajeros a causa de los orcos y de las tribus uthgardt.
+B1 300 240|f|4|Fuerte de Xanthar|Xantharl's Keep|Frontera Salvaje|Aldea amurallada en el Camino Largo, crecida alrededor del torreón de un aventurero. Acoge a las caravanas que van y vienen de Mirabar.
+B1 427 403|m|4|Colinas del Surbrin|Surbrin Hills|Frontera Salvaje|Cadena de cerros al oeste del río Surbrin, tierra de caza de los uthgardt.
+B1 480 484|r|4|Escudo de Mornbryn|Mornbryn's Shield|Frontera Salvaje|Pueblo a orillas del Surbrin que tomó su nombre de un explorador caído. Fue evacuado durante la guerra contra los orcos de Muchas Flechas.
+# ---------------- MARCA ARGENTEA
+B1 783 380|c|1|Luna Plateada|Silverymoon|Marca Argéntea|La Gema del Norte, ciudad de magos, bardos y sabios de todas las razas, protegida por un mythal. Fue la capital de la Marca Argéntea bajo Alustriel, una de las Siete Hermanas. Su Puente de la Luna es de pura magia. En algunas novelas figura como Luna Argéntea.
+B1 794 460|c|2|Everlund|Everlund|Marca Argéntea|Gran ciudad comercial amurallada junto al Rauvin, al sur de Luna Plateada. Seis ancianos la gobiernan y los Arpistas tienen aquí una base discreta.
+B1 1002 348|c|2|Sundabar|Sundabar|Marca Argéntea|Ciudad fortaleza de enanos y humanos construida sobre un volcán, cuyo fuego alimenta sus forjas.##Quedó devastada en la Guerra de la Marca Argéntea contra los orcos y los drow.
+B1 624 285|f|1|Mithril Hall|Mithral Hall|Marca Argéntea|Hogar ancestral del clan Battlehammer. Lo perdió a manos del dragón de las sombras Brillalma y lo recuperó gracias a Bruenor, Drizzt, Wulfgar, Regis y Catti-brie. Sus vetas de mithril son las más famosas de Faerûn.
+B1 948 274|f|3|Ciudadela Felbarr|Citadel Felbarr|Marca Argéntea|Antigua fortaleza enana, durante mucho tiempo en manos de los orcos, que la llamaban Ciudadela de Muchas Flechas.##La recuperó el rey enano Emerus Warcrown.
+B1 1116 160|f|3|Ciudadela Adbar|Citadel Adbar|Marca Argéntea|La fortaleza enana más inexpugnable del Norte, excavada en los Picos de Hielo. Resistió casi un centenar de asedios orcos.
+B1 596 284|r|4|Settlestone|Settlestone|Marca Argéntea|Ruinas del pueblo de superficie que comerciaba con Mithril Hall. Bárbaros llegados del Valle del Viento Helado lo habitaron durante un tiempo.
+B1 585 389|p|2|Nesmé|Nesmé|Marca Argéntea|Pueblo fronterizo al borde de los Páramos Eternos. Sus jinetes patrullan para contener a los trols, que lo han destruido más de una vez.
+B1 640 415|d|2|Páramos Eternos|Evermoors|Marca Argéntea|Páramo rocoso y encharcado conocido también como los Páramos de los Trols. Antes fue tierra de gigantes, hoy la infestan los trols.
+B1 645 149|d|3|Reino de Muchas Flechas|Kingdom of Many Arrows|Marca Argéntea|Tierras altas dominadas por tribus de orcos en la falda de la Columna del Mundo.##El rey Obould fundó aquí un reino orco que mantuvo durante décadas una paz frágil con los enanos, hasta que la guerra acabó con él.
+B1 933 125|b|2|Bosque Resplandeciente|Glimmerwood|Marca Argéntea|Gran bosque del norte, llamado antes Bosque de la Luna. Lo habitan elfos, licántropos y criaturas feéricas.
+B1 996 375|p|4|Cruce del Rauvin|Rauvincross|Marca Argéntea|Aldea junto al vado del Rauvin, al sur de Sundabar.
+B1 946 417|p|4|Jalanthar|Jalanthar|Marca Argéntea|Aldea de cazadores y rastreadores en el valle alto del Rauvin. Sus guías tienen fama de ser los mejores del Norte.
+B1 750 325|p|4|Quaervarr|Quaervarr|Marca Argéntea|Pueblo de leñadores en la linde del bosque, al norte de Luna Plateada. Conviven humanos, semielfos y druidas.
+B1 1175 640|b|4|Bosque Lejano|Far Forest|Marca Argéntea|Bosque alargado junto a Anauroch, donde el desierto empieza a comerse los árboles.
+C1 178 310|r|3|Ascore|Ascore|Marca Argéntea|Puerto enano de Delzoun a orillas de un mar que ya no existe. Barcos de piedra siguen varados en la arena.
+B1 920 325|m|3|Montañas Nether|Nether Mountains|Marca Argéntea|Montañas al este de Luna Plateada, separadas del imperio de Netheril por leyendas y del resto del mundo por orcos.
+C1 188 185|m|4|Montañas de Hielo|Ice Mountains|Marca Argéntea|Macizo helado al norte de Ciudadela Adbar, extremo oriental de la Columna del Mundo.
+C1 163 100|d|4|Hartsvale|Hartsvale|Marca Argéntea|Valle escondido entre cumbres, reino humano que comparte frontera con gigantes. Su reina Brianna protagonizó una de las grandes sagas de los Reinos.
+# ---------------- BOSQUE ALTO Y FRONTERA SALVAJE
+B1 780 735|b|1|Bosque Alto|High Forest|Frontera Salvaje|El mayor bosque del Norte. Bajo sus copas estuvo el reino élfico de Eaerlann, y todavía viven allí elfos, centauros, ents y el anciano Turlang, que lo cuida como a un jardín.
+B1 780 668|m|3|Montes Estelares|Star Mounts|Frontera Salvaje|Picos que brotan en pleno corazón del Bosque Alto, inaccesibles por tierra. Son guarida de dragones y refugio de aarakocras.
+B1 867 636|r|3|Karse|Karse|Frontera Salvaje|Ruinas donde yace petrificado Karsus, el archimago netherino que quiso ser dios y provocó la caída de Netheril en una sola noche.
+B1 830 538|l|3|Árbol Abuelo|Grandfather Tree|Frontera Salvaje|Roble inmenso y sagrado para los uthgardt, visible desde muy lejos por encima del resto del bosque.
+B1 1070 472|r|3|Valle de la Puerta Infernal|Hellgate Dell|Frontera Salvaje|Restos de la fortaleza demoníaca de Ascalhorn. Allí los Arpistas y sus aliados destruyeron la Puerta del Infierno.
+B1 733 827|r|4|Fortaleza de los Nueve|Stronghold of the Nine|Frontera Salvaje|Antiguo bastión enano donde reposaban los Nueve, la compañía de aventureros de Laeral Mano de Plata.
+B1 687 598|r|4|Lothen de las Agujas de Plata|Lothen of the Silver Spires|Frontera Salvaje|Ciudad élfica abandonada cuyas torres asoman todavía entre los árboles, sin más vecinos que las fieras del bosque.
+B1 747 578|l|4|Cascadas Danzantes|Dancing Falls|Frontera Salvaje|Salto de agua en el interior del bosque, lugar de reunión de criaturas feéricas.
+B1 885 738|b|4|Bosque Funesto|Dire Wood|Frontera Salvaje|Parte del Bosque Alto donde los árboles son de un rojo enfermizo y el espacio se retuerce. En su centro se alza la meseta de Karse.
+B2 866 339|p|3|Loudwater|Loudwater|Frontera Salvaje|Pueblo próspero a orillas del Delimbiyr, donde humanos y semielfos conviven desde hace siglos. Está rodeado de jardines y huertos.
+B2 958 298|p|4|Orlbar|Orlbar|Frontera Salvaje|Aldea de pastores y picapedreros en el Valle Gris, última parada antes de los Picos Grises.
+B2 1043 347|p|3|Llorkh|Llorkh|Frontera Salvaje|Pueblo minero del Valle Gris. Los zhentarim lo ocuparon para asegurar su ruta de caravanas por el desierto.
+B2 771 388|r|4|Zelbross|Zelbross|Frontera Salvaje|Ruinas de una aldea destruida junto al Delimbiyr. Bandidos y viajeros se turnan para acampar en ella.
+B2 663 437|p|3|Secomber|Secomber|Frontera Salvaje|Pueblo tranquilo en la confluencia del Delimbiyr y el Unicornio, muy visitado por aventureros que exploran las ruinas de Athalantar, el reino natal de Elminster.
+B2 584 415|d|4|El Reino Caído|The Fallen Kingdom|Frontera Salvaje|Tierras donde se alzó Phalorm, el Reino de los Hombres, los Enanos y los Elfos. Solo quedan colinas y ruinas.
+B2 560 385|m|4|Colinas Desoladas|Forlorn Hills|Frontera Salvaje|Colinas al este de Aguas Profundas salpicadas de salones enanos en ruinas y de guaridas de bandidos.
+B2 880 402|b|4|Bosque del Sur|Southwood|Frontera Salvaje|Arboleda densa al sur de Loudwater, separada del Bosque Alto por el Delimbiyr.
+B2 1070 220|m|3|Picos Grises|Graypeak Mountains|Frontera Salvaje|Montañas que separan el valle del Delimbiyr del desierto de Anauroch. Deben su nombre a sus gigantes de piedra, no al color de sus rocas.
+B2 1098 514|t|4|Torre de Xonthal|Xonthal's Tower|Frontera Salvaje|Torre de un mago desaparecido, protegida por un laberinto de setos encantado. El Culto del Dragón la tuvo como base.
+B2 923 497|a|4|Lago de la Alta Estrella|Highstar Lake|Frontera Salvaje|Lago frío y limpísimo en el borde norte del Páramo Alto.
+B2 940 534|f|4|Salón del Martillo|Hammer Hall|Frontera Salvaje|Refugio fortificado a orillas del lago de la Alta Estrella, en plena tierra de trols y orcos.
+# ---------------- AGUAS PROFUNDAS Y ALREDEDORES
+B2 331 413|c|1|Aguas Profundas|Waterdeep|Costa de la Espada|La Ciudad de los Esplendores, el puerto más rico y cosmopolita de la costa. La gobiernan los Señores enmascarados y una Señora Pública, Laeral Mano de Plata. Bajo el monte homónimo se hunde Bajomontaña, la mazmorra del mago loco Halaster.
+B2 318 353|p|4|Rassalantar|Rassalantar|Costa de la Espada|Caserío en el Camino Largo, justo al norte de Aguas Profundas. Tiene posada, guardia y poco más.
+B2 334 323|p|3|Amphail|Amphail|Costa de la Espada|Pueblo donde la nobleza de Aguas Profundas cría caballos y educa a sus herederos más revoltosos. Su plaza tiene una estatua de un semental que asusta a las monturas.
+B2 411 324|p|2|Campos Dorados|Goldenfields|Costa de la Espada|Abadía amurallada de Chauntea y el mayor granero del Norte. Fundada por Tolgar Anuvien, alimenta a buena parte de la Costa de la Espada.
+B2 418 275|p|4|Posada de Bargewright|Bargewright Inn|Costa de la Espada|Recinto en lo alto de una loma, crecido en torno a una posada. Los zhentarim lo utilizan como punto de reunión.
+B2 436 281|p|4|Womford|Womford|Costa de la Espada|Aldea de agricultores junto al Dessarin. Los viajeros la llaman en broma Vado del Wyrm por una vieja historia de dragones.
+B2 402 402|b|4|Bosque de Ardeep|Ardeep Forest|Costa de la Espada|Resto del reino élfico de Ardeep, al este de Aguas Profundas. Abundan los túmulos y los fuegos fatuos.
+B2 467 519|p|2|Vado de la Daga|Daggerford|Costa de la Espada|Pueblo amurallado junto al río Delimbiyr, sede de un pequeño ducado. Su nombre recuerda a un muchacho que defendió el vado contra unos hombres lagarto con una simple daga.
+B2 456 489|r|4|Delimbiyran|Delimbiyran|Costa de la Espada|Restos de la capital del antiguo Reino del Hombre, hoy cubiertos de hierba.
+B2 568 485|p|4|Julkoun|Julkoun|Costa de la Espada|Aldea molinera sobre el Delimbiyr.##Las tropas del castillo de Lanza de Dragón la masacraron no hace mucho.
+B2 427 552|n|4|Pantano del Lagarto|Lizard Marsh|Costa de la Espada|Marjal en la desembocadura del Delimbiyr, dominio de hombres lagarto, dinosaurios menores y dragones negros.
+B2 595 574|b|3|Bosque Brumoso|Misty Forest|Costa de la Espada|Bosque de árboles viejos cubierto casi siempre por la niebla que baja del Páramo Alto. Lo guardan elfos y druidas.
+B2 528 617|p|3|Posada del Camino|The Way Inn|Costa de la Espada|Posada fortificada en la Vía del Comercio, entre Vado de la Daga y el Páramo Alto. Un dragón la destruyó y fue reconstruida.
+B2 716 753|f|2|Castillo de Lanza de Dragón|Dragonspear Castle|Costa de la Espada|Fortaleza del aventurero Daeros Lanza de Dragón. Un portal a los Nueve Infiernos bajo sus cimientos la ha llenado de diablos en varias ocasiones y ha costado dos guerras cerrarlo.
+B2 815 674|d|1|Páramo Alto|High Moor|Costa de la Espada|Meseta rocosa y brumosa, antiguo reino élfico de Miyeritar arrasado por el Desastre Oscuro. Trasgos, trols y hobgoblins se reparten sus ruinas.
+B2 530 764|b|3|Bosque Troncotrol|Trollbark Forest|Costa de la Espada|Espesura de espinos y matorral donde es casi imposible avanzar sin hacerse oír por los trols.
+B2 530 822|l|4|Cripta del Brujo|Warlock's Crypt|Costa de la Espada|Ciudad de torres habitada por muertos vivientes y gobernada por el liche Larloch, un superviviente del imperio de Netheril.
+B2 493 843|p|4|Linterna de Lathtarl|Lathtarl's Lantern|Costa de la Espada|Aldea de pescadores con un faro al que se debe su nombre.
+B2 912 867|p|4|Capucha de la Serpiente|Serpent's Cowl|Costa de la Espada|Aldea en la linde del Bosque de los Wyrms, en la ruta que cruza el páramo.
+B2 1048 896|b|3|Bosque de los Wyrms|Forest of Wyrms|Costa de la Espada|Pinar en el que habitan dragones verdes y yuan-ti.
+B2 987 680|m|3|Colinas de la Serpiente|Serpent Hills|Costa de la Espada|Colinas áridas que formaban parte de Najara, el reino oculto de los nagas y los yuan-ti.
+B2 1050 801|g|3|Najara|Najara|Costa de la Espada|El Reino de las Serpientes, gobernado por una dinastía de nagas oscuros desde la ciudad oculta de Ss'thar'tiss'ssun.
+C2 84 415|n|3|Marjal de Chelimber|Marsh of Chelimber|Costa de la Espada|Ciénaga surgida cuando el orgulloso príncipe Chelimber ofendió a un mago. Su castillo todavía asoma sobre el agua.
+# ---------------- MAR DE ESPADAS OESTE
+A1 575 505|i|3|Gundarlun|Gundarlun|Mar sin Huellas|Isla de pescadores norteños, más pacífica que sus vecinas. Su rey procura llevarse bien con Aguas Profundas.
+A1 105 455|i|3|Rocas Púrpura|Purple Rocks|Mar sin Huellas|Islas de norteños que rinden culto en secreto a un kraken. Sus visitantes notan que allí no se ven niños.
+A2 567 278|i|2|Ruathym|Ruathym|Mar sin Huellas|Isla de guerreros y saqueadores norteños, cuna de los antepasados de muchos bárbaros uthgardt. Es enemiga jurada de Luskan.
+A2 552 385|i|4|Nerth|Nerth|Mar sin Huellas|Isla pequeña y rocosa al sur de Ruathym.
+A2 922 237|i|4|Huesos de Ballena|Whale Bones|Mar sin Huellas|Islotes donde las ballenas van a morir. Los marineros recogen marfil y huesos de sus playas.
+A2 811 317|l|3|El Maelstrom|Maelstrom|Mar sin Huellas|Remolino gigantesco sobre la fortaleza submarina del rey Hekaton, señor de los gigantes de las tormentas.
+A2 188 600|i|4|Rocas de las Olas|Wave Rocks|Mar sin Huellas|Arrecifes batidos por el oleaje en pleno Mar sin Huellas.
+A2 60 100|a|1|Mar sin Huellas|Trackless Sea|Mar sin Huellas|El gran océano occidental. Al otro lado aguardan Siempre Unidos, la isla de los elfos, y los continentes de Maztica y Anchorome.
+A3 60 240|l|3|Hacia Siempre Unidos|To Evermeet|Mar sin Huellas|Mar adentro, hacia el oeste, está Siempre Unidos, la isla refugio de los elfos y sede de su realeza. Ningún extranjero desembarca sin permiso, y la magia extravía a los barcos que lo intentan.
+A2 820 700|g|1|Islas Moonshae|Moonshae Isles|Islas Moonshae|Archipiélago verde y brumoso donde conviven los ffolk, devotos de la Madre Tierra, y los norteños descendientes de piratas. La diosa se manifiesta en sus Pozos de la Luna.
+A2 792 832|a|4|Mar de Moonshae|Sea of Moonshae|Islas Moonshae|Aguas interiores del archipiélago, entre Alaron, Gwynneth, Moray, Norland y Oman.
+A2 973 803|c|2|Caer Callidyrr|Caer Callidyrr|Islas Moonshae|Sede de los Altos Reyes de las Moonshae, en la isla de Alaron. Su castillo blanco es el mayor del archipiélago.
+A3 1000 150|i|3|Alaron|Alaron|Islas Moonshae|Isla más poblada y rica del archipiélago, corazón del reino de los ffolk.
+A3 870 262|i|2|Gwynneth|Gwynneth|Islas Moonshae|Isla de bosques profundos en la que se encuentra el valle sagrado de Myrloch. Hoy la controlan en buena parte las hadas del reino de Sarifal.
+A3 843 390|c|3|Caer Corwell|Caer Corwell|Islas Moonshae|Castillo y puerto del sur de Gwynneth, hogar del príncipe Tristan Kendrick, héroe de la trilogía de las Moonshae.
+A3 880 210|g|3|Sarifal|Sarifal|Islas Moonshae|Reino feérico gobernado por la Alta Dama Ordalf en los bosques de Gwynneth.
+A3 628 260|i|3|Moray|Moray|Islas Moonshae|Isla salvaje del oeste, disputada entre los ffolk, los trols de sus montes y los licántropos de la tribu Sangre Negra.
+A3 788 175|i|3|Isla de Oman|Oman's Isle|Islas Moonshae|Isla de los norteños del archipiélago, dominada durante años por gigantes desde la Fortaleza de Hierro.
+A2 632 790|i|3|Norland|Norland|Islas Moonshae|Gran isla de los norteños, cuyo rey manda a sus drakkars a saquear la Costa de la Espada.
+A2 675 795|c|3|Rogarsheim|Rogarsheim|Islas Moonshae|Principal puerto de Norland y corte de su rey guerrero.
+A3 1014 378|i|3|Snowdown|Snowdown|Islas Moonshae|Isla suave y fértil al sureste, ocupada durante décadas por los amnianos.
+A3 640 480|i|4|Flamsterd|Flamsterd|Islas Moonshae|Isla de magos solitarios, bautizada en honor del hechicero que la hizo su hogar.
+A2 1026 400|i|4|Archipiélago Korinn|Korinn Archipelago|Islas Moonshae|Reguero de islotes al norte de Alaron, refugio de piratas y de clanes independientes.
+A3 117 546|i|4|Rocas de las Gaviotas|Gull Rocks|Mar sin Huellas|Grupo de peñascos aislados en alta mar, al suroeste de las Moonshae.
+A3 85 830|i|4|Los Dientes|The Teeth|Mar sin Huellas|Arrecife afilado que ha hundido decenas de barcos.
+B2 140 840|i|4|Mintarn|Mintarn|Mar de las Espadas|Isla puerto libre donde nadie hace preguntas. Se alquilan mercenarios, y un viejo dragón rojo, Hoondarrh, cobra tributo a su tirano.
+B2 440 748|i|4|Orlumbor|Orlumbor|Mar de las Espadas|Isla rocosa y sin árboles. Sus habitantes viven en casas excavadas en la piedra y son los mejores constructores navales de la costa.
+B3 298 235|a|1|Mar de las Espadas|Sea of Swords|Costa de la Espada|Aguas que bañan la Costa de la Espada. Su nombre viene de los acantilados blancos que, según se cuenta, brillan como hojas de acero al sol.
+# ---------------- SUBOSCURIDAD
+B1 705 222|c|1|Menzoberranzan|Menzoberranzan|Suboscuridad|La Ciudad de las Arañas, hogar de unos veinte mil drow entregados a Lolth y patria de Drizzt Do'Urden. Se esconde unas dos millas bajo tierra, en una caverna inmensa donde las casas nobles se exterminan entre sí en busca del favor de la diosa.
+B1 634 222|c|3|Blingdenstone|Blingdenstone|Suboscuridad|Ciudad de los svirfnebli, los gnomos de las profundidades, al oeste de Menzoberranzan. Aquí encontró refugio Drizzt durante su exilio, junto a Belwar Dissengulp.

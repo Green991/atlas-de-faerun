@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Atlas de Faerûn</title>
+<meta name="claude:search" content="Mapa interactivo de Faerûn, el continente de los Reinos Olvidados, con todos los nombres y descripciones en español. Se busca un lugar, se abre su ficha, se miden distancias y tiempos de viaje, se filtran ciudades, ruinas o bosques y se guardan marcadores propios. Desde el mapa se entra en los planos de Aguas Profundas y Menzoberranzan, con barrios, calles, casas y templos. Relieve a color a pantalla completa con panel lateral. También: atlas, mapa de D&D, Forgotten Realms.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,500;0,700;0,800;1,500;1,700&family=Alegreya+Sans:wght@400;500;700;800&display=swap">
+<style>
+:root{color-scheme:light dark;--pan:light-dark(#fbfcf8,#10262e);--pan2:light-dark(#e6efe9,#1a3741);--ink:light-dark(#142a31,#e9f1ee);--dim:light-dark(#4d646b,#a3b9bd);--lin:light-dark(#c9d8d3,#2b4a54);--sea:#17566b;--red:light-dark(#b3261e,#ff8a7c);--sh:0 3px 18px rgba(4,24,32,.34)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;overflow:hidden;background:#2c749d;color:var(--ink);font:16px/1.5 'Alegreya Sans',system-ui,sans-serif}
+button,input,textarea,select{font:inherit;color:inherit}
+button{cursor:pointer;background:none;border:0;padding:0}
+:focus-visible{outline:3px solid #ffb84d;outline-offset:2px}
+h1,h2{font-family:Alegreya,Georgia,serif;margin:0;line-height:1.08;text-wrap:balance}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+#m{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none;cursor:grab;outline-offset:-4px}
+#m.g{cursor:grabbing}#m.p{cursor:pointer}#m.x{cursor:crosshair}
+</style>
+<canvas id="m" tabindex="0" aria-label="Mapa de Faerûn. Flechas para moverte, más y menos para acercar o alejar."></canvas>
+
+<style>
+#p{position:fixed;left:max(12px,env(safe-area-inset-left));top:max(12px,env(safe-area-inset-top));width:348px;max-height:calc(100% - 24px);display:flex;flex-direction:column;background:var(--pan);border-radius:10px;box-shadow:var(--sh);overflow:hidden}
+#p header{background:var(--sea);color:#fff;padding:12px 14px 14px}
+#p header div{display:flex;align-items:center;gap:8px;margin-bottom:10px}
+#p h1{font-size:25px;font-weight:800;flex:1}
+#p header button{height:36px;min-width:36px;padding:0 10px;border-radius:7px;font-weight:700;background:rgba(255,255,255,.14)}
+#p #vu{display:block;margin:-2px 0 10px;background:#fff;color:#17566b}
+#p #vu:hover{background:#dff0ee}
+#p header button:hover{background:rgba(255,255,255,.26)}
+.q{position:relative}
+.q input{width:100%;height:46px;border:0;border-radius:8px;padding:0 44px 0 42px;background:#fff;color:#142a31;font-size:17px}
+.q input::placeholder{color:#5c7076}
+.q svg{position:absolute;left:12px;top:13px;width:20px;height:20px;stroke:#17566b;fill:none;stroke-width:2.4;pointer-events:none}
+.q button{position:absolute;right:1px;top:1px;height:44px!important;width:44px;background:none!important;color:#17566b;font-size:22px;line-height:1}
+#b{overflow-y:auto;overscroll-behavior:contain;padding:4px 0 10px}
+.sec{padding:10px 14px}
+.li{display:flex;align-items:center;gap:10px;width:100%;min-height:44px;padding:5px 14px;text-align:left}
+.li:hover,.li.on{background:var(--pan2)}
+.li svg{width:20px;height:20px;flex:none}
+.li span{flex:1;line-height:1.2}
+.li small{display:block;color:var(--dim);font-size:14px}
+.li b{font-weight:700}
+.li i{font-style:normal;color:var(--dim);font-size:14px;font-variant-numeric:tabular-nums}
+</style>
+<aside id="p" aria-label="Buscador y fichas">
+  <header>
+    <div><h1 id="ti">Atlas de Faerûn</h1><button id="bi" aria-expanded="true" title="Mostrar u ocultar el panel">Ocultar</button></div>
+    <button id="vu" hidden>‹ Volver a Faerûn</button>
+    <div class="q" style="margin:0"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>
+    <input id="q" type="text" role="combobox" aria-expanded="false" aria-controls="b" autocomplete="off" spellcheck="false" placeholder="Busca un lugar" aria-label="Buscar un lugar en español o por su nombre original"><button id="qx" aria-label="Borrar búsqueda" hidden>×</button></div>
+  </header>
+  <div id="b"><p class="sec" id="car">Cargando los lugares…</p></div>
+</aside>
+
+<style>
+.f{padding:12px 16px 8px}
+.f .k{display:flex;align-items:center;gap:7px;color:var(--dim);font-size:15px}
+.f .k svg{width:20px;height:20px}
+.f h2{font-size:32px;font-weight:800;margin:4px 0 2px}
+.f h2:focus-visible{outline:none}
+.f .o{font:italic 500 17px/1.3 Alegreya,serif;color:var(--dim);margin:0}
+.f .d{font:500 18px/1.46 Alegreya,Georgia,serif;margin:12px 0 14px;text-wrap:pretty}
+.sp{border:1px solid var(--lin);border-radius:8px;margin-bottom:14px}.sp summary{line-height:1.25;font-size:15px}.sp .d{margin:0;padding:0 14px 12px}
+.ac{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:8px}
+.ac button,.bt{min-height:44px;padding:0 14px;border-radius:8px;background:var(--pan2);font-weight:700}
+.ac button:hover,.bt:hover{filter:brightness(.94)}
+.ac .pr{background:var(--sea);color:#fff}
+h3{font:700 16px/1.3 'Alegreya Sans',sans-serif;margin:8px 16px 4px;color:var(--dim)}
+.back{display:block;min-height:44px;padding:0 16px;font-weight:700;color:light-dark(#17566b,#8fd0e2)}
+details{border-top:1px solid var(--lin)}
+summary{list-style:none;display:flex;align-items:center;gap:8px;min-height:46px;padding:4px 14px;font-weight:700;cursor:pointer}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";width:8px;height:8px;margin-left:4px;border:solid var(--dim);border-width:0 2px 2px 0;transform:rotate(45deg) translateY(-3px);transition:transform .15s}
+details[open]>summary::after{transform:rotate(225deg)}
+summary span{flex:1}summary i{font-style:normal;font-weight:400;color:var(--dim)}
+.ti{display:grid;grid-template-columns:1fr 1fr;padding:0 8px 10px;gap:2px}
+.ti label,.row label{display:flex;align-items:center;gap:8px;min-height:44px;padding:0 6px;border-radius:7px;cursor:pointer}
+.ti label:hover{background:var(--pan2)}
+.ti svg{width:20px;height:20px;flex:none}
+input[type=checkbox]{width:18px;height:18px;accent-color:#17566b;margin:0;flex:none}
+.row{padding:0 8px 6px}
+.nt{color:var(--dim);font-size:14px;line-height:1.4;padding:10px 16px 4px;margin:0}
+.fm{display:grid;gap:8px;padding:12px 16px}
+.fm input,.fm textarea{width:100%;border:1.5px solid var(--lin);border-radius:8px;background:var(--pan);padding:9px 11px}
+.fm textarea{min-height:90px;resize:vertical}
+</style>
+
+<style>
+#z{position:fixed;right:max(12px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom));display:grid;gap:8px}
+#z button{width:46px;height:46px;border-radius:9px;background:var(--pan);box-shadow:var(--sh);display:grid;place-items:center}
+#z button:hover{background:var(--pan2)}
+#z button[aria-pressed=true]{background:#b3261e;color:#fff}
+#z svg{width:24px;height:24px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+#e{position:fixed;right:72px;bottom:18px;color:#fff;font-weight:700;font-size:14px;text-shadow:0 0 4px #0b3444,0 1px 3px #0b3444;pointer-events:none;text-align:center}
+#e div{height:7px;border:solid #fff;border-width:0 2px 2px;filter:drop-shadow(0 0 2px #0b3444)}
+#v{position:fixed;left:50%;top:max(14px,env(safe-area-inset-top));transform:translateX(-50%);background:var(--pan);border-radius:10px;box-shadow:var(--sh);padding:10px 14px;max-width:min(440px,calc(100% - 24px));z-index:3}
+#v p{margin:0;line-height:1.35}
+#v dl{display:flex;flex-wrap:wrap;gap:4px 20px;margin:2px 0 8px}
+#v dt{font-size:14px;color:var(--dim)}#v dd{margin:0;font-weight:800;font-size:18px;font-variant-numeric:tabular-nums}
+#v dl div{flex:none}
+#av{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:#142a31;color:#fff;padding:9px 16px;border-radius:8px;font-weight:700;z-index:5;max-width:calc(100% - 32px)}
+#mi{position:fixed;right:70px;top:12px;box-sizing:content-box;border-radius:8px;box-shadow:var(--sh);cursor:pointer;border:2px solid #fff;display:none}
+@media(min-width:1000px){#mi{display:block;right:12px}}
+@media(min-width:721px) and (max-width:1100px){#v{left:auto;right:12px;transform:none;max-width:320px}}
+@media(max-width:720px){
+#p{left:0;right:0;top:auto;bottom:0;width:auto;max-height:56%;border-radius:14px 14px 0 0;padding-bottom:env(safe-area-inset-bottom)}
+#p header{padding:10px 12px}#p h1{font-size:21px}#p header div{margin-bottom:8px}
+#p.c #b{display:none}
+#z{bottom:auto;top:max(12px,env(safe-area-inset-top))}
+#e{right:auto;left:14px;bottom:auto;top:max(14px,env(safe-area-inset-top))}
+#v{top:max(12px,env(safe-area-inset-top));left:12px;transform:none;max-width:calc(100% - 84px)}
+#v:not([hidden])~#e{display:none}
+.f h2{font-size:28px}
+}
+#p.c #b{display:none}
+</style>
+<div id="v" role="status" hidden></div>
+<canvas id="mi" width="336" height="236" style="width:168px" aria-hidden="true"></canvas>
+<div id="e" aria-hidden="true"><span id="et"></span><div id="eb"></div></div>
+<div id="z">
+  <button id="zi" aria-label="Acercar" title="Acercar"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button>
+  <button id="zo" aria-label="Alejar" title="Alejar"><svg viewBox="0 0 24 24"><path d="M5 12h14"/></svg></button>
+  <button id="zt" aria-label="Ver todo el mapa" title="Ver todo el mapa"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
+  <button id="zm" aria-label="Medir distancias" title="Medir distancias" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M3 16 16 3l5 5L8 21zM7 12l2.5 2.5M10.500 8.500 12.500 10.500M14 5l2.500 2.500"/></svg></button>
+  <button id="zp" aria-label="Añadir un marcador propio" title="Añadir un marcador propio" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M12 21s-6.500-6-6.500-11a6.500 6.500 0 0 1 13 0c0 5-6.500 11-6.500 11zM12 7.500v5M9.500 10h5"/></svg></button>
+</div>
+<div id="av" role="status" hidden></div>
+
+<script>
+{
+const $ = i => document.getElementById(i), cv = $('m'), cx = cv.getContext('2d');
+// las ciudades se dan de alta en mapas.json; aquí solo está el continente. Cada mapa: tamaño, km por unidad, carpeta de imágenes, niveles y zoom a partir del que sale cada importancia
+const MAPAS = {
+  faerun: { n: 'Faerûn', W: 8000, H: 5640, KM: .767, dir: 'm', niv: [[.25, 1, 1], [.5, 2, 2], [1, 4, 3], [2, 8, 6]], umb: [0, 0, .270, .460, .780], lug: 'lugares.json', cam: 'caminos.json' }
+};
+let MA = 'faerun', M = MAPAS.faerun, W = M.W, H = M.H;
+const esc = s => String(s).replace(/[&<>"']/g, c => '&#' + c.charCodeAt(0) + ';');
+const nor = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[’']/g, '');
+const num = v => Math.round(v).toLocaleString('es-ES');
+
+// ---- tipos: nombre singular, plural, color y dibujo (caja 20x20)
+const T = {
+  g: ['Reino o región', 'Reinos y regiones', '#7a1f3d', 'M4 17V4l12 2-3 4 3 4-12 1'],
+  c: ['Ciudad', 'Ciudades', '#c8281e', 'c6'],
+  p: ['Pueblo', 'Pueblos', '#ef7d62', 'c4.6'],
+  f: ['Fortaleza', 'Fortalezas', '#5a4a9c', 'M4 17V4h3v3h2V4h2v3h2V4h3v13z'],
+  t: ['Torre', 'Torres', '#8b6fc4', 'M6.500 17V7H5V3h2v2h2V3h2v2h2V3h2v4h-1.500v10z'],
+  r: ['Ruinas', 'Ruinas', '#6a5644', 'M3 17V7l3-2v5l3-6 2 5 3-1v4l3 1v4z'],
+  l: ['Lugar singular', 'Lugares singulares', '#1f5fbf', 'M10 2.500 17.500 10 10 17.500 2.500 10z'],
+  k: ['Cumbre', 'Cumbres', '#5f5a55', 'M2 17 10 3l8 14z'],
+  m: ['Montañas o colinas', 'Montañas y colinas', '#7a5c30', 'M1 17 7 6l3.500 6L13 8l6 9z'],
+  b: ['Bosque', 'Bosques', '#1f6b38', 'M10 2l5 6h-2.500l4 6H11.500v4h-3v-4H3.500l4-6H5z'],
+  a: ['Mar, lago o río', 'Mares, lagos y ríos', '#1c6a94', 'M1 8c3-4 6-4 9 0s6 4 9 0v5c-3 4-6 4-9 0s-6-4-9 0z'],
+  n: ['Pantano', 'Pantanos', '#3f7d78', 'M9 17V8H7L10 2l3 6h-2v9zM4 17v-6h2v6zM14 17v-6h2v6z'],
+  i: ['Isla', 'Islas', '#a5791c', 'M2 15c2-7 5-9 8-9s6 2 8 9z'],
+  d: ['Llanura, páramo o desierto', 'Llanuras y desiertos', '#a8651f', 'M1 16c3-6 6-6 9-3 2-5 6-5 9 3z'],
+  B: ['Barrio', 'Barrios', '#7a1f3d', 'M2 17V9l4-4 4 4V6l4-3 4 3v11z'],
+  E: ['Edificio público', 'Edificios públicos', '#2f6f8f', 'M2 17h16v-2H2zM3 14V8h2.500v6zM8.700 14V8h2.600v6zM14.500 14V8H17v6zM2 7l8-5 8 5z'],
+  D: ['Puerta', 'Puertas', '#8a4438', 'M3 17V7a7 6 0 0 1 14 0v10h-4v-6a3 3 0 0 0-6 0v6z'],
+  T: ['Templo', 'Templos', '#b07a10', 'M10 1l2.300 5.500 6 .5-4.600 3.900 1.500 5.900L10 13.600l-5.200 3.200 1.500-5.900L1.700 7l6-.5z'],
+  P: ['Taberna o local', 'Tabernas y locales', '#c8281e', 'M3 5h10v2h2a2.500 2.500 0 0 1 2.500 2.500v3A2.500 2.500 0 0 1 15 15h-2v2H3zM13 9v4h1.500v-4z'],
+  S: ['Tienda o gremio', 'Tiendas y gremios', '#2d7d4f', 'M2 8l2-5h12l2 5v1H2zM3 10h14v7h-5v-4H8v4H3z'],
+  V: ['Mansión', 'Mansiones', '#6a4fa3', 'M10 2l8 7h-2v8h-4v-5H8v5H4V9H2z'],
+  W: ['Estatua andante', 'Estatuas andantes', '#4b5660', 'M7.500 5a2.500 2.500 0 1 1 5 0c0 1-.5 1.600-1 2l4 1v4h-2.500v5h-6v-5H4.500V8l4-1c-.5-.4-1-1-1-2z'],
+  M: ['Plaza', 'Plazas', '#a5791c', 'M10 3a7 7 0 1 0 .01 0zM10 6.500a3.500 3.500 0 1 1-.01 0z'],
+  C: ['Calle', 'Calles', '#6b6252', 'M7 2h2L6 18H2zM11 2h2l5 16h-4z']
+};
+const ORD = 'gBcpftrEDTPSVWMlkmbanidC'.split(''), PT = 'cpftrlkEDTPSVWM';
+const P2 = {};
+for (const k in T) if (T[k][3][0] == 'M') P2[k] = new Path2D(T[k][3]);
+const ico = (t, c) => { const d = T[t]; return `<svg viewBox="0 0 20 20" aria-hidden="true">${d[3][0] == 'c' ? `<circle cx="10" cy="10" r="${+d[3].slice(1) + 1.500}" fill="${d[2]}" stroke="#fff" stroke-width="1.500"/>` : `<path d="${d[3]}" fill="${d[2]}" stroke="#fff" stroke-width="1" paint-order="stroke"/>`}</svg>`; };
+const pin = '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 19s-6-6-6-11a6 6 0 0 1 12 0c0 5-6 11-6 11z" fill="#e0118a" stroke="#fff"/><circle cx="10" cy="8" r="2.200" fill="#fff"/></svg>';
+
+// ---- estado
+let LU = [], RO = [], MY = [], MT = [], DA = {}, by = {}, sel = null, med = null, poner = false, pend = null;
+let w = 0, h = 0, dpr = 1, s = .2, ox = 0, oy = 0, hits = [];
+let op = { off: [], roads: true, names: true, orig: false };
+const lee = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } };
+const guarda = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} };
+op = { ...op, ...lee('faerun-op', {}) };
+const smin = () => Math.min(w / W, h / H) * .92, SMAX = 3.200;
+const enM = l => l.m || 'faerun';
+const nom = l => op.orig && l.o ? l.o : l.n;
+
+// ---- teselas
+const TS = 2000, ch = new Map();
+let vez = 0;
+function img(z, i, j) {
+  const k = M.dir + '/' + (z ? `${z}_${i}_${j}` : '0');
+  let o = ch.get(k);
+  if (!o) {
+    o = { im: new Image(), ok: false };
+    o.im.decoding = 'async';
+    o.im.onload = () => { o.ok = true; pide(); if (!z) mini(); };
+    o.im.onerror = () => { if (!o.re) { o.re = 1; setTimeout(() => o.im.src = `${k}.webp?r`, 1500); } };
+    o.im.src = `${k}.webp`;
+    ch.set(k, o);
+    if (ch.size > 34) for (const [a, b] of [...ch].sort((a, b) => a[1].u - b[1].u).slice(0, 8)) if (!a.endsWith('/0') && b.u < vez - 5) ch.delete(a);
+  }
+  o.u = vez;
+  return o;
+}
+function pinta(z) {
+  const [e, nx, ny] = M.niv[z];
+  if (!z) { const o = img(0, 0, 0); if (o.ok) cx.drawImage(o.im, ox, oy, W * s, H * s); return; }
+  const u = TS / e, i0 = Math.max(0, Math.floor(-ox / s / u)), i1 = Math.min(nx - 1, Math.floor((w - ox) / s / u));
+  const j0 = Math.max(0, Math.floor(-oy / s / u)), j1 = Math.min(ny - 1, Math.floor((h - oy) / s / u));
+  for (let j = j0; j <= j1; j++) for (let i = i0; i <= i1; i++) {
+    const o = img(z, i, j);
+    if (!o.ok) continue;
+    const x0 = Math.round((ox + i * u * s) * dpr) / dpr, y0 = Math.round((oy + j * u * s) * dpr) / dpr;
+    const x1 = Math.round((ox + (i * u + o.im.naturalWidth / e) * s) * dpr) / dpr, y1 = Math.round((oy + (j * u + o.im.naturalHeight / e) * s) * dpr) / dpr;
+    cx.drawImage(o.im, x0, y0, x1 - x0, y1 - y0);
+  }
+}
+
+// ---- dibujo
+let pd = false;
+const pide = () => { if (!pd) { pd = true; requestAnimationFrame(() => { pd = false; dib(); }); } };
+const an = new Map();
+function ancho(f, t) { const k = f + t; let v = an.get(k); if (v == null) { cx.font = f; v = cx.measureText(t).width; an.set(k, v); } return v; }
+const EST = { a: ['#ffffff', 'rgba(16,72,104,.85)'], b: ['#0f3d20', 'rgba(222,240,205,.88)'], n: ['#134844', 'rgba(222,240,232,.88)'], m: ['#4a3312', 'rgba(250,243,224,.9)'], d: ['#6b3a0c', 'rgba(255,246,222,.88)'], i: ['#5a3a00', 'rgba(255,250,228,.92)'], g: ['#6d1431', 'rgba(255,249,236,.9)'] };
+function fuente(l) {
+  if (l.t == 'C') return `italic 700 ${Math.round(Math.min(l.k < 3 ? 21 : 18, (l.k < 3 ? 12 : 10.500) + s * 6))}px Alegreya,serif`;
+  const z = Math.min(1.250, .82 + s * .28);
+  if (l.t == 'g' || l.t == 'B') return `800 ${Math.round([0, 25, 19, 16, 14][l.k] * z)}px Alegreya,serif`;
+  if ('abmdni'.includes(l.t)) return `italic 700 ${Math.round([0, 22, 17, 15.500, 14][l.k] * z)}px Alegreya,serif`;
+  return `${l.k < 3 ? 800 : 700} ${Math.round([0, 18, 16.500, 15, 14][l.k] * z)}px "Alegreya Sans",sans-serif`;
+}
+const UI = ['p', 'z', 'mi', 'v'];
+const nn = 'rgba(14,8,28,.9)', NOC = { B: ['#ff9fb8', nn], C: ['#d8cfe8', nn], a: ['#a8ecff', nn], b: ['#a6f3cf', nn], i: ['#ffe0a0', nn], d: ['#ffe0a0', nn] };
+EST.B = EST.g; EST.C = ['#3d352a', 'rgba(255,250,236,.92)'];
+function dib() {
+  vez++;
+  cx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  cx.fillStyle = M.noche ? '#1b161d' : '#225e88'; cx.fillRect(0, 0, w, h);
+  cx.imageSmoothingQuality = 'high';
+  const q = s * dpr;
+  const z = q > 1.150 ? 3 : q > .560 ? 2 : q > .280 ? 1 : 0;
+  pinta(0); if (z > 1) pinta(z - 1); if (z) pinta(z);
+  if (op.roads && s > .17) caminos();
+  marcas();
+  if (med) regla();
+  escala(); mini();
+}
+function caminos() {
+  cx.save(); cx.lineJoin = cx.lineCap = 'round';
+  const a = Math.min(3.600, .9 + s * 1.900);
+  for (const pas of [0, 1]) for (const r of RO) {
+    if (r.k == 's' && s < .33) continue;
+    const p = r.p;
+    if (r.x1 * s + ox < 0 || r.x0 * s + ox > w || r.y1 * s + oy < 0 || r.y0 * s + oy > h) continue;
+    cx.beginPath();
+    for (let i = 0; i < p.length; i += 2) cx.lineTo(p[i] * s + ox, p[i + 1] * s + oy);
+    if (r.k == 's') { if (!pas) continue; cx.setLineDash([a * 1.600, a * 2.300]); cx.strokeStyle = '#8f1d14'; cx.lineWidth = a * .8; }
+    else { cx.setLineDash([]); cx.strokeStyle = pas ? '#c23a26' : 'rgba(255,240,214,.75)'; cx.lineWidth = pas ? a : a + 2; }
+    cx.stroke();
+  }
+  cx.restore();
+}
+function simbolo(l, x, y, g) {
+  const c = T[l.t][2];
+  cx.lineWidth = 2; cx.strokeStyle = '#fff';
+  if (T[l.t][3][0] == 'c') {
+    const r = (l.t == 'c' ? [0, 7, 6.200, 5.500, 5][l.k] : [0, 5.500, 5, 4.500, 4][l.k]) * g;
+    cx.beginPath(); cx.arc(x, y, r + 1.200, 0, 7); cx.fillStyle = '#2a1512'; cx.fill();
+    cx.beginPath(); cx.arc(x, y, r, 0, 7); cx.fillStyle = c; cx.fill(); cx.lineWidth = 1.600; cx.stroke();
+    return r + 2;
+  }
+  cx.save(); cx.translate(x, y); cx.scale(.86 * g, .86 * g); cx.translate(-10, -10.500);
+  cx.lineJoin = 'round'; cx.lineWidth = 3.200; cx.stroke(P2[l.t]); cx.fillStyle = c; cx.fill(P2[l.t]); cx.restore();
+  return 9 * g;
+}
+function marcas() {
+  hits = [];
+  const cajas = UI.map($).filter(e => e.offsetWidth).map(e => { const r = e.getBoundingClientRect(); return [r.left - 4, r.top - 4, r.right + 4, r.bottom + 4]; }), choca = (a, b, c, d) => cajas.some(r => a < r[2] && c > r[0] && b < r[3] && d > r[1]);
+  const vis = [];
+  for (const l of LU) {
+    const es = sel && sel.id == l.id;
+    if (!es && (op.off.includes(l.t) || s < M.umb[l.k] * (l.t == 'C' ? 1.500 : 1))) continue;
+    const x = l.x * s + ox, y = l.y * s + oy;
+    if (l.e) { for (const e of l.e) { const x = e[0] * s + ox, y = e[1] * s + oy; if (x > -99 && x < w + 99 && y > -99 && y < h + 99) vis.push(Object.assign([l, x, y, es ? -.5 : l.k + 1.500], { a: e[2] })); } continue; }
+    if (x < -160 || x > w + 160 || y < -30 || y > h + 30) continue;
+    vis.push([l, x, y, es ? -1 : l.k + (l.t == 'g' || l.t == 'B' ? -.5 : PT.includes(l.t) ? 0 : .3)]);
+  }
+  for (const m of MY) { const x = m.x * s + ox, y = m.y * s + oy; if (x > -100 && x < w + 100 && y > -30 && y < h + 40) vis.push([m, x, y, -.9]); }
+  vis.sort((a, b) => a[3] - b[3]);
+  cx.textBaseline = 'middle'; cx.lineJoin = 'round';
+  const g = Math.min(1.300, .74 + s * .4), pinto = [];
+  for (const v of vis) {
+    const [l, x, y] = v;
+    if (l.mio) { cajas.push([x - 9, y - 24, x + 9, y]); v.r = 10; }
+    else if (PT.includes(l.t)) { v.r = 8 * g; cajas.push([x - 6 * g, y - 6 * g, x + 6 * g, y + 6 * g]); }
+  }
+  for (const v of vis) {
+    const [l, x, y] = v, es = sel && sel.id == l.id, f = l.mio ? '800 16px "Alegreya Sans",sans-serif' : fuente(l);
+    let t = nom(l); if ((l.t == 'g' || l.t == 'B') && l.k < 3) t = t.toUpperCase();
+    const a = ancho(f, t), al = parseInt(f.match(/(\d+)px/)[1]) * 1.060;
+    let c = null;
+    if (v.a != null) { // rótulo de calle, girado
+      const g = v.a * Math.PI / 180, cs = Math.abs(Math.cos(g)), sn = Math.abs(Math.sin(g)), n = Math.max(1, Math.ceil(a / 26)), cj = [];
+      let ok = true;
+      for (let i = 0; i <= n; i++) { const d = a * (i / n - .5), px = x + d * Math.cos(g), py = y + d * Math.sin(g), z = al * .5; cj.push([px - z, py - z, px + z, py + z]); if (!es && choca(px - z, py - z, px + z, py + z)) { ok = false; break; } }
+      if (ok && (op.names || es)) { cajas.push(...cj); for (const r of cj) hits.push([...r, l]); pinto.push([l, f, t, x, y, g, a, es]); }
+      continue;
+    }
+    if (v.r) {
+      hits.push([x - 13, y - (l.mio ? 26 : 13), x + 13, y + 13, l]);
+      if (op.names || es) {
+        const r = v.r + 3;
+        for (const o of [[x + r, y - al / 2], [x - r - a, y - al / 2], [x - a / 2, y + r - 2], [x - a / 2, y - r - al + 2]])
+          if (es && o[0] == x + r || !choca(o[0], o[1], o[0] + a, o[1] + al)) { c = o; break; }
+      }
+    } else if (op.names || es || l.t == 'g' || l.t == 'B') { const o = [x - a / 2, y - al / 2]; if (es || !choca(o[0] - 2, o[1], o[0] + a + 2, o[1] + al)) c = o; }
+    if (c) { cajas.push([c[0] - 3, c[1], c[0] + a + 3, c[1] + al]); hits.push([c[0] - 3, c[1] - 4, c[0] + a + 3, c[1] + al + 4, l]); pinto.push([l, f, t, c[0], c[1] + al / 2]); }
+    if (es) { v.es = 1; }
+  }
+  for (const v of vis) {
+    const [l, x, y] = v;
+    if (v.es && !l.mio && v.a == null) { cx.beginPath(); cx.arc(x, y, (v.r || 6) + 9, 0, 7); cx.lineWidth = 6; cx.strokeStyle = 'rgba(20,42,49,.55)'; cx.stroke(); cx.lineWidth = 3; cx.strokeStyle = '#ffd34d'; cx.stroke(); }
+    if (l.mio) { cx.save(); cx.translate(x, y - 1); cx.scale(1.400, 1.400); cx.beginPath(); cx.moveTo(0, 0); cx.bezierCurveTo(-3, -4, -6, -7, -6, -11); cx.arc(0, -11, 6, Math.PI, 0); cx.bezierCurveTo(6, -7, 3, -4, 0, 0); cx.fillStyle = v.es ? '#ffd34d' : '#e0118a'; cx.strokeStyle = '#fff'; cx.lineWidth = 1.300; cx.fill(); cx.stroke(); cx.beginPath(); cx.arc(0, -11, 2.200, 0, 7); cx.fillStyle = v.es ? '#142a31' : '#fff'; cx.fill(); cx.restore(); }
+    else if (v.r) simbolo(l, x, y, g);
+  }
+  for (const [l, f, t, x, y, g, a, es] of pinto) {
+    const e = M.noche ? NOC[l.t] || ['#f6f0ff', 'rgba(14,8,28,.92)'] : EST[l.t] || ['#1b1614', 'rgba(255,252,240,.92)'];
+    cx.font = f; cx.lineWidth = l.t == 'a' ? 3.500 : 4; cx.strokeStyle = e[1]; cx.fillStyle = e[0];
+    if (g != null) { cx.save(); cx.translate(x, y); cx.rotate(g); if (es) { cx.fillStyle = '#ffd34d'; cx.fillRect(-a / 2 - 5, -11, a + 10, 22); cx.fillStyle = e[0]; } else cx.strokeText(t, -a / 2, 0); cx.fillText(t, -a / 2, 0); cx.restore(); }
+    else { cx.strokeText(t, x, y); cx.fillText(t, x, y); }
+  }
+}
+function escala() {
+  let k = 1000; for (const c of [1000, 500, 200, 100, 50, 25, 10, 5, 2, 1, .5, .2, .1, .05]) { k = c; if (c / M.KM * s < 150) break; }
+  $('et').textContent = k < 1 ? `${num(k * 1000)} m · ${num(k * 1093.6)} yardas` : `${num(k)} km · ${k < 10 ? (k / 1.609).toLocaleString('es-ES', { maximumFractionDigits: 1 }) : num(k / 1.609)} millas`; $('eb').style.width = k / M.KM * s + 'px';
+}
+function mini() {
+  const c = $('mi'), x = c.getContext('2d'), o = ch.get(M.dir + '/0');
+  if (!o || !o.ok || !c.offsetWidth) return;
+  const e = Math.min(336 / W, 300 / H), cw = Math.round(W * e), ch2 = Math.round(H * e);
+  if (c.width != cw || c.height != ch2) { c.width = cw; c.height = ch2; c.style.width = cw / 2 + 'px'; }
+  x.drawImage(o.im, 0, 0, cw, ch2); x.lineWidth = 4; x.strokeStyle = '#c8281e';
+  const a = Math.max(2, -ox / s * e), b = Math.max(2, -oy / s * e);
+  x.strokeRect(a, b, Math.min(cw - 2, (w - ox) / s * e) - a, Math.min(ch2 - 2, (h - oy) / s * e) - b);
+}
+
+// ---- movimiento
+function lim() {
+  s = Math.min(SMAX, Math.max(smin(), s));
+  const m = 90, lw = W * s, lh = H * s;
+  ox = Math.min(w - Math.min(m, lw), Math.max(Math.min(m, lw) - lw, ox));
+  oy = Math.min(h - Math.min(m, lh), Math.max(Math.min(m, lh) - lh, oy));
+}
+function zoom(f, x, y) { para(); const n = Math.min(SMAX, Math.max(smin(), s * f)); ox = x - (x - ox) * n / s; oy = y - (y - oy) * n / s; s = n; lim(); pide(); }
+let ani = 0;
+const para = () => { cancelAnimationFrame(ani); ani = 0; };
+const movil = () => w <= 720;
+function hueco() { // zona libre de panel
+  const p = $('p').getBoundingClientRect();
+  return movil() ? [w / 2, Math.max(120, p.top) / 2] : [(p.right + w) / 2, h / 2];
+}
+function vuela(x, y, n) {
+  para();
+  const [hx, hy] = hueco(), s0 = s, cx0 = (hx - ox) / s, cy0 = (hy - oy) / s, t0 = performance.now();
+  const lej = Math.hypot(x - cx0, y - cy0) * s, D = matchMedia('(prefers-reduced-motion:reduce)').matches ? 0 : Math.min(1000, 350 + lej * .25);
+  const baja = Math.max(0, Math.min(1, Math.log(lej / 900) * .6 || 0));
+  const paso = t => {
+    let k = D ? Math.min(1, (t - t0) / D) : 1; k = Math.max(0, k); const e = k < .5 ? 4 * k ** 3 : 1 - (2 - 2 * k) ** 3 / 2;
+    s = Math.exp(Math.log(s0) + (Math.log(n) - Math.log(s0)) * e - Math.sin(Math.PI * e) * baja); s = Math.max(smin(), s);
+    ox = hx - (cx0 + (x - cx0) * e) * s; oy = hy - (cy0 + (y - cy0) * e) * s;
+    pide(); if (k < 1) ani = requestAnimationFrame(paso); else { lim(); pide(); }
+  };
+  ani = requestAnimationFrame(paso);
+}
+function todo() { const p = $('p').getBoundingClientRect(), a = movil() || $('p').classList.contains('c') ? 0 : p.right; const n = Math.max(smin(), Math.min((w - a) / W, (movil() ? p.top : h) / H)); vuela(W / 2, H / 2, n); }
+const dedos = new Map(); let mov = 0, pz = 0, vx = 0, vy = 0, tu = 0;
+cv.addEventListener('pointerdown', e => { para(); cv.setPointerCapture(e.pointerId); dedos.set(e.pointerId, [e.clientX, e.clientY]); if (dedos.size == 1) { mov = 0; vx = vy = 0; } pz = 0; });
+cv.addEventListener('pointermove', e => {
+  const d = dedos.get(e.pointerId);
+  if (!d) { const o = en(e.clientX, e.clientY); cv.className = med || poner ? 'x' : o ? 'p' : ''; return; }
+  const dx = e.clientX - d[0], dy = e.clientY - d[1];
+  if (dedos.size == 1) {
+    mov += Math.abs(dx) + Math.abs(dy);
+    if (mov > 6) { ox += dx; oy += dy; const t = e.timeStamp - tu || 16; vx = vx * .6 + dx / t * .4; vy = vy * .6 + dy / t * .4; cv.className = 'g'; lim(); pide(); }
+    d[0] = e.clientX; d[1] = e.clientY; tu = e.timeStamp;
+  } else {
+    mov = 99; d[0] = e.clientX; d[1] = e.clientY;
+    const [a, b] = [...dedos.values()], q = Math.hypot(a[0] - b[0], a[1] - b[1]), mx = (a[0] + b[0]) / 2, my = (a[1] + b[1]) / 2;
+    if (pz) { ox += mx - pz[1]; oy += my - pz[2]; zoom(q / pz[0], mx, my); }
+    pz = [q, mx, my];
+  }
+});
+const suelta = e => {
+  if (!dedos.delete(e.pointerId)) return;
+  pz = 0; cv.className = '';
+  if (dedos.size) { mov = 99; return; }
+  if (e.type == 'pointerup' && mov <= 6) return toca(e.clientX, e.clientY);
+  if (e.timeStamp - tu < 60 && Math.hypot(vx, vy) > .15 && mov < 1e9) {
+    let t0 = performance.now();
+    const f = t => { const d = t - t0; t0 = t; ox += vx * d; oy += vy * d; const r = Math.exp(-d / 190); vx *= r; vy *= r; lim(); pide(); if (Math.hypot(vx, vy) > .02) ani = requestAnimationFrame(f); };
+    ani = requestAnimationFrame(f);
+  }
+};
+cv.addEventListener('pointerup', suelta); cv.addEventListener('pointercancel', suelta);
+cv.addEventListener('wheel', e => { e.preventDefault(); zoom(Math.exp(-Math.max(-90, Math.min(90, e.deltaY * (e.deltaMode ? 30 : 1))) * (e.ctrlKey ? .012 : .0032)), e.clientX, e.clientY); }, { passive: false });
+cv.addEventListener('dblclick', e => { if (!med && !poner) zoom(1.800, e.clientX, e.clientY); });
+addEventListener('keydown', e => {
+  if (e.key == 'Escape') { if (med || poner) modo(); else if (sel) cierra(); return; }
+  if (/INPUT|TEXTAREA|SELECT/.test(e.target.tagName) || e.ctrlKey || e.metaKey || e.altKey) return;
+  const d = { ArrowLeft: [90, 0], ArrowRight: [-90, 0], ArrowUp: [0, 90], ArrowDown: [0, -90] }[e.key];
+  if (d && (e.target == cv || e.target == document.body)) { para(); ox += d[0]; oy += d[1]; lim(); pide(); e.preventDefault(); }
+  else if (e.key == '+' || e.key == '=') zoom(1.350, w / 2, h / 2);
+  else if (e.key == '-') zoom(1 / 1.350, w / 2, h / 2);
+  else if (e.key == '/') { e.preventDefault(); $('q').focus(); }
+});
+function en(x, y) { for (const r of hits) if (x >= r[0] && x <= r[2] && y >= r[1] && y <= r[3]) return r[4]; }
+function toca(x, y) {
+  const l = en(x, y), px = (x - ox) / s, py = (y - oy) / s;
+  if (px < 0 || py < 0 || px > W || py > H) return;
+  if (poner) { pend = { x: px, y: py }; modo(); formu(); return; }
+  if (med) { med.push(l ? { x: l.x, y: l.y, n: nom(l) } : { x: px, y: py }); aviso(); pide(); return; }
+  if (l) abre(l, false); else if (sel) cierra();
+}
+$('zi').onclick = () => zoom(1.600, ...hueco()); $('zo').onclick = () => zoom(1 / 1.600, ...hueco()); $('zt').onclick = todo;
+$('zm').onclick = () => modo(med ? 0 : 'med'); $('zp').onclick = () => modo(poner ? 0 : 'pin');
+$('mi').onpointerdown = e => { const r = e.target.getBoundingClientRect(); vuela((e.clientX - r.left) / r.width * W, (e.clientY - r.top) / r.height * H, s); };
+
+// ---- medir y marcar
+function modo(m, ini) {
+  med = m == 'med' ? (ini ? [ini] : []) : null; poner = m == 'pin';
+  $('zm').setAttribute('aria-pressed', !!med); $('zp').setAttribute('aria-pressed', poner);
+  aviso(); pide();
+}
+const dist = p => p.reduce((a, b, i) => i ? a + Math.hypot(b.x - p[i - 1].x, b.y - p[i - 1].y) : 0, 0);
+const met = u => u * M.KM < 1 ? `${num(u * M.KM * 1000)} m` : u * M.KM < 20 ? `${(u * M.KM).toLocaleString('es-ES', { maximumFractionDigits: 1 })} km` : `${num(u * M.KM)} km`;
+const ratos = m => m < 1 ? 'menos de 1 min' : m < 90 ? `${num(m)} min` : `${(m / 60).toLocaleString('es-ES', { maximumFractionDigits: 1 })} h`;
+const dias = d => d < .95 ? 'menos de 1 día' : `${num(Math.max(1, d))} día${Math.round(d) > 1 ? 's' : ''}`;
+function aviso() {
+  const v = $('v'); v.hidden = !med && !poner;
+  if (poner) v.innerHTML = '<p>Toca el punto del mapa donde quieres tu marcador.</p><button class="bt" data-a="fin" style="margin-top:8px">Cancelar</button>';
+  if (!med) return;
+  const u = dist(med), mi = u * M.KM / 1.609, ci = MA != 'faerun', a = med[0], b = med[med.length - 1];
+  v.innerHTML = med.length < 2 ? `<p>${a ? `Desde <b>${esc(a.n || 'el punto marcado')}</b>. Toca el siguiente punto del recorrido.` : 'Toca el punto de salida. Vale cualquier lugar o cualquier sitio del mapa.'}</p>` :
+    `<p>${a.n && b.n ? `De <b>${esc(a.n)}</b> a <b>${esc(b.n)}</b>` : 'Recorrido'}</p><dl><div><dt>Distancia</dt><dd>${met(u)}</dd></div>${ci ? `<div><dt>A pie</dt><dd>${ratos(u * M.KM / 4.8 * 60)}</dd></div><div><dt>Corriendo</dt><dd>${ratos(u * M.KM / 9.6 * 60)}</dd></div>` : `<div><dt>En millas</dt><dd>${num(mi)}</dd></div><div><dt>A pie o a caballo</dt><dd>${dias(mi / 24)}</dd></div><div><dt>En velero</dt><dd>${dias(mi / 48)}</dd></div>`}</dl><p class="nt" style="padding:0 0 8px">${ci ? 'En línea recta entre puntos. Marca varias esquinas para seguir las calles. La escala de la ciudad es aproximada.' : 'En línea recta entre puntos. Ritmos del juego: 24 millas al día por tierra y 48 por mar.'}</p>`;
+  v.innerHTML += `<div class="ac" style="margin:8px 0 0">${med.length ? '<button data-a="quita">Quitar último</button>' : ''}<button data-a="fin">Terminar</button></div>`;
+}
+$('v').onclick = e => { const a = e.target.dataset.a; if (a == 'fin') modo(); if (a == 'quita') { med.pop(); aviso(); pide(); } };
+function regla() {
+  if (!med.length) return;
+  cx.beginPath(); for (const p of med) cx.lineTo(p.x * s + ox, p.y * s + oy);
+  cx.lineJoin = 'round'; cx.strokeStyle = '#fff'; cx.lineWidth = 7; cx.stroke(); cx.strokeStyle = '#b3261e'; cx.lineWidth = 3.500; cx.stroke();
+  for (const p of med) { cx.beginPath(); cx.arc(p.x * s + ox, p.y * s + oy, 6, 0, 7); cx.fillStyle = '#fff'; cx.fill(); cx.strokeStyle = '#b3261e'; cx.lineWidth = 3; cx.stroke(); }
+}
+
+// ---- panel
+const B = $('b'), Q = $('q');
+let res = [], cur = 0;
+const fila = (l, ex) => `<button class="li" data-id="${esc(l.id)}">${l.mio ? pin : ico(l.t)}<span><b>${esc(nom(l))}</b><small>${ex || esc(l.mio ? 'Marcador tuyo' : enM(l) != MA ? 'En ' + MAPAS[enM(l)].n + ' · ' + T[l.t][0] : [T[l.t][0], l.r].join(' · '))}</small></span></button>`;
+function inicio() {
+  const re = {}; for (const l of LU) (re[l.r] ??= []).push(l);
+  const n = {}; for (const l of LU) n[l.t] = (n[l.t] || 0) + 1;
+  const ci = MA == 'faerun' ? `<div class="sec" style="display:grid;gap:8px">${Object.keys(MAPAS).filter(k => k != 'faerun').map(k => `<button class="bt" data-a="ent" data-m="${k}" style="background:var(--sea);color:#fff">Entrar en ${esc(MAPAS[k].n)}</button>`).join('')}</div>` : '';
+  B.innerHTML = ci + `<details ${MA == 'faerun' ? 'open' : ''} id="dt"><summary><span>Qué se ve en el mapa</span></summary><div class="ti">${ORD.filter(t => n[t]).map(t => `<label title="${T[t][1]}"><input type="checkbox" id="t-${t}" data-t="${t}" ${op.off.includes(t) ? '' : 'checked'}>${ico(t)}<span style="line-height:1.15">${T[t][1]}</span></label>`).join('')}</div>
+  <div class="row"><label ${RO.length ? '' : 'hidden'}><input type="checkbox" id="o-r" data-o="roads" ${op.roads ? 'checked' : ''}>Caminos y sendas</label><label><input type="checkbox" id="o-n" data-o="names" ${op.names ? 'checked' : ''}>Rótulos</label><label><input type="checkbox" id="o-o" data-o="orig" ${op.orig ? 'checked' : ''}>Mostrar los nombres originales en inglés</label></div></details>
+  <details id="dm" ${MY.length ? 'open' : ''}><summary><span>Tus marcadores</span><i>${MY.length}</i></summary>${MY.map(m => fila(m)).join('')}<div class="sec"><button class="bt" id="nm">Añadir un marcador</button></div></details>
+  <details open><summary><span>${MA == 'faerun' ? 'Explorar por región' : 'Explorar por barrio'}</span><i>${LU.length} lugares</i></summary>${Object.keys(re).sort((a, b) => a.localeCompare(b, 'es')).map(r => `<details><summary style="padding-left:24px;font-weight:500"><span>${esc(r)}</span><i>${re[r].length}</i></summary><div data-r="${esc(r)}"></div></details>`).join('')}</details>
+  <p class="nt">Atlas de Faerûn es contenido de aficionado no oficial, permitido por la Fan Content Policy. No está aprobado ni respaldado por Wizards. Parte del material utilizado es propiedad de Wizards of the Coast. © Wizards of the Coast LLC. El mapa y los textos se han hecho para este atlas; las posiciones son aproximadas.</p>`;
+  B.querySelectorAll('[data-r]').forEach(d => d.parentNode.addEventListener('toggle', () => { if (!d.firstChild) d.innerHTML = re[d.dataset.r].sort((a, b) => a.k - b.k || a.n.localeCompare(b.n, 'es')).map(l => fila(l, T[l.t][0])).join(''); }));
+}
+B.addEventListener('change', e => {
+  const { t, o } = e.target.dataset;
+  if (t) op.off = e.target.checked ? op.off.filter(x => x != t) : [...op.off, t]; else if (o) op[o] = e.target.checked; else return;
+  guarda('faerun-op', op); pide();
+});
+const KN = 6;
+function ficha(l) {
+  const ce = LU.filter(m => m.id != l.id && PT.includes(m.t)).map(m => [m, Math.hypot(m.x - l.x, m.y - l.y) * M.KM]).sort((a, b) => a[1] - b[1]).slice(0, KN);
+  B.innerHTML = `<button class="back" data-a="ini">‹ Todos los lugares</button><article class="f"><div class="k">${l.mio ? pin + 'Marcador tuyo' : ico(l.t) + esc(T[l.t][0] + ' · ' + l.r)}</div><h2 id="ft" tabindex="-1">${esc(l.n)}</h2>${l.o && l.o != l.n ? `<p class="o">Original: ${esc(l.o)}</p>` : ''}<p class="d" ${l.mio ? 'style="white-space:pre-wrap"' : ''}>${esc(l.d || 'Sin notas.')}</p>${l.s ? `<details class="sp"><summary><span>Más adelante en la historia (puede destripar novelas)</span></summary><p class="d">${esc(l.s)}</p></details>` : ''}
+  <div class="ac">${MAPAS[l.id] && MA == 'faerun' ? `<button class="pr" data-a="ent" data-m="${l.id}" style="flex:1 0 100%">Entrar en la ciudad</button>` : ''}<button class="${MAPAS[l.id] ? '' : 'pr'}" data-a="ir">Ver de cerca</button><button data-a="med">Medir desde aquí</button>${l.mio ? '<button data-a="ed">Editar</button><button data-a="bo">Borrar</button>' : '<button data-a="en">Copiar enlace</button>'}</div></article>
+  <h3>Lugares más cercanos</h3>${ce.map(([m, d]) => fila(m, `${T[m.t][0]} · a ${met(d / M.KM)}`)).join('')}`;
+  B.scrollTop = 0;
+}
+function abre(l, ir = true, foco) {
+  if (enM(l) != MA) { cambia(enM(l), 0); ir = true; }
+  sel = l; Q.value = ''; qx(); res = [];
+  $('p').classList.remove('c'); bi(); ficha(l);
+  if (foco) $('ft').focus({ preventScroll: true });
+  try { history.replaceState(null, '', !l.mio ? '#' + l.id : MA == 'faerun' ? location.pathname + location.search : '#plano-' + MA); } catch {}
+  const x = l.x * s + ox, y = l.y * s + oy, p = $('p').getBoundingClientRect(), tapa = movil() ? y > p.top - 40 || y < 60 || x < 30 || x > w - 80 : x < p.right + 20;
+  if (ir) vuela(l.x, l.y, Math.max(s, [0, .5, .7, 1, 1.200][l.k || 3] * (PT.includes(l.t) || l.mio ? 1 : .8) * (l.t == 'B' ? .75 : 1)));
+  else if (tapa) vuela(l.x, l.y, s);
+  pide();
+}
+function cierra() { sel = null; try { history.replaceState(null, '', MA == 'faerun' ? location.pathname + location.search : '#plano-' + MA); } catch {} inicio(); pide(); }
+const qx = () => { $('qx').hidden = !Q.value; Q.setAttribute('aria-expanded', !!Q.value); };
+function busca() {
+  qx(); const t = nor(Q.value.trim()); cur = 0;
+  if (!t) { res = []; return sel ? ficha(sel) : inicio(); }
+  const pa = t.split(/\s+/);
+  const otros = Object.keys(DA).filter(k => k != MA).flatMap(k => DA[k].lu);
+  res = [...MT, ...LU, ...otros].map(l => {
+    const a = l._n ??= nor(l.n), b = l._o ??= nor(l.o || ''), c = l._r ??= nor(l.r || ''), d = l._d ??= nor(l.d || '');
+    let p = a == t || b == t ? 100 : a.startsWith(t) || b.startsWith(t) ? 80 : (' ' + a + ' ' + b).includes(' ' + t) ? 65 : a.includes(t) || b.includes(t) ? 50 : pa.every(q => (a + ' ' + b).includes(q)) ? 45 : c.includes(t) ? 25 : pa.every(q => d.includes(q)) ? 15 : 0;
+    return p && [l, p + (4 - (l.k || 1)) * 2 - (enM(l) != MA ? 9 : 0) - (l.t == 'C' ? 6 : 0)];
+  }).filter(Boolean).sort((a, b) => b[1] - a[1] || a[0].n.localeCompare(b[0].n, 'es')).slice(0, 60);
+  $('p').classList.remove('c'); bi();
+  B.innerHTML = res.length ? res.map(([l, p]) => fila(l, p < 24 ? 'Mencionado en su ficha · ' + esc(T[l.t]?.[0] || '') : enM(l) != MA ? '' : l.o && l.o != l.n ? esc(`${op.orig ? l.n : l.o} · ${l.r}`) : '')).join('') : `<p class="sec">No hay ningún lugar llamado «${esc(Q.value)}». Prueba con el nombre en inglés o con menos letras.</p>`;
+  B.scrollTop = 0; marca();
+}
+const marca = () => B.querySelectorAll('.li').forEach((e, i) => { e.classList.toggle('on', i == cur); if (i == cur) e.scrollIntoView({ block: 'nearest' }); });
+Q.oninput = busca;
+Q.onkeydown = e => {
+  if (!res.length) return;
+  if (e.key == 'ArrowDown' || e.key == 'ArrowUp') { cur = (cur + (e.key == 'ArrowDown' ? 1 : -1) + res.length) % res.length; marca(); e.preventDefault(); }
+  if (e.key == 'Enter') { const l = res[cur][0]; Q.blur(); abre(l, true, true); }
+};
+$('qx').onclick = () => { Q.value = ''; busca(); Q.focus(); };
+const bi = () => { const c = $('p').classList.contains('c'); $('bi').textContent = c ? 'Mostrar' : 'Ocultar'; $('bi').setAttribute('aria-expanded', !c); };
+$('bi').onclick = () => { $('p').classList.toggle('c'); bi(); };
+let tav; const di = t => { const a = $('av'); a.textContent = t; a.hidden = false; clearTimeout(tav); tav = setTimeout(() => a.hidden = true, 2600); };
+B.addEventListener('click', e => {
+  const li = e.target.closest('.li'), a = e.target.closest('[data-a]')?.dataset.a;
+  if (li) { const l = by[li.dataset.id] || MT.find(m => m.id == li.dataset.id); if (l) abre(l, true, true); }
+  else if (e.target.id == 'nm') modo('pin');
+  else if (a == 'ent') entra(e.target.closest('[data-m]').dataset.m);
+  else if (a == 'ini') { pend = null; cierra(); }
+  else if (a == 'ir') vuela(sel.x, sel.y, 1.900);
+  else if (a == 'med') modo('med', { x: sel.x, y: sel.y, n: nom(sel) });
+  else if (a == 'en') { const u = location.href.split('#')[0] + '#' + sel.id; (navigator.clipboard?.writeText(u) || Promise.reject()).then(() => di('Enlace copiado'), () => di('El enlace es: ' + '#' + sel.id)); }
+  else if (a == 'ed') { pend = sel; formu(); }
+  else if (a == 'bo') { const b = e.target; if (b.dataset.s) { quita(sel); cierra(); di('Marcador borrado'); } else { b.dataset.s = 1; b.textContent = '¿Borrar de verdad?'; } }
+});
+
+// ---- marcadores propios: en la cuenta si se puede, si no en este navegador
+let col = null;
+const lim2 = m => ({ x: Math.round(m.x * 10) / 10, y: Math.round(m.y * 10) / 10, n: m.n, d: m.d || '', ...(m.m && m.m != 'faerun' ? { m: m.m } : {}) });
+const pon = a => { MT = a.map(m => ({ ...m, mio: true, t: '', k: 3 })); MY = MT.filter(m => enM(m) == MA); if (!sel && !Q.value && !pend) inicio(); pide(); };
+function salva(m) {
+  const i = MT.findIndex(x => x.id == m.id); const c = { id: m.id, ...lim2(m) };
+  pon(i < 0 ? [...MT, c] : MT.map(x => x.id == m.id ? c : x));
+  if (col) col.doc(m.id).set(lim2(m)).catch(() => di('No se ha podido guardar en tu cuenta')); else guarda('faerun-mis', MT.map(m => ({ id: m.id, ...lim2(m) })));
+}
+function quita(m) { pon(MT.filter(x => x.id != m.id)); if (col) col.doc(m.id).delete().catch(() => di('No se ha podido borrar')); else guarda('faerun-mis', MT.map(m => ({ id: m.id, ...lim2(m) }))); }
+function formu() {
+  $('p').classList.remove('c'); bi();
+  B.innerHTML = `<button class="back" data-a="ini">‹ Cancelar</button><form class="fm" id="fm"><label for="fn"><b>Nombre</b></label><input id="fn" maxlength="80" required placeholder="Campamento de Drizzt" value="${esc(pend.n || '')}"><label for="fd"><b>Notas</b></label><textarea id="fd" maxlength="2000" placeholder="Libro, capítulo, lo que quieras recordar">${esc(pend.d || '')}</textarea><button class="bt" style="background:var(--sea);color:#fff">Guardar marcador</button></form>`;
+  $('fn').focus();
+  $('fm').onsubmit = e => { e.preventDefault(); const m = { id: pend.id || 'm' + Date.now().toString(36), x: pend.x, y: pend.y, n: $('fn').value.trim(), d: $('fd').value.trim(), m: pend.m || MA }; if (!m.n) return; pend = null; salva(m); abre(MY.find(x => x.id == m.id), false); di('Marcador guardado'); };
+}
+(async () => {
+  try {
+    if (!self.claude?.use) return;
+    const [db, us] = await Promise.all([claude.use('db'), claude.use('user')]); if (!db || !us) return;
+    const id = await us.id(); if (!id) return;
+    const c = db.collection('data/users/' + id);
+    let una = true;
+    c.onSnapshot(sn => {
+      if (una && sn.metadata?.fromCache) return;
+      if (una) { una = false; const loc = MT.map(m => ({ id: m.id, ...lim2(m) })), hay = new Set(sn.docs.map(d => d.id)); col = c; guarda('faerun-mis', []); for (const m of loc) if (!hay.has(m.id)) c.doc(m.id).set(lim2(m)).catch(() => {}); if (loc.some(m => !hay.has(m.id))) return; }
+      pon(sn.docs.map(d => ({ id: d.id, ...d.data() })).filter(m => isFinite(m.x) && isFinite(m.y) && m.n));
+    }, () => {});
+  } catch {}
+})();
+
+// ---- entrar y salir de ciudades
+function encuadra() {
+  const p = $('p').getBoundingClientRect(), a = movil() ? 0 : p.right;
+  if (MA == 'faerun') { s = movil() ? .34 : Math.max(smin(), h / H * 1.080, .24); ox = (a + w) / 2 - (movil() ? 2650 : 3500) * s; oy = (movil() ? h * .24 : h / 2) - 1900 * s; }
+  else { const u = movil() ? p.top : h; s = Math.max(smin(), Math.min((w - a) / W * .96, u / H * 1.900)); if (W > H) s = Math.max(smin(), Math.min((w - a) / W * 1.060, u / H * 1.060)) * (movil() ? 1.500 : 1); ox = (a + w) / 2 - W / 2 * s; oy = u / 2 - H * (W > H ? .5 : .52) * s; }
+  lim();
+}
+const antes = {};
+function cambia(m, cam = 1) {
+  if (m == MA || !DA[m]) return;
+  para(); antes[MA] = [s, ox, oy, w, h]; if (med || poner) modo();
+  MA = m; M = MAPAS[m]; W = M.W; H = M.H; LU = DA[m].lu; RO = DA[m].ro; sel = null; pend = null;
+  MY = MT.filter(x => enM(x) == MA);
+  $('ti').textContent = m == 'faerun' ? 'Atlas de Faerûn' : M.n; $('vu').hidden = m == 'faerun';
+  const b = antes[m]; if (b && b[3] == w && b[4] == h) [s, ox, oy] = b; else encuadra();
+  Q.placeholder = m == 'faerun' ? 'Busca un lugar' : 'Busca en la ciudad';
+  if (cam) { Q.value = ''; qx(); cierra(); B.scrollTop = 0; }
+  pide();
+}
+function entra(m) { if (!DA[m]) return di('El plano todavía se está cargando'); cambia(m); if (movil()) { $('p').classList.add('c'); bi(); encuadra(); pide(); } }
+$('vu').onclick = () => { const c = by[MA]; cambia('faerun'); if (c) abre(c, false); };
+
+// ---- arranque
+function mide() {
+  const nw = innerWidth, nh = innerHeight, c = w ? [(w / 2 - ox) / s, (h / 2 - oy) / s] : null;
+  w = nw; h = nh; dpr = Math.min(2.500, devicePixelRatio || 1);
+  cv.width = Math.round(w * dpr); cv.height = Math.round(h * dpr);
+  if (c) { ox = w / 2 - c[0] * s; oy = h / 2 - c[1] * s; } else encuadra();
+  lim(); pide();
+}
+addEventListener('resize', mide);
+const hash = () => { const k = decodeURIComponent(location.hash.slice(1)), l = by[k]; if (l && l != sel) abre(l); else if (k.startsWith('plano-') && DA[k.slice(6)] && MA != k.slice(6)) cambia(k.slice(6)); };
+addEventListener('hashchange', hash);
+if (innerWidth <= 720) $('p').classList.add('c'), bi();
+mide(); MY = []; pon(lee('faerun-mis', []));
+document.fonts?.ready.then(() => { an.clear(); pide(); });
+Promise.all(['800 18px "Alegreya"', 'italic 700 18px "Alegreya"', '700 16px "Alegreya Sans"', '800 16px "Alegreya Sans"'].map(f => document.fonts?.load(f, 'ñá'))).then(() => { an.clear(); pide(); }, () => {});
+const trae = f => f ? fetch(f).then(r => { if (!r.ok) throw r.status; return r.json(); }) : Promise.resolve([]);
+trae('mapas.json').then(c => Promise.all(Object.values(Object.assign(MAPAS, c)).map(m => Promise.all([trae(m.lug), trae(m.cam)])))).then(R => {
+  Object.keys(MAPAS).forEach((k, i) => {
+    const [lu, ro] = R[i];
+    for (const l of lu) { l.m = k; if (k != 'faerun' && l.t == 'g') l.t = 'B'; by[l.id] = l; }
+    for (const r of ro) { const X = r.p.filter((_, i) => !(i % 2)), Y = r.p.filter((_, i) => i % 2); r.x0 = Math.min(...X); r.x1 = Math.max(...X); r.y0 = Math.min(...Y); r.y1 = Math.max(...Y); }
+    DA[k] = { lu, ro };
+  });
+  LU = DA[MA].lu; RO = DA[MA].ro;
+  if (Q.value) busca(); else inicio();
+  hash(); pide();
+}).catch(() => { $('car').textContent = 'No se han podido cargar los lugares. Recarga la página para intentarlo otra vez.'; });
+const hot = self.claude?.hot;
+hot?.snapshot?.(() => ({ m: MA, s, x: (w / 2 - ox) / s, y: (h / 2 - oy) / s }));
+hot?.ready?.(d => { if (d?.s && (d.m || 'faerun') == MA) { s = d.s; ox = w / 2 - d.x * s; oy = h / 2 - d.y * s; lim(); pide(); } });
+}
+</script>
+</body>
+</html>
