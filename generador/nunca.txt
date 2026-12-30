@@ -1,0 +1,36 @@
+1900 1700|g|1|El Corazón de la Ciudad|City Core|El centro|Zona de los templos mayores, las oficinas de gobierno y las mejores tiendas. Une todos los demás barrios.##Tras la erupción de 1451 CV, sobre sus ruinas se levantó el Enclave del Protector.
+1560 850|g|1|Barrio de Lagonegro|Blacklake District|Barrio de Lagonegro|Noroeste de la ciudad, con las casas de la nobleza alrededor de un pequeño lago de aguas oscuras.##Con los años el lago se limpió y el barrio pasó a llamarse Lagoazul.
+2560 900|g|1|Barrio del Río|River District|Barrio del Río|Nordeste de la ciudad, lleno de torres, comerciantes prósperos y magos. Muchos lo llaman Barrio de las Torres.
+1330 1720|g|1|Barrio de la Península|Peninsula District|La Península|Sudoeste de la ciudad, con cuarteles, casas sencillas y la prisión.
+2300 1800|g|2|Barrio de los Arcanistas|Arcanist Quarter|Nido del Mendigo|Estudiantes de magia, libreros y olor a azufre.##Desapareció en 1451 CV, cuando la erupción abrió la Sima.
+2700 1690|g|1|Nido del Mendigo|Beggar's Nest|Nido del Mendigo|Sudeste de la ciudad y su barrio más pobre.##Aquí se abrió la Sima en 1451 CV, una grieta de la que salieron monstruos durante décadas.
+1060 1560|g|2|Los Muelles|Docks District|Los Muelles|Puerto resguardado por el que Nuncainvierno vende lámparas, joyas y relojes de agua a media costa.
+1520 1290|f|1|Castillo Nunca|Castle Never|El centro|Fortaleza de los señores de la ciudad, sobre una roca redonda en la desembocadura del río. De ella salen los tres puentes. En la época de tus novelas gobierna lord Nasher Alagondar.##Quedó en ruinas tras la erupción de 1451 CV. Dagult Neverember empezó a reconstruirlo.
+1520 1132|l|1|Puente del Guiverno Alado|Winged Wyvern Bridge|Los puentes|Une el castillo con el Barrio de Lagonegro. Las alas de piedra del guiverno forman las barandillas.##Fue el único de los tres que resistió en 1451 CV.
+1430 1440|l|1|Puente del Dragón Dormido|Sleeping Dragon Bridge|Los puentes|Uno de los tres puentes tallados que son el emblema de la ciudad. El dragón apoya la cabeza en la orilla sur.
+1655 1410|l|1|Puente del Delfín|Dolphin Bridge|Los puentes|Lleva del castillo a la Casa del Conocimiento. Bajo su arco, el río baja en pequeñas cascadas.
+1480 1640|T|1|Sala de la Justicia|Hall of Justice|El centro|Templo de Tyr, dios de la justicia, y despacho público de los señores de la ciudad.
+1800 1530|T|1|Casa del Conocimiento|House of Knowledge|El centro|Templo de Oghma, altísimo y cubierto de ventanas, con una gran biblioteca.##Sufrió graves daños en la erupción de 1451 CV.
+1240 1530|P|1|La Máscara de Piedra Lunar|The Moonstone Mask|Los Muelles|La posada y casa de fiestas más famosa de la ciudad. Todo su personal lleva máscara.##Tras la Plaga de los Conjuros quedó sobre un pedazo de tierra flotante, atado con cuerdas al puerto.|gran azul
+2000 1590|S|2|El Caballero Reluciente|Shining Knight Arms and Armour|El centro|Armas y armaduras para quien puede pagarlas.|gran gris
+2110 1500|S|3|Mapas y Leyendas de Maskado|Maskado's Maps and Legends|El centro|Mapas, cartas de navegación y alguna historia de regalo.|gran verde
+2400 1010|t|1|Torre de las Capas|Cloaktower|Barrio del Río|Sede de las Capas de Muchas Estrellas, la cofradía de magos que protege la ciudad.
+2690 1050|P|2|La Torre Caída|The Fallen Tower|Barrio del Río|Taberna montada en la torre de un mago que se vino abajo. De vez en cuando se repite la caída, en versión fantasmal.|torre rojo
+1190 1060|P|2|La Madera a la Deriva|Driftwood Tavern|Los Muelles|Taberna del norte del puerto, decorada con lo que devuelve el mar.|gran cobre
+1700 780|P|3|El Laúd Mudo|The Mute Lute|Barrio de Lagonegro|Local de música tranquilo para gente con dinero.|gran rosa
+1840 960|E|3|Academia Luz de Estrellas|Starshine Academy|Barrio de Lagonegro|Escuela para hijos de buena familia.|villa azul
+1470 660|E|3|Mansión Vellgard|Vellgard Manor|Barrio de Lagonegro|Una de las casas nobles del barrio.|villa rojo
+1950 830|S|4|Prestamista Muchasmonedas|Manycoins Moneylending|Barrio de Lagonegro|El nombre es más generoso que los intereses.|gran oro
+1330 900|a|2|El Lago Negro|Blacklake|Barrio de Lagonegro|Lago pequeño y oscuro que da nombre al barrio.
+2480 1590|E|2|Academia de Nuncainvierno|Neverwinter Academy|Nido del Mendigo|Escuela de aventureros. Es el punto de partida del videojuego Neverwinter Nights.
+2860 1560|P|3|La Serpiente Reluciente|The Shining Serpent Inn|Nido del Mendigo|Posada conocida mucho más allá de las murallas, a pesar del barrio.|gran verde
+1410 1790|E|3|La Prisión|Neverwinter prison|La Península|Cárcel de la ciudad, con fama de no tener fugas.
+2960 1130|r|2|Cementerio de Nuncamuerte|Neverdeath|Barrio del Río|Cementerio de nobles y de pobres, cada cual en su lado.
+1195 838|D|2|Puerta del Noroeste|Northwest Gate|Las murallas|Salida hacia Puerto Llast y Luskan por el Camino Alto.
+2905 885|D|2|Puerta del Nordeste|Northeast Gate|Las murallas|Mira al Bosque de Nuncainvierno.
+1195 1745|D|1|Puerta del Sudoeste|Southwest Gate|Las murallas|El Camino Alto sigue desde aquí hacia Aguas Profundas.
+2905 1700|D|2|Puerta del Sudeste|Southeast Gate|Las murallas|Lleva al Bastión de Helm y a las granjas del interior.
+2550 1290|a|1|Río Nuncainvierno|Neverwinter River|Alrededores|Sus aguas bajan calientes desde el monte Hotenow y no se hielan nunca. Por eso hay flores en la ciudad en pleno invierno.
+3330 1500|m|2|La Subida|Upland Rise|Alrededores|Colinas al este de la ciudad, justo antes del bosque.
+3580 700|b|1|Bosque de Nuncainvierno|Neverwinter Wood|Alrededores|Bosque antiguo y templado que casi nadie cruza por gusto.
+420 1300|a|1|Mar de las Espadas|Sea of Swords|Alrededores|Costa de niebla y piratas entre Aguas Profundas y Luskan.
