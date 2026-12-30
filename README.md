@@ -3,7 +3,7 @@
 Mapa interactivo en español de Faerûn, el continente de los Reinos Olvidados, con planos de sus ciudades.
 
 - 617 lugares del continente, cada uno con su ficha
-- Planos de Aguas Profundas (122 lugares), Menzoberranzan (41), Carradoon (19), la Biblioteca Edificante (16) y Mithril Hall (24)
+- Planos de Aguas Profundas (122 lugares), Menzoberranzan (41), Carradoon (19), la Biblioteca Edificante (16), Mithril Hall (24), la región de Diez Ciudades (23) y Bryn Shander (26)
 - Buscador en español e inglés, filtros, medición de distancias y marcadores propios
 - Hechos de novelas posteriores ocultos en un desplegable
 
@@ -27,7 +27,7 @@ Los marcadores propios se guardan en el navegador de cada dispositivo.
 | `docs/mapas.json` | Lista de ciudades disponibles |
 | `docs/lugares.json` y `docs/caminos.json` | Datos del continente |
 | `docs/<ciudad>.json` | Fichas de cada ciudad |
-| `docs/m`, `docs/c`, `docs/mz`, `docs/ca`, `docs/be`, `docs/mh` | Imágenes del continente, Aguas Profundas, Menzoberranzan, Carradoon, la Biblioteca Edificante y Mithril Hall |
+| `docs/m`, `docs/c`, `docs/mz`, `docs/ca`, `docs/be`, `docs/mh`, `docs/dc`, `docs/bs` | Imágenes del continente, Aguas Profundas, Menzoberranzan, Carradoon, la Biblioteca Edificante, Mithril Hall, Diez Ciudades y Bryn Shander |
 | `generador/` | Programas y textos con los que se dibuja todo |
 
 ## Generar los mapas
@@ -40,6 +40,8 @@ Se ejecuta desde `generador/`, después de `pip install -r requirements.txt`:
 - Carradoon: `python3 c_carradoon.py`
 - Biblioteca Edificante: `python3 c_biblioteca.py`
 - Mithril Hall: `python3 c_mithril.py`
+- Diez Ciudades: `python3 c_diez.py`
+- Bryn Shander: `python3 c_bryn.py`
 
 Si solo cambian las fichas, basta con `python3 build.py`, `python3 ciudad.py datos` o `python3 c_menzo.py datos`.
 

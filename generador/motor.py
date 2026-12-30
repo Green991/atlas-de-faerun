@@ -227,8 +227,8 @@ def circ(x, y, r):
 
 
 
-def suelo_superficie(F, hierba='#a9c06c'):
-    """terreno al aire libre. Campos posibles en F: land, ur, st, plaza, mt (monte), bo (bosque), ro (camino), fa (cultivos), park, gra, gp, lodo, cl, cl2 (acantilados)"""
+def suelo_superficie(F, hierba='#a9c06c', nieve=0., matas=True):
+    """terreno al aire libre. nieve = 0..1; matas = arbustos sueltos; col = colina. Campos posibles en F: land, ur, st, plaza, mt (monte), bo (bosque), ro (camino), fa (cultivos), park, gra, gp, lodo, cl, cl2 (acantilados)"""
     nada = {'cl': 1e3, 'cl2': 1e3, 'land': 1e3}
     def f(X, Y, g0):
         g = lambda k: g0(k) if k in F else np.full(X.shape, nada.get(k, -1e3), np.float32)
@@ -252,10 +252,11 @@ def suelo_superficie(F, hierba='#a9c06c'):
         cl = np.minimum(np.abs(c1), np.abs(c2))
         cos = ss(16, 3, land) * (1 - urb) * ss(0, 2, land)
         Z = (lo * 1.2 + mid * 1.1 + fine * .16) * (1 - urb * .92) + mt * (6 + 26 * r + core * (70 + 74 * r)) * (1 - urb)
+        Z += 34 * ss(-70, 8, g('col') + e * 2) * (1 - urb * .0)
         Z += 26 * (1 - ss(3, -20, c1) * baja) + 22 * (1 - ss(3, -18, c2)) + esc * (r3 * 1.6 + r2 * 2)
         fa = ss(-1, 2, g('fa')); ang = np.floor((X + Y * .2) / 210) * 1.3
         Z += fa * np.sin((X * np.cos(ang) + Y * np.sin(ang)) * .75) * .5
-        bos = ss(1.25, 1.6, samp(N['mid'], X * 1.3 + 400, Y * 1.3) * .8 + lo * .3) * (1 - urb) * (land > 10) * (1 - ss(-12, 0, g('ro'))) * (1 - fa) * (cl > 24) * (1 - ss(.35, .6, mt))
+        bos = ss(1.25, 1.6, samp(N['mid'], X * 1.3 + 400, Y * 1.3) * .8 + lo * .3) * (1 - urb) * (land > 10) * (1 - ss(-12, 0, g('ro'))) * (1 - fa) * (cl > 24) * (1 - ss(.35, .6, mt)) * matas
         bos = np.maximum(bos, ss(0, 4, g('bo') + e * 1.5) * (1 - urb) * (land > 6) * (1 - ss(-10, -2, g('ro'))))
         gr = ss(-2, 2, g('gra')); pk = ss(-1, 1, g('park')); gp = ss(-1.5, .5, g('gp')) * gr
         bos = np.maximum(bos, np.maximum(gr * (samp(N['r2'], X * 1.2, Y * 1.2) > 1.0), pk * (r2 > .15)) * (1 - gp))
@@ -273,6 +274,7 @@ def suelo_superficie(F, hierba='#a9c06c'):
         rock = mix(np.broadcast_to(hexc('#998d70'), c.shape).copy(), '#7a736a', ss(.5, 1.5, r))
         c = c + (rock - c) * np.clip(ss(.22, .5, mt * (.45 + r * .4)) * .95 + esc * .85 + cos * .22, 0, 1)[..., None]
         c = mix(c, '#eef1f2', ss(1.25, 1.5, r * (.25 + .75 * core) + core * .55) * mt * .85)
+        if nieve: c = mix(c, '#edf2f5', nieve * np.clip(ss(-1.5, .5, mid * .7 + lo * .5 + r2 * .25) * (.72 + .28 * ss(-.2, 1.2, mid)), 0, 1) * (1 - .45 * ss(.7, .2, r) * mt))
         c = mix(c, '#d3bf8e', ss(-6, 6, g('lodo') + e) * (1 - urb))
         c = mix(c, '#b59f74', ss(-6, 6, g('lodo') + e) * (1 - urb) * ss(.2, 1.2, r2 * .6 + mid * .5) * .6)
         c = mix(c, '#d8c391', ss(-3, 1, g('ro')) * (1 - urb))
@@ -290,10 +292,11 @@ def suelo_superficie(F, hierba='#a9c06c'):
         c = mix(c, '#93b45f', gr); c = mix(c, '#d9c99b', gp * .95)
         # copas
         tc = mix(np.broadcast_to(hexc('#4f8a3f'), c.shape).copy(), '#7aa84a', tid * .6)
+        if nieve: tc = mix(mix(tc, '#33604c', np.full(X.shape, nieve * .75, np.float32)), '#eef4f6', nieve * ss(.55, .95, Tn) * .8)
         c = c + (tc - c) * bos[..., None]
         kk = np.where(sh < 1, .32 + .68 * sh, 1 + (sh - 1) * .42)
         c = c * kk[..., None]; c *= (1 + fine * .014)[..., None]
-        c = mix(c, '#ecdca4', ss(8, 2, land) * (1 - urb) * (1 - ss(.15, .5, mt)) * .85)
+        c = mix(c, '#dbe6ea' if nieve else '#ecdca4', ss(8, 2, land) * (1 - urb) * (1 - ss(.15, .5, mt)) * .85)
         dep = -land
         wc = np.empty_like(c); wc[:] = hexc('#a9dcd8')
         wc = mix(wc, '#64b7c8', ss(0, 38, dep)); wc = mix(wc, '#3f93b4', ss(28, 130, dep)); wc = mix(wc, '#2c749d', ss(110, 420, dep + lo * 30))
@@ -370,6 +373,26 @@ def murallas(q, muros, puertas, sombra, col='#8a5a48'):
     for x, y, a in puertas:
         a = np.deg2rad(a); u = np.array([np.cos(a), np.sin(a)]); techo(q, x, y, 26, 12, a, hexc(col) * 1.05)
         for s in (-1, 1): cono(q, *(np.array([x, y]) + u * 27 * s), 13, hexc(col))
+
+
+def empalizada(q, p, puertas, sombra=False):
+    """doble muralla de troncos con pasarela; puertas = [(x, y, angulo)]"""
+    p = np.array(p, float); d = np.r_[0, np.cumsum(np.linalg.norm(np.diff(p, axis=0), axis=1))]; n = int(d[-1] / 5); t = np.linspace(0, d[-1], n); Q = np.c_[np.interp(t, d, p[:, 0]), np.interp(t, d, p[:, 1])]
+    v = np.gradient(Q, axis=0); v /= np.linalg.norm(v, axis=1)[:, None]; u = np.c_[-v[:, 1], v[:, 0]]
+    lib = [all(np.hypot(*(z - (a, b))) > 22 for a, b, _ in puertas) for z in Q]
+    for z, w, k, ok in zip(Q, u, v, lib):
+        if not ok: continue
+        if sombra: q.som(circ(*z, 7), 13); continue
+        q.poly(rect(*z, 3, 6, np.arctan2(k[1], k[0]))[:4], hexc('#a9804f') * rng.uniform(.88, 1.08))
+    if not sombra:
+        for z, w, ok in zip(Q, u, lib):
+            if ok:
+                for s in (-1, 1): q.poly(circ(*(z + w * 6.5 * s), 2.9), hexc('#4a3322')); q.poly(circ(*(z + w * 6.5 * s - .5), 2.1), hexc('#b98f5c') * rng.uniform(.85, 1.1))
+    for x, y, a in puertas:
+        a = np.deg2rad(a); k = np.array([np.cos(a), np.sin(a)])
+        if sombra: q.som(rect(x, y, 26, 9, a)[:4], 18); continue
+        q.poly(rect(x, y, 16, 5, a)[:4], hexc('#5a3c26')); q.poly(rect(x, y, 15, 2, a)[:4], hexc('#c79a62'))
+        for s in (-1, 1): z = np.array([x, y]) + k * 22 * s; techo(q, *z, 9, 9, a, hexc('#e4ebef'), .9)
 
 
 def muelle(q, p0, p1, w=8, sombra=False):

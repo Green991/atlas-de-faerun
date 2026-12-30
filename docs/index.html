@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Atlas de Faerûn</title>
-<meta name="claude:search" content="Mapa interactivo de Faerûn, el continente de los Reinos Olvidados, con todos los nombres y descripciones en español. Se busca un lugar, se abre su ficha, se miden distancias y tiempos de viaje, se filtran ciudades, ruinas o bosques y se guardan marcadores propios. Desde el mapa se entra en los planos de Aguas Profundas y Menzoberranzan, con barrios, calles, casas y templos. Relieve a color a pantalla completa con panel lateral. También: atlas, mapa de D&D, Forgotten Realms.">
+<meta name="claude:search" content="Mapa interactivo de Faerûn, el continente de los Reinos Olvidados, con todos los nombres y descripciones en español. Se busca un lugar, se abre su ficha, se miden distancias y tiempos de viaje, se filtran ciudades, ruinas o bosques y se guardan marcadores propios. Desde el mapa se entra en los planos de Aguas Profundas, Menzoberranzan, Mithril Hall, Carradoon, la Biblioteca Edificante, Diez Ciudades y Bryn Shander, con barrios, calles, casas y templos. Relieve a color a pantalla completa con panel lateral. También: atlas, mapa de D&D, Forgotten Realms.">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,500;0,700;0,800;1,500;1,700&family=Alegreya+Sans:wght@400;500;700;800&display=swap">
 <style>
@@ -189,6 +189,8 @@ const guarda = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } c
 op = { ...op, ...lee('faerun-op', {}) };
 const smin = () => Math.min(w / W, h / H) * .92, SMAX = 3.200;
 const enM = l => l.m || 'faerun';
+// plano que se abre desde una ficha: la clave coincide con el id del lugar, o con el id sin prefijo si estamos dentro de otro plano
+const dentro = l => { if (l.mio) return ''; const k = enM(l) == 'faerun' ? l.id : l.id.replace(/^[^-]+-/, ''); return MAPAS[k] && k != enM(l) ? k : ''; };
 const nom = l => op.orig && l.o ? l.o : l.n;
 
 // ---- teselas
@@ -466,11 +468,11 @@ const fila = (l, ex) => `<button class="li" data-id="${esc(l.id)}">${l.mio ? pin
 function inicio() {
   const re = {}; for (const l of LU) (re[l.r] ??= []).push(l);
   const n = {}; for (const l of LU) n[l.t] = (n[l.t] || 0) + 1;
-  const ci = MA == 'faerun' ? `<div class="sec" style="display:grid;gap:8px">${Object.keys(MAPAS).filter(k => k != 'faerun').map(k => `<button class="bt" data-a="ent" data-m="${k}" style="background:var(--sea);color:#fff">Entrar en ${esc(MAPAS[k].n)}</button>`).join('')}</div>` : '';
+  const ci = MA == 'faerun' ? `<div class="sec"><div style="margin-bottom:8px;font-weight:600">Entrar en</div><div style="display:grid;gap:8px;grid-template-columns:1fr 1fr">${Object.keys(MAPAS).filter(k => k != 'faerun').map(k => `<button class="bt" data-a="ent" data-m="${k}" style="background:var(--sea);color:#fff;padding-inline:8px">${esc(MAPAS[k].n)}</button>`).join('')}</div></div>` : '';
   B.innerHTML = ci + `<details ${MA == 'faerun' ? 'open' : ''} id="dt"><summary><span>Qué se ve en el mapa</span></summary><div class="ti">${ORD.filter(t => n[t]).map(t => `<label title="${T[t][1]}"><input type="checkbox" id="t-${t}" data-t="${t}" ${op.off.includes(t) ? '' : 'checked'}>${ico(t)}<span style="line-height:1.15">${T[t][1]}</span></label>`).join('')}</div>
   <div class="row"><label ${RO.length ? '' : 'hidden'}><input type="checkbox" id="o-r" data-o="roads" ${op.roads ? 'checked' : ''}>Caminos y sendas</label><label><input type="checkbox" id="o-n" data-o="names" ${op.names ? 'checked' : ''}>Rótulos</label><label><input type="checkbox" id="o-o" data-o="orig" ${op.orig ? 'checked' : ''}>Mostrar los nombres originales en inglés</label></div></details>
   <details id="dm" ${MY.length ? 'open' : ''}><summary><span>Tus marcadores</span><i>${MY.length}</i></summary>${MY.map(m => fila(m)).join('')}<div class="sec"><button class="bt" id="nm">Añadir un marcador</button></div></details>
-  <details open><summary><span>${MA == 'faerun' ? 'Explorar por región' : 'Explorar por barrio'}</span><i>${LU.length} lugares</i></summary>${Object.keys(re).sort((a, b) => a.localeCompare(b, 'es')).map(r => `<details><summary style="padding-left:24px;font-weight:500"><span>${esc(r)}</span><i>${re[r].length}</i></summary><div data-r="${esc(r)}"></div></details>`).join('')}</details>
+  <details open><summary><span>${MA == 'faerun' ? 'Explorar por región' : (M.ent ? 'Explorar por zona' : 'Explorar por barrio')}</span><i>${LU.length} lugares</i></summary>${Object.keys(re).sort((a, b) => a.localeCompare(b, 'es')).map(r => `<details><summary style="padding-left:24px;font-weight:500"><span>${esc(r)}</span><i>${re[r].length}</i></summary><div data-r="${esc(r)}"></div></details>`).join('')}</details>
   <p class="nt">Atlas de Faerûn es contenido de aficionado no oficial, permitido por la Fan Content Policy. No está aprobado ni respaldado por Wizards. Parte del material utilizado es propiedad de Wizards of the Coast. © Wizards of the Coast LLC. El mapa y los textos se han hecho para este atlas; las posiciones son aproximadas.</p>`;
   B.querySelectorAll('[data-r]').forEach(d => d.parentNode.addEventListener('toggle', () => { if (!d.firstChild) d.innerHTML = re[d.dataset.r].sort((a, b) => a.k - b.k || a.n.localeCompare(b.n, 'es')).map(l => fila(l, T[l.t][0])).join(''); }));
 }
@@ -483,7 +485,7 @@ const KN = 6;
 function ficha(l) {
   const ce = LU.filter(m => m.id != l.id && PT.includes(m.t)).map(m => [m, Math.hypot(m.x - l.x, m.y - l.y) * M.KM]).sort((a, b) => a[1] - b[1]).slice(0, KN);
   B.innerHTML = `<button class="back" data-a="ini">‹ Todos los lugares</button><article class="f"><div class="k">${l.mio ? pin + 'Marcador tuyo' : ico(l.t) + esc(T[l.t][0] + ' · ' + l.r)}</div><h2 id="ft" tabindex="-1">${esc(l.n)}</h2>${l.o && l.o != l.n ? `<p class="o">Original: ${esc(l.o)}</p>` : ''}<p class="d" ${l.mio ? 'style="white-space:pre-wrap"' : ''}>${esc(l.d || 'Sin notas.')}</p>${l.s ? `<details class="sp"><summary><span>Más adelante en la historia (puede destripar novelas)</span></summary><p class="d">${esc(l.s)}</p></details>` : ''}
-  <div class="ac">${MAPAS[l.id] && MA == 'faerun' ? `<button class="pr" data-a="ent" data-m="${l.id}" style="flex:1 0 100%">Entrar en la ciudad</button>` : ''}<button class="${MAPAS[l.id] ? '' : 'pr'}" data-a="ir">Ver de cerca</button><button data-a="med">Medir desde aquí</button>${l.mio ? '<button data-a="ed">Editar</button><button data-a="bo">Borrar</button>' : '<button data-a="en">Copiar enlace</button>'}</div></article>
+  <div class="ac">${dentro(l) ? `<button class="pr" data-a="ent" data-m="${dentro(l)}" style="flex:1 0 100%">${esc(MAPAS[dentro(l)].ent || 'Entrar en la ciudad')}</button>` : ''}<button class="${dentro(l) ? '' : 'pr'}" data-a="ir">Ver de cerca</button><button data-a="med">Medir desde aquí</button>${l.mio ? '<button data-a="ed">Editar</button><button data-a="bo">Borrar</button>' : '<button data-a="en">Copiar enlace</button>'}</div></article>
   <h3>Lugares más cercanos</h3>${ce.map(([m, d]) => fila(m, `${T[m.t][0]} · a ${met(d / M.KM)}`)).join('')}`;
   B.scrollTop = 0;
 }
@@ -582,14 +584,14 @@ function cambia(m, cam = 1) {
   para(); antes[MA] = [s, ox, oy, w, h]; if (med || poner) modo();
   MA = m; M = MAPAS[m]; W = M.W; H = M.H; LU = DA[m].lu; RO = DA[m].ro; sel = null; pend = null;
   MY = MT.filter(x => enM(x) == MA);
-  $('ti').textContent = m == 'faerun' ? 'Atlas de Faerûn' : M.n; $('vu').hidden = m == 'faerun';
+  $('ti').textContent = m == 'faerun' ? 'Atlas de Faerûn' : M.n; $('vu').hidden = m == 'faerun'; $('vu').textContent = '‹ Volver a ' + MAPAS[M.sup || 'faerun'].n;
   const b = antes[m]; if (b && b[3] == w && b[4] == h) [s, ox, oy] = b; else encuadra();
-  Q.placeholder = m == 'faerun' ? 'Busca un lugar' : 'Busca en la ciudad';
+  Q.placeholder = m == 'faerun' ? 'Busca un lugar' : M.bus || 'Busca en la ciudad';
   if (cam) { Q.value = ''; qx(); cierra(); B.scrollTop = 0; }
   pide();
 }
 function entra(m) { if (!DA[m]) return di('El plano todavía se está cargando'); cambia(m); if (movil()) { $('p').classList.add('c'); bi(); encuadra(); pide(); } }
-$('vu').onclick = () => { const c = by[MA]; cambia('faerun'); if (c) abre(c, false); };
+$('vu').onclick = () => { const u = M.sup || 'faerun', c = DA[u].lu.find(l => dentro(l) == MA); cambia(u); if (c) abre(c, false); };
 
 // ---- arranque
 function mide() {

@@ -184,5 +184,82 @@
    0.7
   ],
   "lug": "mithril-hall.json"
+ },
+ "diez-ciudades": {
+  "n": "Diez Ciudades",
+  "W": 3600,
+  "H": 2600,
+  "KM": 0.0125,
+  "dir": "dc",
+  "niv": [
+   [
+    0.25,
+    1,
+    1
+   ],
+   [
+    0.5,
+    1,
+    1
+   ],
+   [
+    1.0,
+    2,
+    2
+   ],
+   [
+    2.0,
+    4,
+    3
+   ]
+  ],
+  "umb": [
+   0,
+   0,
+   0.3,
+   0.45,
+   0.7
+  ],
+  "ent": "Entrar en la región",
+  "bus": "Busca en la región",
+  "lug": "diez-ciudades.json"
+ },
+ "bryn-shander": {
+  "n": "Bryn Shander",
+  "W": 2400,
+  "H": 2100,
+  "KM": 0.0006,
+  "dir": "bs",
+  "niv": [
+   [
+    0.25,
+    1,
+    1
+   ],
+   [
+    0.5,
+    1,
+    1
+   ],
+   [
+    1.0,
+    2,
+    2
+   ],
+   [
+    2.0,
+    3,
+    3
+   ]
+  ],
+  "umb": [
+   0,
+   0,
+   0.3,
+   0.45,
+   0.7
+  ],
+  "sup": "diez-ciudades",
+  "lug": "bryn-shander.json"
  }
 }

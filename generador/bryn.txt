@@ -1,0 +1,23 @@
+1200 1060|M|1|Plaza del Mercado|Market Square|Centro|Corazón de la ciudad. Trucha de cabeza de nudillo, tallas de hueso, carne de reno, verdura carísima y noticias del sur.
+1180 610|g|2|Barrio del Norte|North quarter|Barrio del Norte|Mercenarios, tramperos y forjas baratas junto a la puerta que mira a los lagos.
+770 1130|g|2|Barrio del Oeste|Western commons|Barrio del Oeste|Casas bajas de pescadores, cocheros y familias que llegaron con una caravana y se quedaron.
+1640 1010|g|2|Barrio del Este|East quarter|Barrio del Este|Calles estrechas con posadas y talleres, camino de la Vía del Este.
+1190 1500|g|2|Barrio del Consejo|Council's quarter|Barrio del Consejo|Zona de gobierno, la más vigilada por la milicia.
+1235 1560|E|1|Salón del Consejo|Council Hall|Barrio del Consejo|Edificio sobrio junto a la muralla sur donde se reúnen los portavoces de las Diez Ciudades. En 1351 CV la reunión la presidía Cassius.|gran azul
+1060 1440|E|2|Ayuntamiento|Town hall|Barrio del Consejo|Aquí se pagan los impuestos y se protesta por ellos.|gran gris
+1420 1450|E|2|Palacio del Portavoz|Speaker's palace|Barrio del Consejo|Residencia del portavoz de Bryn Shander. Palacio es mucho decir, pero tiene chimenea en cada sala.|villa rojo
+1335 1130|E|2|La Armería|The Armory|Centro|Depósito de armas de la milicia, en una esquina de la plaza para llegar a él deprisa.|gran gris
+1215 870|S|2|Hojas de Hierro Negro|Blackiron Blades|Barrio del Norte|Herrería y tienda al norte de la plaza. Vende las armas más baratas de las Diez Ciudades, y se nota.|gran gris
+1040 760|P|1|El Mirador del Norte|Northlook|Barrio del Norte|Posada preferida de aventureros y mercenarios, y por eso la más ruidosa y la más peligrosa.|gran verde
+1590 870|P|2|El Descanso de Geldenstag|Geldenstag's Rest|Barrio del Este|Posada de toda la vida, con pocos lujos y buena fama.|gran rojo
+1700 1160|P|3|Posada de Faelfaril|Faelfaril's Inn|Barrio del Este|Casa de huéspedes vieja y llena de corrientes.
+1510 1230|P|3|La Trucha de Nudillo|Hooked Knucklehead|Barrio del Este|Posada de artesanos y comerciantes, que cierran aquí los tratos.
+880 980|P|2|Consuelo de Kelvin|Kelvin's Comfort|Barrio del Oeste|Taberna de los caravaneros. Quien busca trabajo de escolta empieza por aquí.|gran azul
+960 1190|S|2|Emporio de Rendaril|Rendaril's Emporium|Barrio del Oeste|La mayor casa de comercio de la ciudad. Tiene buenas armas enanas del Túmulo de Kelvin.|gran oro
+1430 930|T|2|Casa del Señor de la Mañana|House of the Morninglord|Barrio del Este|Santuario modesto del dios del sol, en una casa reformada al nordeste de la plaza.|gran oro
+900 1330|l|3|La casa de Regis|Regis's house|Barrio del Oeste|Casa que Cassius prestó al mediano. Duró en sus manos lo que suele durarle la discreción.
+1200 480|D|2|Puerta del Norte|North gate|Murallas|Mira a Targos y al Maer Dualdon. Ante ella se decidió la defensa contra la horda de Akar Kessell.
+1780 1060|D|2|Puerta del Este|East gate|Murallas|Comienzo de la Vía del Este.
+1190 1640|D|2|Puerta del Sur|South gate|Murallas|Por aquí entran las caravanas después de cruzar la Columna del Mundo.
+1720 420|l|3|La Colina|City Hill|Alrededores|Alto que queda fuera de la muralla, al nordeste, con buena vista de quien se acerca.
+640 660|l|3|La muralla|The wall|Murallas|Dos hileras de troncos con el hueco relleno de tierra y una pasarela de tablas para los defensores.

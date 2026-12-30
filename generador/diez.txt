@@ -1,0 +1,23 @@
+1780 1650|c|1|Bryn Shander|Bryn Shander|Tierra adentro|La mayor de las Diez Ciudades, amurallada y en lo alto de una colina. Aquí se reúne el consejo de portavoces y aquí llegan todas las caravanas del sur.
+1395 1395|p|1|Targos|Targos|Maer Dualdon|Segunda población de la región, con la mayor flota del lago. Su rivalidad con Bryn Shander viene de lejos, y en la época de Drizzt la alimenta el portavoz Kemp.
+600 1270|p|2|Bremen|Bremen|Maer Dualdon|Pueblo de buscadores y pescadores en la orilla oeste, junto al nacimiento del Shaengarne. Las crecidas dejan en la ribera oro y cosas aún más raras.
+1560 830|p|2|Termalaine|Termalaine|Maer Dualdon|El pueblo más bonito del Maer Dualdon, con buenas vistas del Túmulo de Kelvin y una mina de gemas en las cercanías.
+1010 330|p|2|Bosque Solitario|Lonelywood|Maer Dualdon|Aldea de leñadores, pescadores y gente que huye de algo. Regis vivió aquí antes de hacerse importante, pescando poco y tallando hueso de trucha.
+2360 880|p|2|Caer-Dineval|Caer-Dineval|Lac Dinneshere|Pueblo de pescadores a la sombra de un castillo más viejo que él. Se disputa las mejores aguas con su vecino Caer-Konig.
+2440 500|p|2|Caer-Konig|Caer-Konig|Lac Dinneshere|Puerto pequeño del noroeste del lago, resguardado por el Túmulo de Kelvin y vigilado por las ruinas de su propio castillo.
+2790 1565|p|1|Refugio del Este|Easthaven|Lac Dinneshere|Puerto principal del Lac Dinneshere. La Vía del Este lo hizo crecer hasta competir con pueblos mucho más antiguos.
+2440 2010|p|2|Buenhidromiel|Good Mead|Aguas Rojas|Aldea de la orilla noroeste, famosa por la bebida de miel que le da nombre. Sus abejas son el tesoro mejor guardado de la tundra.
+2390 2330|p|2|Agujero de Dougan|Dougan's Hole|Aguas Rojas|La más pequeña y cerrada de las Diez Ciudades. Unas pocas familias que se fían poco de los forasteros.
+1000 860|a|1|Maer Dualdon|Maer Dualdon|Los lagos|El mayor y el más profundo de los tres lagos. De sus aguas sale casi toda la trucha de cabeza de nudillo que se vende en el sur.
+2840 900|a|1|Lac Dinneshere|Lac Dinneshere|Los lagos|Lago del este, batido por el viento que baja del glaciar. Los pescadores leen en su color el tiempo que se avecina.
+2800 2190|a|1|Aguas Rojas|Redwaters|Los lagos|El lago más pequeño. Recibió su nombre tras una pelea entre pescadores que tiñó el agua de sangre.
+330 1830|a|3|Río Shaengarne|Shaengarne River|Tierra adentro|Lleva las aguas del Maer Dualdon hacia el oeste, camino de Maestrahierro y del mar.
+2050 745|k|1|Túmulo de Kelvin|Kelvin's Cairn|Túmulo de Kelvin|Única montaña de la llanura. Dicen los bárbaros que bajo ella descansa el gigante Kelvin. Desde la cumbre se ven los tres lagos.
+2095 1125|g|2|Valle de los Enanos|Dwarven Valley|Túmulo de Kelvin|Barranco lleno de bocaminas donde el clan Battlehammer vivió su exilio. Aquí forjó Bruenor el martillo Aegis-fang y aquí pasó Wulfgar sus cinco años y un día.
+2070 655|l|2|La Subida de Bruenor|Bruenor's Climb|Túmulo de Kelvin|Repisa cerca de la cumbre donde Bruenor se sienta a mirar las estrellas y a recordar Mithril Hall.
+1975 545|l|2|La cueva de Drizzt|Drizzt's home|Túmulo de Kelvin|Refugio en la cara norte, la menos amable de la montaña. Aquí se instalaron Drizzt y Guenhwyvar cuando ningún pueblo quiso abrirles la puerta.
+1790 1330|l|2|El campo de Cryshal-Tirith|Cryshal-Tirith field|Tierra adentro|Llano al norte de Bryn Shander donde Akar Kessell levantó la torre de cristal de Crenshinibon, en La piedra de cristal.
+800 150|b|2|Bosque Solitario (el bosque)|Lonelywood forest|Maer Dualdon|Casi el único bosque grande del valle. Alces, lobos y silencio.
+2290 1605|l|2|La Vía del Este|The Eastway|Tierra adentro|Camino de grava entre Bryn Shander y Refugio del Este. Con nieve, hay que adivinarlo.
+1690 2330|l|2|La Ruta del Sur|The Ten Trail|Tierra adentro|El único camino hacia el resto del mundo. Cruza la Columna del Mundo por un paso que se cierra buena parte del año.
+3480 1350|l|3|Hacia el Glaciar Reghed|Toward Reghed Glacier|Tierra adentro|Muralla de hielo que cierra el valle por el este. En la tundra que hay antes acampan las tribus bárbaras del Alce, el Oso, el Lobo y el Tigre.
