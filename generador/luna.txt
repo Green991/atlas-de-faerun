@@ -1,0 +1,40 @@
+1290 1010|g|1|Orilla Norte|Northbank|Orilla Norte|La parte más antigua, un semicírculo de murallas apoyado en el río. El Mercado la divide en dos mitades.
+2350 1430|g|2|Barrio de los Palacios|Eastern Northbank|Orilla Norte|Mitad oriental de la Orilla Norte, con el Alto Palacio, los templos y las casas nobles. Dicen que aquí el mythal es más fuerte.
+2330 2360|g|1|Orilla Sur|Southbank|Orilla Sur|Empezó como un corral de caravanas y almacenes, y ya es casi tan grande como la otra orilla. Aquí están la mayoría de las escuelas de magia.
+1755 1890|l|1|El Puente de la Luna|The Moonbridge|El río|Puente de fuerza mágica, invisible salvo por un brillo plateado, con unos cuatro metros de ancho y casi veinte de altura en el centro. El arco central se puede desvanecer para dejar pasar a los barcos, o para tirar al río a un ejército.
+2860 1330|E|1|Alto Palacio|The High Palace|Orilla Norte|Palacio de mármol blanco y agujas esbeltas, sede de la Alta Dama Alustriel, una de las Siete Hermanas. Lo protegen la Guardia Alta y defensas mágicas en cada puerta. Bajo él se hunden doce niveles subterráneos.
+2640 1440|E|3|Corte de la Estrella|Star Court|Orilla Norte|Tribunales y salas de asamblea.|domo azul
+1935 1130|M|1|El Mercado|The Market|Orilla Norte|Gran franja de puestos al aire libre que va desde la Puerta del Cazador hasta los muelles.
+2080 1715|l|3|Los muelles|The Docks|Orilla Norte|Paseo comercial junto al Rauvin, muy animado cuando llega el buen tiempo.
+681 1350|D|2|Puerta del Páramo|The Moorgate|Orilla Norte|Puerta oeste, la que mira a los Páramos Eternos. En Ríos de plata los guardias no dejaron entrar a Drizzt por ser drow, y Alustriel salió a disculparse en persona.
+1960 512|D|2|Puerta del Cazador|Hunter's Gate|Orilla Norte|Puerta norte, camino del Bosque de la Luna.
+3083 1600|D|2|Puerta de Sundabar|Sundabar Gate|Orilla Norte|Puerta este, en el camino de Sundabar.
+2960 1625|M|3|Plaza de Sundabar|Sundabar Commons|Orilla Norte|Patio donde los enanos montan sus carros y se forman las caravanas de vuelta a casa.
+1750 2800|D|2|Puerta de las Mulas|Mulgate|Orilla Sur|Entrada de las caravanas que suben de Everlund.
+1380 1290|P|1|El Roble Dorado|Golden Oak Inn|Orilla Norte|Posada construida alrededor de un roble vivo, con las ramas saliendo por el tejado. También es templo de Shiallia.
+1690 1660|P|2|La Cabra Danzante|The Dancing Goat|Orilla Norte|Justo al cruzar el puente. Música, baile y ruido hasta el amanecer.|gran rojo
+1060 1560|P|2|La Hoja Desnuda|The Bright Blade Brandished|Orilla Norte|Taberna del suroeste, llena de aventureros que cuentan la misma historia con un monstruo cada vez más grande.|gran cobre
+1590 1140|P|3|El Muro de Helmer|Helmer's Wall|Orilla Norte|Taberna en una torre de la muralla antigua. Los estudiantes la usan para beber y para discutir, por ese orden.|torre cobre
+1660 880|P|3|El Ciervo en Pie|The Stagstand|Orilla Norte|Local con aire de pabellón de caza, al norte de la muralla vieja.|gran verde
+1520 1420|P|3|La Casa Errante|Wayward House|Orilla Norte|Posada levantada sobre las ruinas de la antigua Posada de los Sabios Errantes, que se quemó.|gran azul
+1180 1160|S|3|El Martillo y el Yelmo|The Hammer and the Helm|Orilla Norte|Forja y taberna de enanos, con cuevas de culto en el sótano.|gran gris
+1010 1310|S|4|Casa Comercial Adbar|Adbar Trading Coster|Orilla Norte|Vende género enano traído de la Ciudadela Adbar.|gran gris
+2265 710|T|3|La Casa Invencible|The House Invincible|Orilla Norte|Templo de Helm, junto a la Puerta del Cazador y con vistas al Mercado.|cruz gris
+2540 850|T|3|Maitines de Rhyester|Rhyester's Matins|Orilla Norte|Templo de Lathander con una sala de cristal que se enciende al amanecer.|domo oro
+2730 960|T|3|Salón del Ocaso Eterno|Everdusk Hall|Orilla Norte|Santuario de los dioses elfos.|domo verde
+2430 960|T|3|Salones de la Inspiración|The Halls of Inspiration|Orilla Norte|Templo de cuatro torres que comparten Oghma, dios del saber, y Milil, dios de la canción.|domo rosa
+2620 1090|T|2|Templo de las Estrellas de Plata|The Temple of Silver Stars|Orilla Norte|Gran templo de Selûne, la diosa de la luna.|domo blanco
+2330 1130|T|3|Salón de la Fortuna|Fortune Hall|Orilla Norte|Pequeño templo de Tymora con sala de juego. Es cuestión de fe.|domo cobre
+2820 1090|T|3|Torre del Equilibrio|The Tower of Balance|Orilla Norte|Templo menor de Mystra, la diosa de la magia.|torre azul
+2170 1390|b|3|Claro de Plata|Silverglen|Orilla Norte|Arboleda de druidas dentro de las murallas.
+2420 1590|E|3|Cuartel oriental|East garrison barracks|Orilla Norte|Alojamiento de la guardia y de parte de los Caballeros de Plata.|gran azul
+2130 930|E|3|La Casa de los Mapas|The Map House|Orilla Norte|Cuatro pisos de mapas y genealogías. Se paga por leer.|gran oro
+1230 1500|E|3|Casa del Arpa|House of the Harp|Orilla Norte|Escuela de bardos.|gran rosa
+2080 2330|E|1|Bóveda de los Sabios|Vault of the Sages|Orilla Sur|Una de las mayores bibliotecas del Norte, con libros de magia incluidos.|cruz azul
+1420 2250|E|2|Colegio de la Dama|The Lady's College|Orilla Sur|Escuela de magia patrocinada por Alustriel.|villa azul
+1130 2320|E|3|Escuela de Taumaturgia de Miresk|Miresk's School of Thaumaturgy|Orilla Sur|Escuela de magia y residencia de su fundador.|torre rosa
+2560 2270|E|3|Conservatorio de Utrumm|Utrumm's Music Conservatory|Orilla Sur|Escuela de música de gran fama. Hay ventanas del barrio que no se cierran nunca, para oír los ensayos.|villa rojo
+1530 2560|l|3|Los corrales|The paddocks|Orilla Sur|Almacenes, cuadras y patios de carros, lo que queda del origen de este barrio.
+2720 2280|b|3|Claro de Mielikki|Mielikki's Glade|Orilla Sur|Arboleda sagrada de Mielikki, la diosa de los exploradores y la que acabó siguiendo Drizzt.
+3200 1935|a|1|Río Rauvin|River Rauvin|El río|Baja de las montañas del este, parte la ciudad en dos y sigue hacia el Surbrin.
+700 560|b|1|Bosque de la Luna|Moonwood|Alrededores|Gran bosque al norte de la ciudad.

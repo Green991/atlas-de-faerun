@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Atlas de Faerûn</title>
-<meta name="claude:search" content="Mapa interactivo de Faerûn, el continente de los Reinos Olvidados, con todos los nombres y descripciones en español. Se busca un lugar, se abre su ficha, se miden distancias y tiempos de viaje, se filtran ciudades, ruinas o bosques y se guardan marcadores propios. Desde el mapa se entra en los planos de Aguas Profundas, Menzoberranzan, Mithril Hall, Carradoon, la Biblioteca Edificante, Diez Ciudades y Bryn Shander, con barrios, calles, casas y templos. Relieve a color a pantalla completa con panel lateral. También: atlas, mapa de D&D, Forgotten Realms.">
+<meta name="claude:search" content="Mapa interactivo de Faerûn, el continente de los Reinos Olvidados, con todos los nombres y descripciones en español. Se busca un lugar, se abre su ficha, se miden distancias y tiempos de viaje, se filtran ciudades, ruinas o bosques y se guardan marcadores propios. Desde el mapa se entra en los planos de Aguas Profundas, Menzoberranzan, Luna Plateada, Calimport, Mithril Hall, Carradoon, la Biblioteca Edificante, Diez Ciudades y Bryn Shander, con barrios, calles, casas y templos. Relieve a color a pantalla completa con panel lateral. También: atlas, mapa de D&D, Forgotten Realms.">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,500;0,700;0,800;1,500;1,700&family=Alegreya+Sans:wght@400;500;700;800&display=swap">
 <style>
@@ -509,8 +509,8 @@ function busca() {
   const otros = Object.keys(DA).filter(k => k != MA).flatMap(k => DA[k].lu);
   res = [...MT, ...LU, ...otros].map(l => {
     const a = l._n ??= nor(l.n), b = l._o ??= nor(l.o || ''), c = l._r ??= nor(l.r || ''), d = l._d ??= nor(l.d || '');
-    let p = a == t || b == t ? 100 : a.startsWith(t) || b.startsWith(t) ? 80 : (' ' + a + ' ' + b).includes(' ' + t) ? 65 : a.includes(t) || b.includes(t) ? 50 : pa.every(q => (a + ' ' + b).includes(q)) ? 45 : c.includes(t) ? 25 : pa.every(q => d.includes(q)) ? 15 : 0;
-    return p && [l, p + (4 - (l.k || 1)) * 2 - (enM(l) != MA ? 9 : 0) - (l.t == 'C' ? 6 : 0)];
+    let p = a == t || b == t ? 100 : a.replace(/^(el|la|los|las) /, '').startsWith(t) || a.startsWith(t) || b.startsWith(t) ? 80 : (' ' + a + ' ' + b).includes(' ' + t) ? 65 : a.includes(t) || b.includes(t) ? 50 : pa.every(q => (a + ' ' + b).includes(q)) ? 45 : c.includes(t) ? 25 : pa.every(q => d.includes(q)) ? 15 : 0;
+    return p && [l, p + (4 - (l.k || 1)) * 2 - (enM(l) != MA ? (MA == 'faerun' ? 9 : 25) : 0) - (l.t == 'C' ? 6 : 0)];
   }).filter(Boolean).sort((a, b) => b[1] - a[1] || a[0].n.localeCompare(b[0].n, 'es')).slice(0, 60);
   $('p').classList.remove('c'); bi();
   B.innerHTML = res.length ? res.map(([l, p]) => fila(l, p < 24 ? 'Mencionado en su ficha · ' + esc(T[l.t]?.[0] || '') : enM(l) != MA ? '' : l.o && l.o != l.n ? esc(`${op.orig ? l.n : l.o} · ${l.r}`) : '')).join('') : `<p class="sec">No hay ningún lugar llamado «${esc(Q.value)}». Prueba con el nombre en inglés o con menos letras.</p>`;

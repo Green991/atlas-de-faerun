@@ -440,6 +440,20 @@ def barco(q, X, Y, a, k=1, sombra=False, obra=False):
         q.poly(np.array([(dx - 1, -w), (dx + 4, -w * .5), (dx + 5.5, 0), (dx + 4, w * .5), (dx - 1, w)]) * k @ ro + c, hexc('#f3ecda')); q.poly(np.array([(dx - 1.6, -w), (dx + .2, -w), (dx + .2, w), (dx - 1.6, w)]) * k @ ro + c, hexc('#6b4a2c'))
 
 
+def arboles(q, pts, sombra=False, TONOS=('#4f8a3f', '#5f9a48', '#3f7a45', '#7aa84a')):
+    """copas sueltas: pts = [(x, y, r)]"""
+    for i, (x, y, r) in enumerate(pts):
+        if sombra: q.som(circ(x, y, r), r * 1.4); continue
+        c = hexc(TONOS[i % len(TONOS)])
+        for k, t in ((1, .66), (.84, .95), (.5, 1.2)): q.poly(circ(x - (1 - k) * r * .45, y - (1 - k) * r * .55, r * k), c * t)
+
+
+def luz_magica(im, p, col, k=.5):
+    """polígono translúcido sobre la imagen (puentes de fuerza, barreras...)"""
+    t = np.zeros(im.shape[:2], np.uint8); cv2.fillPoly(t, [np.round(np.array(p) * S * 16).astype(np.int32)], 255, cv2.LINE_AA, 4); y0, y1 = max(0, int(min(z[1] for z in p) * S) - 3), int(max(z[1] for z in p) * S) + 3; x0, x1 = max(0, int(min(z[0] for z in p) * S) - 3), int(max(z[0] for z in p) * S) + 3
+    a = t[y0:y1, x0:x1, None].astype(np.float32) / 255 * k; r = im[y0:y1, x0:x1]; im[y0:y1, x0:x1] = np.clip(r + (hexc(col) - r) * a, 0, 255).astype(np.uint8)
+
+
 def puestos(q, x0, y0, rx, ry, n):
     for _ in range(n):
         t, k = rng.uniform(0, 6.28), np.sqrt(rng.uniform(0, 1)); c = hexc(['#c8382c', '#2f7fb8', '#e0b040', '#4f9a58', '#f0e8d8', '#b0509a'][rng.integers(6)])
